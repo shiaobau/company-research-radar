@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-11-26T12:34:01.379Z",
+  "collected_at": "2026-11-29T00:18:13.813Z",
   "company": {
     "id": "twse-2885",
     "ticker": "2885",
@@ -11,76 +11,13 @@
   "collection_scope": "targeted_research_company",
   "events": [
     {
-      "id": "mops-history-2885-1151120-1",
-      "date": "2026-11-20",
-      "announced_date": "2026-11-20",
-      "fact_date": "2026-11-20",
-      "announced_time": "16:00:17",
-      "title": "元大金控公告115年第三季合併財務報告經董事會決議通過",
-      "description": "1.提報董事會或經董事會決議日期:115/11/20 2.審計委員會通過日期:115/11/17 3.財務報告或年度自結財務資訊報導期間 起訖日期(XXX/XX/XX~XXX/XX/XX):115/01/01~115/09/30 4.1月1日累計至本期止利息淨收益(仟元):37,906,274 5.1月1日累計至本期止淨收益(仟元):153,673,577 6.1月1日累計至本期止稅前淨利(損) (仟元):69,537,249 7.1月1日累計至本期止本期淨利(淨損) (仟元):58,668,887 8.1月1日累計至本期止歸屬於母公司業主淨利(損) (仟元):54,959,402 9.1月1日累計至本期止基本每股盈餘(損失) (元):3.96 10.期末總資產(仟元):5,223,935,289 11.期末總負債(仟元):4,782,503,201 12.期末歸屬於母公司業主之權益(仟元):408,292,254 13.其他應敘明事項:無",
-      "clause": "第31款",
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151120"
-      }
-    },
-    {
-      "id": "mops-history-2885-1151119-1",
-      "date": "2026-11-19",
-      "announced_date": "2026-11-19",
-      "fact_date": "2026-11-19",
-      "announced_time": "18:03:18",
-      "title": "元大金控代子公司元大財富管理(新加坡)公告 向關係人取得使用權資產",
-      "description": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 9 Temasek Boulevard #08-01, SUNTEC TOWER TWO, Singapore 2.事實發生日:115/11/19~115/11/19 3.董事會通過日期: 民國115年11月19日 4.其他核決日期: 不適用 5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額: 租賃面積：2,271平方英尺，折合63.81坪 每單位價格：新加坡幣11元/平方英尺/月 租金總金額：新加坡幣24,981元/月 使用權資產金額：新加坡幣859,925 元，約當新臺幣21,963,602元 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: 交易相對人： Shun Fung Holdings (Private) Limited 其與公司之關係：關係人 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之 所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期 及移轉金額: 選定關係人為交易對象之原因：場地符合營運需求 前次移轉之所有人：不適用 前次移轉日期：不適用 前次移轉金額：不適用 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係 人之取得及處分日期、價格及交易當時與公司之關係: 不適用 9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明 認列情形）: 不適用 10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 交付或付款條件：每月支付一次，每次支付新加坡幣24,981元 契約限制條款及其他重要約定： 租期：民國116年1月1日至民國118年12月31日。 11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及 決策單位: 經參考鄰近租金行情及不動產估價師事務所出具之不動產估價報告書後，由董事會核定 12.專業估價者事務所或公司名稱及其估價金額: ASIAN APPRAISAL COMPANY PRIVATE LIMITED 估價金額新加坡幣11元每平方英尺/月 13.專業估價師姓名: TAY SHIOW JIUAN 14.專業估價師開業證書字號: AD041-2006184J 15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用 16.是否尚未取得估價報告:否或不適用 17.尚未取得估價報告之原因: 不適用 18.估價結果有重大差異時，其差異原因及會計師意見: 不適用 19.會計師事務所名稱: 不適用 20.會計師姓名: 不適用 21.會計師開業證書字號: 不適用 22.經紀人及經紀費用: 不適用 23.取得或處分之具體目的或用途: 作為自用辦公及營業場所使用 24.本次交易表示異議之董事之意見: 無 25.本次交易為關係人交易:是 26.監察人承認或審計委員會同意日期: 不適用 27.本次交易係向關係人取得不動產或其使用權資產: 是 28.依「公開發行公司取得或處分資產處理準則」第十六條規定 評估之價格:不適用 29.依前項評估之價格較交易價格為低者，依同準則第十七條規 定評估之價格:不適用 30.前已就同一件事件發布重大訊息日期: 不適用 31.其他敘明事項: 本公告匯率換算以新加坡幣兌新臺幣為25.5413",
-      "clause": "第20款",
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151119"
-      }
-    },
-    {
-      "id": "mops-history-2885-1151117-1",
-      "date": "2026-11-17",
-      "announced_date": "2026-11-17",
-      "fact_date": "2026-11-17",
-      "announced_time": "16:28:23",
-      "title": "元大金控代子公司元大儲蓄銀行(韓國)公告取得 KG Capital Co., Ltd.發行之私募公司債",
-      "description": "1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件， 如股息率等）: KG Capital Co., Ltd.發行之私募公司債 2.事實發生日:115/11/17 3.交易單位數量、每單位價格及交易總金額: 交易單位：1單位 發行票面價：韓圜 3,000,000,000元 預計交易總金額：韓圜 3,000,000,000元 4.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司 之關係人者，得免揭露其姓名）: 交易相對人：CAPE Investment & Securities Co., Ltd. 與公司之關係：非利害關係人 5.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及 前次移轉之所有人、前次移轉之所有人與公司及交易相對人間相互之 關係、前次移轉日期及移轉金額: 不適用 6.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告 關係人之取得及處分日期、價格及交易當時與公司之關係: 不適用 7.本次係處分債權之相關事項（含處分之債權附隨擔保品種類、處分 債權如有屬對關係人債權者尚需公告關係人名稱及本次處分該關係人 之債權帳面金額: 不適用 8.處分利益（或損失）（取得有價證券者不適用）（遞延者應列表 說明認列情形）: 不適用 9.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要 約定事項: 交付或付款條件：依據合約約定 10.本次交易之決定方式、價格決定之參考依據及決策單位: 元大儲蓄銀行(韓國)總經理 11.取得或處分有價證券標的公司每股淨值:不適用 12.有價證券標的公司私募參考價格與每股交易金額差距達20%以上:不適用 13.迄目前為止，累積持有本交易證券（含本次交易）之數量、金額、 持股比例及權利受限情形（如質押情形）: 累積數量：1單位 累積總金額：韓圜 3,000,000,000元 持股比例：15.00% 權利受限情形：無 14.迄目前為止，私募有價證券投資（含本次交易）占公司最近期財 務報表中總資產及歸屬於母公司業主之權益之比例暨最近期財務報表中營運資金數額: 總資產比率：0.25% 股東權益比率：0.31% 營運資金：不適用 15.經理人及經紀費用: 無 16.取得或處分之具體目的或用途: 業務需求 17.本次交易表示異議董事之意見: 不適用 18.本次交易為關係人交易: 否 19.董事會通過日期: 不適用 20.監察人承認或審計委員會同意日期: 不適用 21.本次交易會計師出具非合理性意見:不適用 22.會計師事務所名稱: 不適用 23.會計師姓名: 不適用 24.會計師開業證書字號: 不適用 25.其他敘明事項: 本公告匯率換算以韓圜兌新台幣為0.024526為準",
-      "clause": "第24款",
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151117"
-      }
-    },
-    {
-      "id": "mops-history-2885-1151111-2",
-      "date": "2026-11-11",
-      "announced_date": "2026-11-11",
-      "fact_date": "2026-11-11",
-      "announced_time": "15:11:14",
-      "title": "元大金控代子公司元大證券公告取得 華泰商業銀行股份有限公司115年度第2期次順位金融債券",
-      "description": "1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件，如股息率等）: 華泰商業銀行股份有限公司115年度第2期次順位金融債券 2.事實發生日:115/11/11~115/11/11 3.董事會通過日期: 不適用 4.其他核決日期: 核決層級:董事長核決 民國115年10月29日 5.交易單位數量、每單位價格及交易總金額: 交易數量：550張 單位價格：依票面金額均為新臺幣1,000仟元 交易總金額：新臺幣5億5仟萬元整 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之 關係人者，得免揭露其姓名）: 交易相對人：華泰商業銀行股份有限公司 與公司關係：非利害關係人 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移 轉之所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次 移轉日期及移轉金額: 不適用 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係人之取 得及處分日期、價格及交易當時與公司之關係: 不適用 9.本次係處分債權之相關事項（含處分之債權附隨擔保品種類、處分債權 如有屬對關係人債權者尚需公告關係人名稱及本次處分該關係人之債權 帳面金額: 不適用 10.處分利益（或損失）（取得有價證券者不適用）（遞延者應列表說明 認列情形）: 不適用 11.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 交付或付款條件：一次付清/現金交割 契約限制條款及其他重要約定事項：無 12.本次交易之決定方式、價格決定之參考依據及決策單位: 本次交易之決定方式：議價 價格決定之參考依據：依議價結果 決策單位：依元大證券核決權限核決 13.取得或處分有價證券標的公司每股淨值: 不適用 14.迄目前為止，累積持有本交易證券（含本次交易）之數量、金額、持股 比例及權利受限情形（如質押情形）: 數量：550張 金額：新臺幣5億5仟萬元整 持股比例：不適用 權利受限情形：無 15.迄目前為止，依「公開發行公司取得或處分資產處理準則」第三條所列 之有價證券投資（含本次交易）占公司最近期財務報表中總資產及歸屬 於母公司業主之權益之比例暨最近期財務報表中營運資金數額: 1.佔總資產比例：21.46% 2.佔股東權益比例：144.98% 3.營運資金：新臺幣129,738,104,410元 16.經紀人及經紀費用: 不適用 17.取得或處分之具體目的或用途: 執行一般業務 18.本次交易表示異議董事之意見: 不適用 19.本次交易為關係人交易:否 20.監察人承認或審計委員會同意日期: 不適用 21.本次交易會計師出具非合理性意見:不適用 22.會計師事務所名稱: 不適用 23.會計師姓名: 不適用 24.會計師開業證書字號: 不適用 25.是否涉及營運模式變更:否 26.營運模式變更說明: 不適用 27.過去一年及預計未來一年內與交易相對人交易情形: 不適用 28.資金來源: 營運資金 29.前已就同一件事件發布重大訊息日期: 不適用 30.其他敘明事項: 無",
+      "id": "mops-history-2885-1151127-2",
+      "date": "2026-11-27",
+      "announced_date": "2026-11-27",
+      "fact_date": "2026-11-27",
+      "announced_time": "16:00:01",
+      "title": "元大金控代子公司元大證券公告取得元大金控115年度第二次無擔保普通公司債",
+      "description": "1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件，如股息率等）: 元大金融控股股份有限公司115年度第二次無擔保普通公司債 2.事實發生日:115/11/27~115/11/27 3.董事會通過日期: 民國115年9月24日 4.其他核決日期: 不適用 5.交易單位數量、每單位價格及交易總金額: 交易數量：2,800張 單位價格：依票面金額均為新臺幣1,000仟元 交易總金額：新臺幣28億元整 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之 關係人者，得免揭露其姓名）: 交易相對人：元大金融控股股份有限公司 與公司關係：利害關係人 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移 轉之所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次 移轉日期及移轉金額: 選定關係人為交易對象之原因：為本公司長期往來客戶 前次轉移資訊：不適用 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係人之取 得及處分日期、價格及交易當時與公司之關係: 不適用 9.本次係處分債權之相關事項（含處分之債權附隨擔保品種類、處分債權 如有屬對關係人債權者尚需公告關係人名稱及本次處分該關係人之債權 帳面金額: 不適用 10.處分利益（或損失）（取得有價證券者不適用）（遞延者應列表說明 認列情形）: 不適用 11.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 交付或付款條件：一次付清/現金交割 契約限制條款及其他重要約定事項：無 12.本次交易之決定方式、價格決定之參考依據及決策單位: 本次交易之決定方式：議價 價格決定之參考依據：依議價結果 決策單位：依元大證券核決權限核決 13.取得或處分有價證券標的公司每股淨值: 不適用 14.迄目前為止，累積持有本交易證券（含本次交易）之數量、金額、持股 比例及權利受限情形（如質押情形）: 數量：2,800張 金額：新臺幣28億元整 持股比例：不適用 權利受限情形：無 15.迄目前為止，依「公開發行公司取得或處分資產處理準則」第三條所列 之有價證券投資（含本次交易）占公司最近期財務報表中總資產及歸屬 於母公司業主之權益之比例暨最近期財務報表中營運資金數額: 1.佔總資產比例：21.21% 2.佔股東權益比例：129.74% 3.營運資金：新臺幣141,979,220,907元 16.經紀人及經紀費用: 不適用 17.取得或處分之具體目的或用途: 執行一般業務 18.本次交易表示異議董事之意見: 不適用 19.本次交易為關係人交易:是 20.監察人承認或審計委員會同意日期: 民國115年9月15日 21.本次交易會計師出具非合理性意見:不適用 22.會計師事務所名稱: 不適用 23.會計師姓名: 不適用 24.會計師開業證書字號: 不適用 25.是否涉及營運模式變更:否 26.營運模式變更說明: 不適用 27.過去一年及預計未來一年內與交易相對人交易情形: 不適用 28.資金來源: 營運資金 29.前已就同一件事件發布重大訊息日期: 不適用 30.其他敘明事項: 無",
       "clause": "第20款",
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
@@ -89,9 +26,156 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "2",
-        "companyId": "2885",
+        "enterDate": "1151127",
         "marketKind": "sii",
-        "enterDate": "1151111"
+        "companyId": "2885"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151127-1",
+      "date": "2026-11-27",
+      "announced_date": "2026-11-27",
+      "fact_date": "2026-11-27",
+      "announced_time": "14:39:42",
+      "title": "元大金控公告補充說明本公司於114年08月22日公告董事會 決議發行之無擔保普通公司債發行條件",
+      "description": "1.董事會決議日期:NA 2.名稱﹝XX公司第X次（有、無）擔保公司債﹞:元大金融控股股份有限公司 115年度第二次無擔保普通公司債 3.是否採總括申報發行公司債(是/否):是 4.發行總額:發行總額為新臺幣肆拾貳億元整，分為甲券、乙券兩種，甲券為新臺幣 貳拾壹億元整，乙券為新臺幣貳拾壹億元整。 5.每張面額:新台幣壹佰萬元整。 6.發行價格:依票面金額十足發行。 7.發行期間:甲券為三年期，乙券為五年期。 8.發行利率:甲券為固定年利率2.55%；乙券為固定年利率2.66%。 9.擔保品之種類、名稱、金額及約定事項:不適用。 10.募得價款之用途及運用計畫:償還因營運所需借入之銀行借款或發行之商業本票。 11.承銷方式:委託證券承銷商對外公開承銷。 12.公司債受託人:玉山商業銀行股份有限公司。 13.承銷或代銷機構:元大證券股份有限公司為主辦承銷商。 14.發行保證人:不適用。 15.代理還本付息機構:玉山商業銀行股份有限公司營業部。 16.簽證機構:不適用。 17.能轉換股份者，其轉換辦法:不適用。 18.賣回條件:不適用。 19.買回條件:不適用。 20.附有轉換、交換或認股者，其換股基準日:不適用。 21.附有轉換、交換或認股者，對股權可能稀釋情形:不適用。 22.現金減資後再行募資之合理性及必要性 (募資當年度及前一年度有辦理現金減資者適用):不適用。 23.其他應敘明事項:不適用。",
+      "clause": "第11款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "enterDate": "1151127",
+        "marketKind": "sii",
+        "companyId": "2885"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151126-3",
+      "date": "2026-11-26",
+      "announced_date": "2026-11-26",
+      "fact_date": "2026-11-26",
+      "announced_time": "16:52:46",
+      "title": "元大金控代元大證券(韓國)公告取得 SIMMTECH Co., Ltd.發行之第11次私募永續可轉換公司債",
+      "description": "1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件， 如股息率等）: SIMMTECH Co., Ltd.發行之第11次私募永續可轉換公司債 (Perpetual Convertible Bond) 2.事實發生日:115/11/26 3.交易單位數量、每單位價格及交易總金額: 交易單位數量：1,000,000單位 每單位價格：韓圜10,000元 交易總金額：韓圜100億元 4.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司 之關係人者，得免揭露其姓名）: 交易相對人：SIMMTECH Co., Ltd. 與公司之關係：非利害關係人 5.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及 前次移轉之所有人、前次移轉之所有人與公司及交易相對人間相互之 關係、前次移轉日期及移轉金額: 不適用 6.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告 關係人之取得及處分日期、價格及交易當時與公司之關係: 不適用 7.本次係處分債權之相關事項（含處分之債權附隨擔保品種類、處分 債權如有屬對關係人債權者尚需公告關係人名稱及本次處分該關係人 之債權帳面金額: 不適用 8.處分利益（或損失）（取得有價證券者不適用）（遞延者應列表 說明認列情形）: 不適用 9.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要 約定事項: 依據合約約定 契約限制條款及其他重要約定事項：本私募永續可轉換公司債得於 116/12/04~145/11/04以每股韓圜106,390元之轉換價格轉換SIMMTECH Co., Ltd.普通股 10.本次交易之決定方式、價格決定之參考依據及決策單位: 元大證券(韓國)總經理 11.取得或處分有價證券標的公司每股淨值:不適用 12.有價證券標的公司私募參考價格與每股交易金額差距達20%以上:不適用 13.迄目前為止，累積持有本交易證券（含本次交易）之數量、金額、 持股比例及權利受限情形（如質押情形）: 累積數量：1,000,000單位 累積金額：韓圜100億元 持股比例：6.67% 權利受限情形：無 14.迄目前為止，私募有價證券投資（含本次交易）占公司最近期財 務報表中總資產及歸屬於母公司業主之權益之比例暨最近期財務報表中營運資金數額: 總資產比率：2.32% 股東權益比率：2.70% 營運資金：不適用 15.經理人及經紀費用: 支付予證券經紀商本案交易總金額之2.0%(韓圜200,000,000元)，作為經紀費用。 16.取得或處分之具體目的或用途: 業務需要 17.本次交易表示異議董事之意見: 不適用 18.本次交易為關係人交易: 否 19.董事會通過日期: 不適用 20.監察人承認或審計委員會同意日期: 不適用 21.本次交易會計師出具非合理性意見:不適用 22.會計師事務所名稱: 不適用 23.會計師姓名: 不適用 24.會計師開業證書字號: 不適用 25.其他敘明事項: 本公告匯率換算以韓圜兌新臺幣1:0.024657為準。",
+      "clause": "第24款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "3",
+        "enterDate": "1151126",
+        "marketKind": "sii",
+        "companyId": "2885"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151126-1",
+      "date": "2026-11-26",
+      "announced_date": "2026-11-26",
+      "fact_date": "2026-11-26",
+      "announced_time": "16:13:22",
+      "title": "元大金控代子公司元大證券公告向元大銀行原取得使用權資產 租賃範圍調整",
+      "description": "1. 原公告日期： 115/04/21 2. 簡述原公告申報內容： 元大證券向關係人元大銀行取得位於台中市北屯區崇德路二段46之2號、46之 3號及地下室6席停車位之使用權資產 (1)租賃面積：394.12坪 (2)每單位價格：新台幣470元/坪/月(含稅) (3)車位租金:新台幣2,000元/席/月(含稅) (4)租金總金額：新台幣197,236元/月(含稅) (5)使用權資產金額：新台幣11,337,064元 (6)租賃期間：民國115年5月1日至民國120年4月30日 3. 變動緣由及主要內容： 因業務需要，退租該址46之3號部分面積： (1)租賃範圍調整為臺中市崇德路二段46之2號整層、46之3號部分面積及地下 室6席停車位 (2)每月租金調整為新臺幣116,838元(含稅) (3)使用權資產總額調整為新臺幣5,887,315元 (4)上開調整預計自115年12月1日生效 4. 變動後對公司財務業務之影響： 無重大影響 5. 其他應敘明事項： 元大證券前於115/4/21公告原契約，115/10/19公告變更出租人",
+      "clause": "第20款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "enterDate": "1151126",
+        "marketKind": "sii",
+        "companyId": "2885"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151120-1",
+      "date": "2026-11-20",
+      "announced_date": "2026-11-20",
+      "fact_date": null,
+      "announced_time": "16:00:17",
+      "title": "元大金控公告115年第三季合併財務報告經董事會決議通過",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "enterDate": "1151120",
+        "marketKind": "sii",
+        "companyId": "2885"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151119-1",
+      "date": "2026-11-19",
+      "announced_date": "2026-11-19",
+      "fact_date": null,
+      "announced_time": "18:03:18",
+      "title": "元大金控代子公司元大財富管理(新加坡)公告 向關係人取得使用權資產",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "enterDate": "1151119",
+        "marketKind": "sii",
+        "companyId": "2885"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151117-1",
+      "date": "2026-11-17",
+      "announced_date": "2026-11-17",
+      "fact_date": null,
+      "announced_time": "16:28:23",
+      "title": "元大金控代子公司元大儲蓄銀行(韓國)公告取得 KG Capital Co., Ltd.發行之私募公司債",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "enterDate": "1151117",
+        "marketKind": "sii",
+        "companyId": "2885"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151111-2",
+      "date": "2026-11-11",
+      "announced_date": "2026-11-11",
+      "fact_date": null,
+      "announced_time": "15:11:14",
+      "title": "元大金控代子公司元大證券公告取得 華泰商業銀行股份有限公司115年度第2期次順位金融債券",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "2",
+        "enterDate": "1151111",
+        "marketKind": "sii",
+        "companyId": "2885"
       }
     },
     {
@@ -110,9 +194,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151111",
         "marketKind": "sii",
-        "enterDate": "1151111"
+        "companyId": "2885"
       }
     },
     {
@@ -131,9 +215,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151106",
         "marketKind": "sii",
-        "enterDate": "1151106"
+        "companyId": "2885"
       }
     },
     {
@@ -152,9 +236,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151103",
         "marketKind": "sii",
-        "enterDate": "1151103"
+        "companyId": "2885"
       }
     },
     {
@@ -173,9 +257,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "2",
-        "companyId": "2885",
+        "enterDate": "1151030",
         "marketKind": "sii",
-        "enterDate": "1151030"
+        "companyId": "2885"
       }
     },
     {
@@ -194,9 +278,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151030",
         "marketKind": "sii",
-        "enterDate": "1151030"
+        "companyId": "2885"
       }
     },
     {
@@ -215,9 +299,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151028",
         "marketKind": "sii",
-        "enterDate": "1151028"
+        "companyId": "2885"
       }
     },
     {
@@ -236,9 +320,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "2",
-        "companyId": "2885",
+        "enterDate": "1151022",
         "marketKind": "sii",
-        "enterDate": "1151022"
+        "companyId": "2885"
       }
     },
     {
@@ -257,9 +341,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151022",
         "marketKind": "sii",
-        "enterDate": "1151022"
+        "companyId": "2885"
       }
     },
     {
@@ -278,9 +362,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "5",
-        "companyId": "2885",
+        "enterDate": "1151019",
         "marketKind": "sii",
-        "enterDate": "1151019"
+        "companyId": "2885"
       }
     },
     {
@@ -299,9 +383,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "4",
-        "companyId": "2885",
+        "enterDate": "1151019",
         "marketKind": "sii",
-        "enterDate": "1151019"
+        "companyId": "2885"
       }
     },
     {
@@ -320,9 +404,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "3",
-        "companyId": "2885",
+        "enterDate": "1151019",
         "marketKind": "sii",
-        "enterDate": "1151019"
+        "companyId": "2885"
       }
     },
     {
@@ -341,9 +425,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "2",
-        "companyId": "2885",
+        "enterDate": "1151019",
         "marketKind": "sii",
-        "enterDate": "1151019"
+        "companyId": "2885"
       }
     },
     {
@@ -362,9 +446,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151019",
         "marketKind": "sii",
-        "enterDate": "1151019"
+        "companyId": "2885"
       }
     },
     {
@@ -383,9 +467,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151016",
         "marketKind": "sii",
-        "enterDate": "1151016"
+        "companyId": "2885"
       }
     },
     {
@@ -404,9 +488,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151014",
         "marketKind": "sii",
-        "enterDate": "1151014"
+        "companyId": "2885"
       }
     },
     {
@@ -425,93 +509,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "companyId": "2885",
+        "enterDate": "1151013",
         "marketKind": "sii",
-        "enterDate": "1151013"
-      }
-    },
-    {
-      "id": "mops-history-2885-1151007-1",
-      "date": "2026-10-07",
-      "announced_date": "2026-10-07",
-      "fact_date": null,
-      "announced_time": "16:40:48",
-      "title": "元大金控代元大證券(韓國)公告取得 KG Eco Solution Co., Ltd.發行之第4次 私募可交換公司債",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151007"
-      }
-    },
-    {
-      "id": "mops-history-2885-1151005-1",
-      "date": "2026-10-05",
-      "announced_date": "2026-10-05",
-      "fact_date": null,
-      "announced_time": "17:06:30",
-      "title": "元大金控代子公司元大證券公告取得 上海商業儲蓄銀行股份有限公司一百一十五年度第一期次順位金融債券",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151005"
-      }
-    },
-    {
-      "id": "mops-history-2885-1150930-6",
-      "date": "2026-09-30",
-      "announced_date": "2026-09-30",
-      "fact_date": null,
-      "announced_time": "21:47:11",
-      "title": "元大金控代子公司元大投信更正公告與利害關係人共同辦理 自有不動產都市更新案權利變換計畫",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "6",
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1150930"
-      }
-    },
-    {
-      "id": "mops-history-2885-1150930-5",
-      "date": "2026-09-30",
-      "announced_date": "2026-09-30",
-      "fact_date": null,
-      "announced_time": "21:38:56",
-      "title": "元大金控代子公司元大銀行更正公告與利害關係人共同辦理 自有不動產都市更新案權利變換計畫",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "5",
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1150930"
+        "companyId": "2885"
       }
     }
   ],
@@ -541,14 +541,14 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-11-26T12:32:06.475Z",
-      "row_count": 111,
+      "fetched_at": "2026-11-29T00:15:43.267Z",
+      "row_count": 3,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "fresh",
-      "fetched_at": "2026-11-25T12:35:34.536Z",
+      "cache_status": "updated",
+      "fetched_at": "2026-11-29T00:19:04.106Z",
       "row_count": 24,
       "detail_count": 4,
       "available": true
