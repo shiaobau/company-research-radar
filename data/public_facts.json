@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-11-29T00:15:46.621Z",
+  "generated_at": "2026-11-29T12:31:05.091Z",
   "note": "Display-only public facts generated from structured public datasets. Items without available source-backed data are omitted.",
   "sources": [
     {
@@ -204,7 +204,7 @@
     "twse-1231": {
       "ticker": "1231",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -250,7 +250,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 28,244 股；投信淨買賣 0 股；三大法人合計 43,912 股；融資餘額 220 張；融券餘額 0 張。",
+          "value": "2026-11-27：外資淨買賣 17,662 股；投信淨買賣 0 股；三大法人合計 20,566 股；融資餘額 220 張；融券餘額 0 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -288,7 +288,7 @@
     "twse-1707": {
       "ticker": "1707",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -334,7 +334,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 -6,689 股；投信淨買賣 1,000 股；三大法人合計 14,311 股；融資餘額 352 張；融券餘額 1 張。",
+          "value": "2026-11-27：外資淨買賣 -18,574 股；投信淨買賣 0 股；三大法人合計 -17,574 股；融資餘額 352 張；融券餘額 1 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -364,7 +364,7 @@
     "twse-2303": {
       "ticker": "2303",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -410,7 +410,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 -21,903,796 股；投信淨買賣 10,498,482 股；三大法人合計 -10,255,574 股；融資餘額 109,626 張；融券餘額 2,657 張。",
+          "value": "2026-11-27：外資淨買賣 -17,426,485 股；投信淨買賣 18,670,895 股；三大法人合計 141,436 股；融資餘額 109,626 張；融券餘額 2,657 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -440,7 +440,7 @@
     "twse-2308": {
       "ticker": "2308",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -486,7 +486,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 -4,413,134 股；投信淨買賣 1,193,397 股；三大法人合計 -3,117,849 股；融資餘額 9,385 張；融券餘額 68 張。",
+          "value": "2026-11-27：外資淨買賣 -2,084,427 股；投信淨買賣 41,000 股；三大法人合計 -2,082,927 股；融資餘額 9,385 張；融券餘額 68 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -524,7 +524,7 @@
     "twse-2330": {
       "ticker": "2330",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -570,7 +570,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 -18,134,229 股；投信淨買賣 1,176,315 股；三大法人合計 -15,496,623 股；融資餘額 28,191 張；融券餘額 42 張。",
+          "value": "2026-11-27：外資淨買賣 -8,710,559 股；投信淨買賣 912,051 股；三大法人合計 -7,206,085 股；融資餘額 28,191 張；融券餘額 42 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -600,7 +600,7 @@
     "twse-2885": {
       "ticker": "2885",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -646,7 +646,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 -6,919,581 股；投信淨買賣 2,516,000 股；三大法人合計 -3,312,959 股；融資餘額 1,456 張；融券餘額 50 張。",
+          "value": "2026-11-27：外資淨買賣 -6,017,099 股；投信淨買賣 3,154,000 股；三大法人合計 -2,346,724 股；融資餘額 1,456 張；融券餘額 50 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -676,7 +676,7 @@
     "twse-2886": {
       "ticker": "2886",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -722,7 +722,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 -46,479,265 股；投信淨買賣 30,606,000 股；三大法人合計 -14,070,400 股；融資餘額 2,138 張；融券餘額 50 張。",
+          "value": "2026-11-27：外資淨買賣 -27,460,405 股；投信淨買賣 21,203,000 股；三大法人合計 -5,034,251 股；融資餘額 2,138 張；融券餘額 50 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -752,7 +752,7 @@
     "tpex-3115": {
       "ticker": "3115",
       "market": "TPEx",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -827,7 +827,7 @@
     "twse-3481": {
       "ticker": "3481",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -873,7 +873,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 24,423,076 股；投信淨買賣 3,865 股；三大法人合計 26,655,065 股；融資餘額 220,174 張；融券餘額 2,044 張。",
+          "value": "2026-11-27：外資淨買賣 2,289,866 股；投信淨買賣 17,000 股；三大法人合計 2,015,556 股；融資餘額 220,174 張；融券餘額 2,044 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -903,7 +903,7 @@
     "tpex-6023": {
       "ticker": "6023",
       "market": "TPEx",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -987,7 +987,7 @@
     "tpex-8279": {
       "ticker": "8279",
       "market": "TPEx",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1071,7 +1071,7 @@
     "twse-9939": {
       "ticker": "9939",
       "market": "TWSE",
-      "generated_at": "2026-11-29T00:15:46.621Z",
+      "generated_at": "2026-11-29T12:31:05.091Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1117,7 +1117,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-11-26：外資淨買賣 -239,226 股；投信淨買賣 0 股；三大法人合計 -215,800 股；融資餘額 870 張；融券餘額 16 張。",
+          "value": "2026-11-27：外資淨買賣 86,235 股；投信淨買賣 0 股；三大法人合計 110,222 股；融資餘額 870 張；融券餘額 16 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
