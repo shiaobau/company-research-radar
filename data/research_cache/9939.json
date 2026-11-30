@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-11-29T12:32:08.372Z",
+  "collected_at": "2026-11-30T00:16:50.444Z",
   "company": {
     "id": "twse-9939",
     "ticker": "9939",
@@ -541,8 +541,8 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-11-29T12:31:03.195Z",
-      "row_count": 3,
+      "fetched_at": "2026-11-30T00:15:50.597Z",
+      "row_count": 5,
       "available": true
     },
     {
