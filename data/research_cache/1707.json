@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-11-30T12:35:19.810Z",
+  "collected_at": "2026-12-01T00:21:24.507Z",
   "company": {
     "id": "twse-1707",
     "ticker": "1707",
@@ -10,6 +10,21 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "f076239e8636e5a37fb6",
+      "date": "2026-11-30",
+      "announced_date": "2026-11-30",
+      "fact_date": "2026-11-30",
+      "announced_time": "172937",
+      "title": "代本公司重要子公司葡眾企業股份有限公司說明資安事件",
+      "description": "1.事實發生日:115/11/30 2.發生緣由:葡眾公司偵測到內部BPM系統遭異常網路攻擊， 導致少部分會員資料遭未經授權存取。 3.處理過程: (1)葡眾公司已協同外部資安顧問，立即關閉系統及啟動資安事件處理機制。 此非公司之核心系統，初步盤查會員資料低於百筆。 (2)已採取必要防護措施、啟動資安全面檢視及必要強化措施。 (3)將透過葡眾公司以email等通知方式，提醒受影響會員提高防詐騙警覺，避免損失。 4.預計可能損失或影響:經評估對財務、業務、營運無重大影響。 5.可能獲得保險理賠之金額:不適用。 6.改善情形及未來因應措施:葡眾公司繼續完成事件調查， 視調查結果採取必要因應措施，以提升資安等級。 7.其他應敘明事項:無。",
+      "clause": "第26款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
     {
       "id": "mops-history-1707-1151130-1",
       "date": "2026-11-30",
@@ -492,27 +507,6 @@
         "marketKind": "sii",
         "companyId": "1707"
       }
-    },
-    {
-      "id": "mops-history-1707-1150223-1",
-      "date": "2026-03-04",
-      "announced_date": "2026-03-04",
-      "fact_date": null,
-      "announced_time": "14:49:00",
-      "title": "公告本公司董事會決議召開115年股東常會",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=1707&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "enterDate": "1150223",
-        "marketKind": "sii",
-        "companyId": "1707"
-      }
     }
   ],
   "references": [
@@ -541,13 +535,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-11-30T12:32:51.874Z",
-      "row_count": 5,
+      "fetched_at": "2026-12-01T00:15:43.429Z",
+      "row_count": 132,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-11-30T12:35:39.622Z",
       "row_count": 24,
       "detail_count": 4,
