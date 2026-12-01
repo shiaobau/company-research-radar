@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-01T00:21:24.507Z",
+  "collected_at": "2026-12-01T12:33:15.939Z",
   "company": {
     "id": "tpex-3115",
     "ticker": "3115",
@@ -541,8 +541,8 @@
     {
       "source_id": "tpex_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-01T00:15:43.667Z",
-      "row_count": 4,
+      "fetched_at": "2026-12-01T12:32:37.580Z",
+      "row_count": 88,
       "available": true
     },
     {
