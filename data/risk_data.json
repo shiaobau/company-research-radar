@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-01T12:32:40.511Z",
+  "generated_at": "2026-12-02T00:15:50.049Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -53,7 +53,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -64,37 +64,19 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 1,
+      "event_count": 0,
       "negative_event_count": 0,
       "positive_event_count": 0,
-      "review_event_count": 1,
+      "review_event_count": 0,
       "negative_event_points": 0,
       "negative_event_categories": {},
       "disclosure_violation_count": 0,
-      "score": 91,
+      "score": 92,
       "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [
-        {
-          "date": "2026-11-30",
-          "announce_date": "2026-11-30",
-          "time": "172937",
-          "title": "代本公司重要子公司葡眾企業股份有限公司說明資安事件",
-          "clause": "第26款",
-          "description": "1.事實發生日:115/11/30 2.發生緣由:葡眾公司偵測到內部BPM系統遭異常網路攻擊， 導致少部分會員資料遭未經授權存取。 3.處理過程: (1)葡眾公司已協同外部資安顧問，立即關閉系統及啟動資安事件處理機制。 此非公司之核心系統，初步盤查會員資料低於百筆。 (2)已採取必要防護措施、啟動資安全面檢視及必要強化措施。 (3)將透過葡眾公司以email等通知方式，提醒受影響會員提高防詐騙警覺，避免損失。 4.預計可能損失或影響:經評估對財務、業務、營運無重大影響。 5.可能獲得保險理賠之金額:不適用。 6.改善情形及未來因應措施:葡眾公司繼續完成事件調查， 視調查結果採取必要因應措施，以提升資安等級。 7.其他應敘明事項:無。",
-          "source_id": "twse_material_events",
-          "sentiment": "review",
-          "risk_class": "review",
-          "risk_category": "clarification",
-          "risk_category_label": "澄清或說明",
-          "risk_points": 0,
-          "matched_patterns": [
-            "說明"
-          ]
-        }
-      ],
+      "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -117,7 +99,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -128,19 +110,54 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 1,
+      "event_count": 2,
       "negative_event_count": 0,
       "positive_event_count": 0,
-      "review_event_count": 0,
+      "review_event_count": 2,
       "negative_event_points": 0,
       "negative_event_categories": {},
       "disclosure_violation_count": 0,
-      "score": 92,
+      "score": 90,
       "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-01",
+          "announce_date": "2026-12-01",
+          "time": "174416",
+          "title": "本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東常會",
+          "clause": "第17款",
+          "description": "1.董事會決議日期:115/12/01 2.股東會召開日期:115/12/01 3.股東會召開地點:書面決議 4.召集事由一、報告事項:無 5.召集事由二、承認事項:承認2025年年度報表 6.召集事由三、討論事項:無 7.召集事由四、選舉事項:無 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
+          "source_id": "twse_material_events",
+          "sentiment": "review",
+          "risk_class": "review",
+          "risk_category": "routine",
+          "risk_category_label": "例行或權利事件",
+          "risk_points": 0,
+          "matched_patterns": [
+            "股東常會"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "announce_date": "2026-12-01",
+          "time": "174429",
+          "title": "本公司代子公司Delta International Holding Limited B.V.公告115年股東常會重要決議事項",
+          "clause": "第18款",
+          "description": "1.股東常會日期:115/12/01 2.重要決議事項一、盈餘分配或盈虧撥補:無 3.重要決議事項二、章程修訂:無 4.重要決議事項三、營業報告書及財務報表:承認2025年年度報表 5.重要決議事項四、董監事選舉:無 6.重要決議事項五、其他事項:無 7.其他應敘明事項:無",
+          "source_id": "twse_material_events",
+          "sentiment": "review",
+          "risk_class": "review",
+          "risk_category": "routine",
+          "risk_category_label": "例行或權利事件",
+          "risk_points": 0,
+          "matched_patterns": [
+            "股東常會"
+          ]
+        }
+      ],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -163,33 +180,10 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "twse-2885": {
       "ticker": "2885",
-      "market": "TWSE",
-      "status": "ok",
-      "source_ids": [
-        "twse_material_events",
-        "twse_disclosure_violations"
-      ],
-      "evidence_level": "high",
-      "event_count": 3,
-      "negative_event_count": 0,
-      "positive_event_count": 0,
-      "review_event_count": 0,
-      "negative_event_points": 0,
-      "negative_event_categories": {},
-      "disclosure_violation_count": 0,
-      "score": 92,
-      "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [],
-      "violations": [],
-      "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
-    },
-    "twse-2886": {
-      "ticker": "2886",
       "market": "TWSE",
       "status": "ok",
       "source_ids": [
@@ -209,7 +203,50 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
+    },
+    "twse-2886": {
+      "ticker": "2886",
+      "market": "TWSE",
+      "status": "ok",
+      "source_ids": [
+        "twse_material_events",
+        "twse_disclosure_violations"
+      ],
+      "evidence_level": "high",
+      "event_count": 1,
+      "negative_event_count": 1,
+      "positive_event_count": 0,
+      "review_event_count": 0,
+      "negative_event_points": 18,
+      "negative_event_categories": {
+        "regulatory_enforcement": 1
+      },
+      "disclosure_violation_count": 0,
+      "score": 76,
+      "rationale": "負向/待釐清重大訊息 1 則；未偵測到資訊申報違規。",
+      "events": [
+        {
+          "date": "2026-12-01",
+          "announce_date": "2026-12-01",
+          "time": "165851",
+          "title": "代本公司之子公司兆豐資產管理股份有限公司公告處分不動產",
+          "clause": "第20款",
+          "description": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 雲林縣斗六市科一段41地號 雲林縣斗六市科一段91建號 2.事實發生日:115/12/1~115/12/1 3.董事會通過日期: 不適用 4.其他核決日期: 核決層級:董事長核決 民國115年11月25日 5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額: 土地面積：13,260.92平方公尺(4,011.43坪) 建物面積：6,478.59平方公尺(1,959.77坪) 交易總金額：新台幣499,990,000元 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: 交易相對人：新特國際股份有限公司 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之 所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期 及移轉金額: 不適用 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係 人之取得及處分日期、價格及交易當時與公司之關係: 不適用 9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明 認列情形）: 新台幣1,800,000元 10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 依合約條件辦理 11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及 決策單位: 本次交易之決定方式：標前協議 本次交易價格決定之參考依據：鄰近市場實際成交行情及鑑價報告 本次交易價格決策單位：董事長核決 12.專業估價者事務所或公司名稱及其估價金額: 瑞普國際不動產估價師事務所 13.專業估價師姓名: 汪明陽 14.專業估價師開業證書字號: (113)北市估字第000340號 15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用 16.是否尚未取得估價報告:否或不適用 17.尚未取得估價報告之原因: 不適用 18.估價結果有重大差異時，其差異原因及會計師意見: 不適用 19.會計師事務所名稱: 不適用 20.會計師姓名: 不適用 21.會計師開業證書字號: 不適用 22.經紀人及經紀費用: 不適用 23.取得或處分之具體目的或用途: 本公司之主要營業活動 24.本次交易表示異議之董事之意見: 否 25.本次交易為關係人交易:否 26.監察人承認或審計委員會同意日期: 不適用 27.本次交易係向關係人取得不動產或其使用權資產:否 28.依「公開發行公司取得或處分資產處理準則」第十六條規定 評估之價格:不適用 29.依前項評估之價格較交易價格為低者，依同準則第十七條規 定評估之價格:不適用 30.前已就同一件事件發布重大訊息日期: 不適用 31.其他敘明事項: 無",
+          "source_id": "twse_material_events",
+          "sentiment": "negative",
+          "risk_class": "negative",
+          "risk_category": "regulatory_enforcement",
+          "risk_category_label": "監理處分或重大內控缺失",
+          "risk_points": 18,
+          "matched_patterns": [
+            "處分"
+          ]
+        }
+      ],
+      "violations": [],
+      "cache_status": "fresh",
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -232,7 +269,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -255,7 +292,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -278,7 +315,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -301,7 +338,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -324,7 +361,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-01T12:32:40.511Z"
+      "refreshed_at": "2026-12-02T00:15:50.049Z"
     }
   }
 }

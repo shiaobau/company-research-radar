@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-01T12:33:15.939Z",
+  "collected_at": "2026-12-02T00:16:42.200Z",
   "company": {
     "id": "twse-2308",
     "ticker": "2308",
@@ -11,19 +11,76 @@
   "collection_scope": "targeted_research_company",
   "events": [
     {
-      "id": "95cd499390882f3360c4",
-      "date": "2026-11-30",
-      "announced_date": "2026-11-30",
-      "fact_date": "2026-11-30",
-      "announced_time": "170007",
-      "title": "本公司代子公司台達電子(東莞)有限公司公告決議興建廠房相關事宜",
-      "description": "1.契約種類:工程合約 2.事實發生日:115/11/30~115/11/30 3.董事會通過日期: 民國115年11月30日 4.其他核決日期: 不適用 5.契約相對人及其與公司之關係: 工程契約相對人待確定後另行公告 6.契約主要內容（含契約總金額、預計參與投入之金額及契約起迄日期） 、限制條款及其他重要約定事項: 台達電子(東莞)有限公司董事會於民國115年11月30日決議通過興建廠房， 暫估工程總價款約人民幣2.86億元(含稅)，其他相關事宜待確定後另行公告 7.專業估價者事務所或公司名稱及其估價結果: 係租地委建，故不適用 8.不動產估價師姓名: 不適用 9.不動產估價師開業證書字號: 不適用 10.取得之具體目的: 因應未來業務發展所需 11.本次交易表示異議之董事意見: 無 12.本次交易為關係人交易:否 13.監察人承認或審計委員會同意日期: 不適用 14.估價報告是否為限定價格、特定價格或特殊價格:否或不適用 15.是否尚未取得估價報告:否或不適用 16.尚未取得估價報告之原因: 不適用 17.估價結果有重大差異時，其差異原因及會計師意見: 不適用 18.會計師事務所名稱: 不適用 19.會計師姓名: 不適用 20.會計師開業證書字號: 不適用 21.前已就同一件事件發布重大訊息日期: 不適用 22.其他敘明事項: 無",
-      "clause": "第20款",
+      "id": "ffa7c1393b059e944302",
+      "date": "2026-12-01",
+      "announced_date": "2026-12-01",
+      "fact_date": "2026-12-01",
+      "announced_time": "174429",
+      "title": "本公司代子公司Delta International Holding Limited B.V.公告115年股東常會重要決議事項",
+      "description": "1.股東常會日期:115/12/01 2.重要決議事項一、盈餘分配或盈虧撥補:無 3.重要決議事項二、章程修訂:無 4.重要決議事項三、營業報告書及財務報表:承認2025年年度報表 5.重要決議事項四、董監事選舉:無 6.重要決議事項五、其他事項:無 7.其他應敘明事項:無",
+      "clause": "第18款",
       "source_id": "twse_material_events",
       "source_type": "official_api_cache",
       "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed"
+    },
+    {
+      "id": "b0c2f1808ead51e27fd5",
+      "date": "2026-12-01",
+      "announced_date": "2026-12-01",
+      "fact_date": "2026-12-01",
+      "announced_time": "174416",
+      "title": "本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東常會",
+      "description": "1.董事會決議日期:115/12/01 2.股東會召開日期:115/12/01 3.股東會召開地點:書面決議 4.召集事由一、報告事項:無 5.召集事由二、承認事項:承認2025年年度報表 6.召集事由三、討論事項:無 7.召集事由四、選舉事項:無 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
+      "clause": "第17款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "mops-history-2308-1151201-2",
+      "date": "2026-12-01",
+      "announced_date": "2026-12-01",
+      "fact_date": "2026-12-01",
+      "announced_time": "17:44:29",
+      "title": "本公司代子公司Delta International Holding Limited B.V.公告115年股東常會重要決議事項",
+      "description": "1.股東常會日期:115/12/01 2.重要決議事項一、盈餘分配或盈虧撥補:無 3.重要決議事項二、章程修訂:無 4.重要決議事項三、營業報告書及財務報表:承認2025年年度報表 5.重要決議事項四、董監事選舉:無 6.重要決議事項五、其他事項:無 7.其他應敘明事項:無",
+      "clause": "第18款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151201",
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii"
+      }
+    },
+    {
+      "id": "mops-history-2308-1151201-1",
+      "date": "2026-12-01",
+      "announced_date": "2026-12-01",
+      "fact_date": "2026-12-01",
+      "announced_time": "17:44:16",
+      "title": "本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東常會",
+      "description": "1.董事會決議日期:115/12/01 2.股東會召開日期:115/12/01 3.股東會召開地點:書面決議 4.召集事由一、報告事項:無 5.召集事由二、承認事項:承認2025年年度報表 6.召集事由三、討論事項:無 7.召集事由四、選舉事項:無 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
+      "clause": "第17款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151201",
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
+      }
     },
     {
       "id": "mops-history-2308-1151130-1",
@@ -40,10 +97,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151130",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -61,52 +118,52 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151119",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
       "id": "mops-history-2308-1151118-2",
       "date": "2026-11-18",
       "announced_date": "2026-11-18",
-      "fact_date": "2026-11-18",
+      "fact_date": null,
       "announced_time": "16:34:43",
       "title": "本公司代子公司Delta Electronics Int'l (Singapore) Pte. Ltd.公告現金股利除息基準日",
-      "description": "1.董事會、股東會決議或公司決定日期:115/11/18 2.除權、息類別（請填入「除權」、「除息」或「除權息」）:除息 3.發放股利種類及金額:現金股利美金250,000,000元 4.除權（息）交易日:NA 5.最後過戶日:NA 6.停止過戶起始日期:NA 7.停止過戶截止日期:NA 8.除權（息）基準日:115/11/18 9.其他應敘明事項:無",
-      "clause": "第14款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "enterDate": "1151118",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
       "id": "mops-history-2308-1151118-1",
       "date": "2026-11-18",
       "announced_date": "2026-11-18",
-      "fact_date": "2026-11-18",
+      "fact_date": null,
       "announced_time": "16:34:06",
       "title": "本公司代子公司Delta Electronics Int'l (Singapore) Pte. Ltd.公告發放現金股利",
-      "description": "1.董事會決議日期:115/11/18 2.發放股利種類及金額:發放現金股利美金250,000,000元 3.其他應敘明事項:本公司持有Delta Electronics Int'l (Singapore) Pte. Ltd. 100% 股權。",
-      "clause": "第14款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151118",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -124,10 +181,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151116",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -145,10 +202,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151111",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -166,10 +223,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "enterDate": "1151110",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -187,10 +244,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151110",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -208,10 +265,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "enterDate": "1151109",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -229,10 +286,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151109",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -250,10 +307,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151106",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -271,10 +328,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151105",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -292,10 +349,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151103",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -313,10 +370,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "4",
         "enterDate": "1151030",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "4",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -334,10 +391,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "3",
         "enterDate": "1151030",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "3",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -355,10 +412,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "enterDate": "1151030",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -376,10 +433,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151030",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -397,10 +454,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "5",
         "enterDate": "1151028",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "5",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -418,10 +475,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "enterDate": "1151027",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     },
     {
@@ -439,73 +496,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151028",
         "serialNumber": "4",
-        "enterDate": "1151028",
-        "marketKind": "sii",
-        "companyId": "2308"
-      }
-    },
-    {
-      "id": "mops-history-2308-1151028-3",
-      "date": "2026-10-28",
-      "announced_date": "2026-10-28",
-      "fact_date": null,
-      "announced_time": "18:17:22",
-      "title": "本公司代子公司Delta Electronics (Netherlands) B.V.公告董事會決議擬增資DHK",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "3",
-        "enterDate": "1151028",
-        "marketKind": "sii",
-        "companyId": "2308"
-      }
-    },
-    {
-      "id": "mops-history-2308-1151028-2",
-      "date": "2026-10-28",
-      "announced_date": "2026-10-28",
-      "fact_date": null,
-      "announced_time": "18:16:51",
-      "title": "本公司董事會決議增資DEN及其轉投資DHK",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "2",
-        "enterDate": "1151028",
-        "marketKind": "sii",
-        "companyId": "2308"
-      }
-    },
-    {
-      "id": "mops-history-2308-1151028-1",
-      "date": "2026-10-28",
-      "announced_date": "2026-10-28",
-      "fact_date": null,
-      "announced_time": "18:16:16",
-      "title": "本公司代子公司Delta Electronics Int'l (Singapore) Pte. Ltd.公告董事會決議擬 增資DEM",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "enterDate": "1151028",
-        "marketKind": "sii",
-        "companyId": "2308"
+        "companyId": "2308",
+        "marketKind": "sii"
       }
     }
   ],
@@ -535,14 +529,14 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-01T12:32:34.645Z",
-      "row_count": 132,
+      "fetched_at": "2026-12-02T00:15:48.325Z",
+      "row_count": 125,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "fresh",
-      "fetched_at": "2026-11-30T12:35:56.731Z",
+      "cache_status": "updated",
+      "fetched_at": "2026-12-02T00:17:12.019Z",
       "row_count": 24,
       "detail_count": 4,
       "available": true
