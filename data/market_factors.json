@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-02T00:15:50.049Z",
+  "generated_at": "2026-12-02T12:31:27.944Z",
   "note": "全市場背景因子。估值百分位依上市櫃官方產業全樣本計算；官方產業樣本不足 10 家時才回退為全市場模板樣本，兩者皆不使用觀察清單。資料僅供研究快照與回測，尚未納入核心分數。",
   "sources": [
     "twse_valuation",
@@ -15,7 +15,7 @@
     "research_company_count": 12,
     "valuation_count": 1961,
     "margin_count": 1868,
-    "institutional_count": 1838
+    "institutional_count": 1832
   },
   "companies": {
     "TWSE:1231": {
@@ -46,11 +46,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -146624,
+        "as_of": "2026-12-02",
+        "foreign_net_shares": 40457,
         "trust_net_shares": 0,
-        "dealer_net_shares": -5471,
-        "total_net_shares": -152095
+        "dealer_net_shares": -504,
+        "total_net_shares": 39953
       },
       "source_ids": [
         "twse_valuation",
@@ -87,11 +87,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": 37855,
+        "as_of": "2026-12-02",
+        "foreign_net_shares": -9410,
         "trust_net_shares": 0,
-        "dealer_net_shares": 18000,
-        "total_net_shares": 55855
+        "dealer_net_shares": 3000,
+        "total_net_shares": -6410
       },
       "source_ids": [
         "twse_valuation",
@@ -117,7 +117,7 @@
         "favorable_percentiles": {
           "pe_ratio": 72,
           "pb_ratio": 47,
-          "dividend_yield_pct": 66
+          "dividend_yield_pct": 65
         }
       },
       "margin": {
@@ -128,11 +128,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -24608349,
-        "trust_net_shares": 22253665,
-        "dealer_net_shares": 1041404,
-        "total_net_shares": -1313280
+        "as_of": "2026-12-02",
+        "foreign_net_shares": -32951668,
+        "trust_net_shares": 16067622,
+        "dealer_net_shares": -3510559,
+        "total_net_shares": -20394605
       },
       "source_ids": [
         "twse_valuation",
@@ -169,11 +169,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -25187,
-        "trust_net_shares": -421217,
-        "dealer_net_shares": -19801,
-        "total_net_shares": -466205
+        "as_of": "2026-12-02",
+        "foreign_net_shares": 1068435,
+        "trust_net_shares": -2233214,
+        "dealer_net_shares": -41595,
+        "total_net_shares": -1206374
       },
       "source_ids": [
         "twse_valuation",
@@ -197,9 +197,9 @@
         "pb_ratio": 8.45,
         "dividend_yield_pct": 0.96,
         "favorable_percentiles": {
-          "pe_ratio": 48,
-          "pb_ratio": 7,
-          "dividend_yield_pct": 34
+          "pe_ratio": 47,
+          "pb_ratio": 6,
+          "dividend_yield_pct": 33
         }
       },
       "margin": {
@@ -210,11 +210,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -1149375,
-        "trust_net_shares": -490787,
-        "dealer_net_shares": 186658,
-        "total_net_shares": -1453504
+        "as_of": "2026-12-02",
+        "foreign_net_shares": 6172426,
+        "trust_net_shares": -347795,
+        "dealer_net_shares": -402291,
+        "total_net_shares": 5422340
       },
       "source_ids": [
         "twse_valuation",
@@ -251,11 +251,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -4238062,
-        "trust_net_shares": 3086462,
-        "dealer_net_shares": -52945,
-        "total_net_shares": -1204545
+        "as_of": "2026-12-02",
+        "foreign_net_shares": 304071,
+        "trust_net_shares": 1182000,
+        "dealer_net_shares": 203968,
+        "total_net_shares": 1690039
       },
       "source_ids": [
         "twse_valuation",
@@ -292,11 +292,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -41057286,
-        "trust_net_shares": 43312231,
-        "dealer_net_shares": -921884,
-        "total_net_shares": 1333061
+        "as_of": "2026-12-02",
+        "foreign_net_shares": -33312093,
+        "trust_net_shares": 47614000,
+        "dealer_net_shares": 602187,
+        "total_net_shares": 14904094
       },
       "source_ids": [
         "twse_valuation",
@@ -315,9 +315,9 @@
         "sample_count": 210
       },
       "valuation": {
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-02",
         "pe_ratio": null,
-        "pb_ratio": 1,
+        "pb_ratio": 0.97,
         "dividend_yield_pct": 0,
         "favorable_percentiles": {
           "pe_ratio": null,
@@ -326,7 +326,13 @@
         }
       },
       "margin": null,
-      "institutional": null,
+      "institutional": {
+        "as_of": "2026-12-02",
+        "foreign_net_shares": 1000,
+        "trust_net_shares": 1000,
+        "dealer_net_shares": 0,
+        "total_net_shares": 1000
+      },
       "source_ids": [
         "tpex_valuation",
         "tpex_margin_balance",
@@ -349,7 +355,7 @@
         "pb_ratio": 1.23,
         "dividend_yield_pct": 2.78,
         "favorable_percentiles": {
-          "pe_ratio": 57,
+          "pe_ratio": 56,
           "pb_ratio": 60,
           "dividend_yield_pct": 67
         }
@@ -362,11 +368,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -13097845,
-        "trust_net_shares": 4893924,
-        "dealer_net_shares": 1723062,
-        "total_net_shares": -6480859
+        "as_of": "2026-12-02",
+        "foreign_net_shares": 2785346,
+        "trust_net_shares": -8991,
+        "dealer_net_shares": 384420,
+        "total_net_shares": 3160775
       },
       "source_ids": [
         "twse_valuation",
@@ -385,10 +391,10 @@
         "sample_count": 40
       },
       "valuation": {
-        "as_of": "2026-12-01",
-        "pe_ratio": 11.19,
-        "pb_ratio": 1.34,
-        "dividend_yield_pct": 6.73,
+        "as_of": "2026-12-02",
+        "pe_ratio": 11.15,
+        "pb_ratio": 1.33,
+        "dividend_yield_pct": 6.76,
         "favorable_percentiles": {
           "pe_ratio": 57,
           "pb_ratio": 40,
@@ -403,11 +409,11 @@
         "short_change_lots": -1
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -73309,
-        "trust_net_shares": -73309,
+        "as_of": "2026-12-02",
+        "foreign_net_shares": -32000,
+        "trust_net_shares": -32000,
         "dealer_net_shares": 0,
-        "total_net_shares": -73309
+        "total_net_shares": -32000
       },
       "source_ids": [
         "tpex_valuation",
@@ -426,10 +432,10 @@
         "sample_count": 158
       },
       "valuation": {
-        "as_of": "2026-12-01",
-        "pe_ratio": 10.56,
-        "pb_ratio": 0.9,
-        "dividend_yield_pct": 6.27,
+        "as_of": "2026-12-02",
+        "pe_ratio": 10.44,
+        "pb_ratio": 0.89,
+        "dividend_yield_pct": 6.35,
         "favorable_percentiles": {
           "pe_ratio": 82,
           "pb_ratio": 87,
@@ -444,11 +450,11 @@
         "short_change_lots": 0
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": 1000,
-        "trust_net_shares": 1000,
-        "dealer_net_shares": 2000,
-        "total_net_shares": 3000
+        "as_of": "2026-12-02",
+        "foreign_net_shares": -12000,
+        "trust_net_shares": -12000,
+        "dealer_net_shares": 0,
+        "total_net_shares": -12000
       },
       "source_ids": [
         "tpex_valuation",
@@ -472,8 +478,8 @@
         "pb_ratio": 1.67,
         "dividend_yield_pct": 5.17,
         "favorable_percentiles": {
-          "pe_ratio": 74,
-          "pb_ratio": 31,
+          "pe_ratio": 72,
+          "pb_ratio": 32,
           "dividend_yield_pct": 63
         }
       },
@@ -485,11 +491,11 @@
         "short_change_lots": null
       },
       "institutional": {
-        "as_of": "2026-12-01",
-        "foreign_net_shares": -140930,
-        "trust_net_shares": 30000,
-        "dealer_net_shares": 26553,
-        "total_net_shares": -84377
+        "as_of": "2026-12-02",
+        "foreign_net_shares": -202925,
+        "trust_net_shares": 35000,
+        "dealer_net_shares": -2523,
+        "total_net_shares": -170448
       },
       "source_ids": [
         "twse_valuation",
