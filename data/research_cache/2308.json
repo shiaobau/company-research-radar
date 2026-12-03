@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-02T12:32:08.996Z",
+  "collected_at": "2026-12-03T00:16:36.174Z",
   "company": {
     "id": "twse-2308",
     "ticker": "2308",
@@ -10,36 +10,6 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
-    {
-      "id": "ffa7c1393b059e944302",
-      "date": "2026-12-01",
-      "announced_date": "2026-12-01",
-      "fact_date": "2026-12-01",
-      "announced_time": "174429",
-      "title": "本公司代子公司Delta International Holding Limited B.V.公告115年股東常會重要決議事項",
-      "description": "1.股東常會日期:115/12/01 2.重要決議事項一、盈餘分配或盈虧撥補:無 3.重要決議事項二、章程修訂:無 4.重要決議事項三、營業報告書及財務報表:承認2025年年度報表 5.重要決議事項四、董監事選舉:無 6.重要決議事項五、其他事項:無 7.其他應敘明事項:無",
-      "clause": "第18款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "b0c2f1808ead51e27fd5",
-      "date": "2026-12-01",
-      "announced_date": "2026-12-01",
-      "fact_date": "2026-12-01",
-      "announced_time": "174416",
-      "title": "本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東常會",
-      "description": "1.董事會決議日期:115/12/01 2.股東會召開日期:115/12/01 3.股東會召開地點:書面決議 4.召集事由一、報告事項:無 5.召集事由二、承認事項:承認2025年年度報表 6.召集事由三、討論事項:無 7.召集事由四、選舉事項:無 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
-      "clause": "第17款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
     {
       "id": "mops-history-2308-1151201-2",
       "date": "2026-12-01",
@@ -501,6 +471,48 @@
         "companyId": "2308",
         "marketKind": "sii"
       }
+    },
+    {
+      "id": "mops-history-2308-1151028-3",
+      "date": "2026-10-28",
+      "announced_date": "2026-10-28",
+      "fact_date": null,
+      "announced_time": "18:17:22",
+      "title": "本公司代子公司Delta Electronics (Netherlands) B.V.公告董事會決議擬增資DHK",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151028",
+        "serialNumber": "3",
+        "companyId": "2308",
+        "marketKind": "sii"
+      }
+    },
+    {
+      "id": "mops-history-2308-1151028-2",
+      "date": "2026-10-28",
+      "announced_date": "2026-10-28",
+      "fact_date": null,
+      "announced_time": "18:16:51",
+      "title": "本公司董事會決議增資DEN及其轉投資DHK",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151028",
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii"
+      }
     }
   ],
   "references": [
@@ -529,8 +541,8 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-02T12:31:26.809Z",
-      "row_count": 125,
+      "fetched_at": "2026-12-03T00:15:50.626Z",
+      "row_count": 84,
       "available": true
     },
     {
