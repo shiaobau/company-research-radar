@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-06T00:17:28.201Z",
+  "collected_at": "2026-12-06T12:32:46.670Z",
   "company": {
     "id": "twse-2886",
     "ticker": "2886",
@@ -541,13 +541,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-06T00:15:42.867Z",
+      "fetched_at": "2026-12-06T12:31:05.712Z",
       "row_count": 1,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-06T00:18:35.766Z",
       "row_count": 24,
       "detail_count": 4,
