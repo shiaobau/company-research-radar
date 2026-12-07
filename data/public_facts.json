@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-06T12:31:07.337Z",
+  "generated_at": "2026-12-07T00:15:55.131Z",
   "note": "Display-only public facts generated from structured public datasets. Items without available source-backed data are omitted.",
   "sources": [
     {
@@ -204,7 +204,7 @@
     "twse-1231": {
       "ticker": "1231",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -288,7 +288,7 @@
     "twse-1707": {
       "ticker": "1707",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -364,7 +364,7 @@
     "twse-2303": {
       "ticker": "2303",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -440,7 +440,7 @@
     "twse-2308": {
       "ticker": "2308",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -516,7 +516,7 @@
     "twse-2330": {
       "ticker": "2330",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -592,7 +592,7 @@
     "twse-2885": {
       "ticker": "2885",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -668,7 +668,7 @@
     "twse-2886": {
       "ticker": "2886",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -744,7 +744,7 @@
     "tpex-3115": {
       "ticker": "3115",
       "market": "TPEx",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -828,7 +828,7 @@
     "twse-3481": {
       "ticker": "3481",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -904,7 +904,7 @@
     "tpex-6023": {
       "ticker": "6023",
       "market": "TPEx",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -980,7 +980,7 @@
     "tpex-8279": {
       "ticker": "8279",
       "market": "TPEx",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1064,7 +1064,7 @@
     "twse-9939": {
       "ticker": "9939",
       "market": "TWSE",
-      "generated_at": "2026-12-06T12:31:07.337Z",
+      "generated_at": "2026-12-07T00:15:55.131Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1094,7 +1094,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-04 收盤 123.5；區間報酬：20日 3.35%；60日 0%；當日量為 20 日均量 1.18 倍。",
+          "value": "2026-12-04 收盤 123.5；區間報酬：20日 3.35%；60日 -6.08%；當日量為 20 日均量 1.18 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
