@@ -3,7 +3,7 @@
   "timezone": "Asia/Taipei",
   "frequency": "weekday",
   "frequency_label": "平日",
-  "generated_at": "2026-12-08T00:17:27.750Z",
+  "generated_at": "2026-12-08T12:34:55.145Z",
   "current_run": null,
   "schedules": {
     "morning": {
@@ -68,7 +68,7 @@
         "slot": "evening",
         "label": "晚間完整更新",
         "status": "done",
-        "started_at": "2026-12-07T12:30:42.978Z",
+        "started_at": "2026-12-08T12:30:47.636Z",
         "steps": [
           {
             "script": "tools/source-cache.mjs",
@@ -77,16 +77,16 @@
               "--continue-on-error"
             ],
             "status": "done",
-            "started_at": "2026-12-07T12:30:42.979Z",
-            "finished_at": "2026-12-07T12:31:06.736Z",
-            "output_tail": "ated, 7 rows, 2026-12-07T12:31:01.994Z\ntpex_financial_balance_bd: updated, 7 rows, 2026-12-07T12:31:02.250Z\ntwse_financial_income_fh: updated, 13 rows, 2026-12-07T12:31:02.420Z\ntwse_financial_balance_fh: updated, 13 rows, 2026-12-07T12:31:02.592Z\ntpex_financial_income_fh: updated, 1 rows, 2026-12-07T12:31:02.831Z\ntpex_financial_balance_fh: updated, 1 rows, 2026-12-07T12:31:03.511Z\ntwse_financial_income_ins: updated, 5 rows, 2026-12-07T12:31:03.680Z\ntwse_financial_balance_ins: updated, 5 rows, 2026-12-07T12:31:03.849Z\ntpex_financial_income_ins: updated, 1 rows, 2026-12-07T12:31:04.082Z\ntpex_financial_balance_ins: updated, 1 rows, 2026-12-07T12:31:04.473Z\ntwse_material_events: updated, 3 rows, 2026-12-07T12:31:04.642Z\ntpex_material_events: updated, 4 rows, 2026-12-07T12:31:04.888Z\ntwse_major_shareholders: updated, 534 rows, 2026-12-07T12:31:05.067Z\ntpex_major_shareholders: updated, 723 rows, 2026-12-07T12:31:05.494Z\ntwse_insider_transfer: updated, 3 rows, 2026-12-07T12:31:05.664Z\ntpex_insider_transfer: updated, 1 rows, 2026-12-07T12:31:05.899Z\ntwse_disclosure_violations: updated, 41 rows, 2026-12-07T12:31:06.074Z\ntpex_disclosure_violations: updated, 20 rows, 2026-12-07T12:31:06.725Z\n"
+            "started_at": "2026-12-08T12:30:47.637Z",
+            "finished_at": "2026-12-08T12:31:25.809Z",
+            "output_tail": "ed, 7 rows, 2026-12-08T12:30:56.529Z\ntpex_financial_balance_bd: updated, 7 rows, 2026-12-08T12:30:56.692Z\ntwse_financial_income_fh: updated, 13 rows, 2026-12-08T12:30:56.834Z\ntwse_financial_balance_fh: updated, 13 rows, 2026-12-08T12:30:57.394Z\ntpex_financial_income_fh: updated, 1 rows, 2026-12-08T12:30:58.259Z\ntpex_financial_balance_fh: updated, 1 rows, 2026-12-08T12:30:58.796Z\ntwse_financial_income_ins: updated, 5 rows, 2026-12-08T12:30:58.937Z\ntwse_financial_balance_ins: updated, 5 rows, 2026-12-08T12:30:59.079Z\ntpex_financial_income_ins: updated, 1 rows, 2026-12-08T12:30:59.244Z\ntpex_financial_balance_ins: updated, 1 rows, 2026-12-08T12:30:59.409Z\ntwse_material_events: updated, 90 rows, 2026-12-08T12:30:59.578Z\ntpex_material_events: updated, 52 rows, 2026-12-08T12:30:59.774Z\ntwse_major_shareholders: updated, 714 rows, 2026-12-08T12:30:59.926Z\ntpex_major_shareholders: updated, 912 rows, 2026-12-08T12:31:02.358Z\ntwse_insider_transfer: updated, 7 rows, 2026-12-08T12:31:02.500Z\ntpex_insider_transfer: updated, 1 rows, 2026-12-08T12:31:24.369Z\ntwse_disclosure_violations: updated, 41 rows, 2026-12-08T12:31:25.596Z\ntpex_disclosure_violations: updated, 20 rows, 2026-12-08T12:31:25.795Z\n"
           },
           {
             "script": "tools/update-data.mjs",
             "args": [],
             "status": "done",
-            "started_at": "2026-12-07T12:31:06.737Z",
-            "finished_at": "2026-12-07T12:32:11.486Z",
+            "started_at": "2026-12-08T12:31:25.810Z",
+            "finished_at": "2026-12-08T12:32:38.246Z",
             "output_tail": "Generated objective data for 12 research companies.\n"
           },
           {
@@ -95,22 +95,22 @@
               "--retry"
             ],
             "status": "done",
-            "started_at": "2026-12-07T12:32:11.486Z",
-            "finished_at": "2026-12-07T12:32:11.514Z",
+            "started_at": "2026-12-08T12:32:38.247Z",
+            "finished_at": "2026-12-08T12:32:38.286Z",
             "output_tail": "}\n      ],\n      \"completed_count\": 6,\n      \"total_count\": 7\n    },\n    {\n      \"id\": \"twse-3481\",\n      \"ticker\": \"3481\",\n      \"name\": \"群創\",\n      \"status\": \"core_complete\",\n      \"missing_dimensions\": [\n        {\n          \"id\": \"industry\",\n          \"label\": \"產業證據調整\"\n        }\n      ],\n      \"completed_count\": 6,\n      \"total_count\": 7\n    },\n    {\n      \"id\": \"tpex-6023\",\n      \"ticker\": \"6023\",\n      \"name\": \"元大期貨\",\n      \"status\": \"core_complete\",\n      \"missing_dimensions\": [\n        {\n          \"id\": \"industry\",\n          \"label\": \"產業證據調整\"\n        }\n      ],\n      \"completed_count\": 6,\n      \"total_count\": 7\n    },\n    {\n      \"id\": \"tpex-8279\",\n      \"ticker\": \"8279\",\n      \"name\": \"生展\",\n      \"status\": \"core_complete\",\n      \"missing_dimensions\": [\n        {\n          \"id\": \"industry\",\n          \"label\": \"產業證據調整\"\n        }\n      ],\n      \"completed_count\": 6,\n      \"total_count\": 7\n    },\n    {\n      \"id\": \"twse-9939\",\n      \"ticker\": \"9939\",\n      \"name\": \"宏全\",\n      \"status\": \"core_complete\",\n      \"missing_dimensions\": [\n        {\n          \"id\": \"industry\",\n          \"label\": \"產業證據調整\"\n        }\n      ],\n      \"completed_count\": 6,\n      \"total_count\": 7\n    }\n  ]\n}\n"
           },
           {
             "script": "tools/targeted-collector.mjs",
             "args": [],
             "status": "done",
-            "started_at": "2026-12-07T12:32:11.515Z",
-            "finished_at": "2026-12-07T12:34:03.868Z",
+            "started_at": "2026-12-08T12:32:38.287Z",
+            "finished_at": "2026-12-08T12:34:55.144Z",
             "output_tail": "{\n  \"status\": \"done\",\n  \"companies\": 12,\n  \"researched_companies\": 12,\n  \"total_events\": 288,\n  \"cache\": \"data/research_cache\"\n}\n"
           }
         ],
         "progress_percent": 100,
         "current_step": null,
-        "finished_at": "2026-12-07T12:34:03.868Z",
+        "finished_at": "2026-12-08T12:34:55.145Z",
         "company_count": 12
       }
     },

@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=6023&firstin=true&step=1",
   "ticker": "6023",
-  "fetched_at": "2026-12-07T12:33:47.583Z",
+  "fetched_at": "2026-12-08T12:34:35.114Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -13,6 +13,27 @@
   "event_count": 24,
   "detail_count": 4,
   "events": [
+    {
+      "id": "mops-history-6023-1151208-1",
+      "date": "2026-12-08",
+      "announced_date": "2026-12-08",
+      "fact_date": "2026-12-08",
+      "announced_time": "13:50:11",
+      "title": "元大期貨公告115年11月份營運概況",
+      "description": "1.事實發生日:115/12/08 2.公司名稱:元大期貨股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由: 元大期貨公告115年11月份自結合併損益: (1)11月份稅前淨利：562,767仟元、每股稅前淨利1.44元。 (2)11月份稅後淨利：465,108仟元、每股稅後淨利1.19元。 (3)1至11月份累計稅前淨利：4,260,315 仟元、每股稅前淨利10.94元。 (4)1至11月份累計稅後淨利：3,381,148 仟元、每股稅後淨利8.68元。 以上資料係本公司自行結算結果，尚未經會計師查核簽證。 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司， 本則重大訊息同時符合證券交易法施行細則第7條第9款所定 對股東權益或證券價格有重大影響之事項):無",
+      "clause": "第53款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=6023&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "companyId": "6023",
+        "marketKind": "otc",
+        "enterDate": "1151208"
+      }
+    },
     {
       "id": "mops-history-6023-1151202-1",
       "date": "2026-12-02",
@@ -29,9 +50,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1151202",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1151202"
       }
     },
     {
@@ -50,9 +71,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1151117",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1151117"
       }
     },
     {
@@ -71,20 +92,20 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1151106",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1151106"
       }
     },
     {
       "id": "mops-history-6023-1151105-1",
       "date": "2026-11-05",
       "announced_date": "2026-11-05",
-      "fact_date": "2026-11-05",
+      "fact_date": null,
       "announced_time": "14:00:11",
       "title": "元大期貨公告115年第三季合併財務報告經董事會決議通過",
-      "description": "1.提報董事會或經董事會決議日期:115/11/05 2.審計委員會通過日期:115/11/05 3.財務報告或年度自結財務資訊報導期間 起訖日期(XXX/XX/XX~XXX/XX/XX):115/01/01~115/09/30 4.1月1日累計至本期止營業收入(仟元):3,650,278 5.1月1日累計至本期止營業毛利(毛損) (仟元):不適用 6.1月1日累計至本期止營業利益(損失) (仟元):(715,300) 7.1月1日累計至本期止稅前淨利(淨損) (仟元):3,315,789 8.1月1日累計至本期止本期淨利(淨損) (仟元):2,622,548 9.1月1日累計至本期止歸屬於母公司業主淨利(損) (仟元):2,622,548 10.1月1日累計至本期止基本每股盈餘(損失) (元):6.97 11.期末總資產(仟元):351,172,262 12.期末總負債(仟元):323,852,905 13.期末歸屬於母公司業主之權益(仟元):27,319,357 14.其他應敘明事項:無",
-      "clause": "第31款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=6023&firstin=true&step=1&year=115",
@@ -92,9 +113,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1151105",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1151105"
       }
     },
     {
@@ -113,9 +134,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1151008",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1151008"
       }
     },
     {
@@ -134,9 +155,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "3",
-        "enterDate": "1150930",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150930"
       }
     },
     {
@@ -155,9 +176,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "2",
-        "enterDate": "1150930",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150930"
       }
     },
     {
@@ -176,9 +197,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150930",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150930"
       }
     },
     {
@@ -197,9 +218,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150929",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150929"
       }
     },
     {
@@ -218,9 +239,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150921",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150921"
       }
     },
     {
@@ -239,9 +260,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150908",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150908"
       }
     },
     {
@@ -260,9 +281,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150902",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150902"
       }
     },
     {
@@ -281,9 +302,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150827",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150827"
       }
     },
     {
@@ -302,9 +323,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "3",
-        "enterDate": "1150819",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150819"
       }
     },
     {
@@ -323,9 +344,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "2",
-        "enterDate": "1150819",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150819"
       }
     },
     {
@@ -344,9 +365,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150819",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150819"
       }
     },
     {
@@ -365,9 +386,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150807",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150807"
       }
     },
     {
@@ -386,9 +407,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150805",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150805"
       }
     },
     {
@@ -407,9 +428,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150729",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150729"
       }
     },
     {
@@ -428,9 +449,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150728",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150728"
       }
     },
     {
@@ -449,9 +470,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150723",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150723"
       }
     },
     {
@@ -470,9 +491,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "1",
-        "enterDate": "1150708",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150708"
       }
     },
     {
@@ -491,30 +512,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "serialNumber": "4",
-        "enterDate": "1150617",
+        "companyId": "6023",
         "marketKind": "otc",
-        "companyId": "6023"
-      }
-    },
-    {
-      "id": "mops-history-6023-1150617-2",
-      "date": "2026-06-17",
-      "announced_date": "2026-06-17",
-      "fact_date": null,
-      "announced_time": "13:51:41",
-      "title": "元大期貨公告董事會決議辦理現金增資發行普通股",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=6023&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "2",
-        "enterDate": "1150617",
-        "marketKind": "otc",
-        "companyId": "6023"
+        "enterDate": "1150617"
       }
     }
   ]
