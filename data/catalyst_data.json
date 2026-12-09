@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-09T00:15:46.548Z",
+  "generated_at": "2026-12-09T12:31:33.353Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -33,7 +33,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -50,7 +50,7 @@
       "rationale": "財務品質分數 75。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -67,7 +67,7 @@
       "rationale": "月營收分數 72；財務品質分數 74。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -84,7 +84,7 @@
       "rationale": "月營收分數 81；財務品質分數 69。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -101,7 +101,7 @@
       "rationale": "月營收分數 81；財務品質分數 79。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -118,7 +118,7 @@
       "rationale": "財務品質分數 89。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -151,7 +151,7 @@
         }
       ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -168,7 +168,7 @@
       "rationale": "月營收分數 79。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -185,7 +185,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -194,15 +194,31 @@
       "source_ids": [
         "tpex_material_events"
       ],
-      "evidence_level": "medium",
-      "event_count": 0,
+      "evidence_level": "high",
+      "event_count": 1,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 65,
+      "score": 68,
       "rationale": "財務品質分數 78。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-08",
+          "announce_date": "2026-12-08",
+          "time": "135011",
+          "title": "元大期貨公告115年11月份營運概況",
+          "clause": "第53款",
+          "description": "1.事實發生日:115/12/08 2.公司名稱:元大期貨股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由: 元大期貨公告115年11月份自結合併損益: (1)11月份稅前淨利：562,767仟元、每股稅前淨利1.44元。 (2)11月份稅後淨利：465,108仟元、每股稅後淨利1.19元。 (3)1至11月份累計稅前淨利：4,260,315 仟元、每股稅前淨利10.94元。 (4)1至11月份累計稅後淨利：3,381,148 仟元、每股稅後淨利8.68元。 以上資料係本公司自行結算結果，尚未經會計師查核簽證。 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司， 本則重大訊息同時符合證券交易法施行細則第7條第9款所定 對股東權益或證券價格有重大影響之事項):無",
+          "source_id": "tpex_material_events",
+          "sentiment": "neutral",
+          "risk_class": "neutral",
+          "risk_category": null,
+          "risk_category_label": null,
+          "risk_points": 0,
+          "matched_patterns": []
+        }
+      ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -219,7 +235,7 @@
       "rationale": "財務品質分數 71。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -236,7 +252,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T00:15:46.548Z"
+      "refreshed_at": "2026-12-09T12:31:33.353Z"
     }
   }
 }
