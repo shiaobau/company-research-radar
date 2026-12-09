@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-08T12:32:38.322Z",
+  "collected_at": "2026-12-09T00:16:32.602Z",
   "company": {
     "id": "twse-2886",
     "ticker": "2886",
@@ -10,6 +10,21 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "24f71e4da2ee49d7691f",
+      "date": "2026-12-08",
+      "announced_date": "2026-12-08",
+      "fact_date": "2026-12-08",
+      "announced_time": "180231",
+      "title": "代本公司之子公司兆豐票券金融公司公告董事長生效日",
+      "description": "1.董事會決議日期或發生變動日期:115/12/08 2.人員別（請輸入董事長或總經理）:董事長 3.舊任者姓名:不適用 4.舊任者簡歷:不適用 5.新任者姓名:張傳章 6.新任者簡歷:兆豐金融控股公司總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「職務調整」、「資遣」、 「退休」、「逝世」或「新任」）:新任 8.異動原因:新任 9.新任生效日期:115/12/08 10.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第6款所定對股東權益或證券價格有重大影響之事項): 經金融監督管理委員會115年12月08日金管銀控字第1150245823號函同意備查。",
+      "clause": "第6款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
     {
       "id": "mops-history-2886-1151208-1",
       "date": "2026-12-08",
@@ -492,27 +507,6 @@
         "marketKind": "sii",
         "enterDate": "1151110"
       }
-    },
-    {
-      "id": "mops-history-2886-1151106-1",
-      "date": "2026-11-06",
-      "announced_date": "2026-11-06",
-      "fact_date": null,
-      "announced_time": "15:29:32",
-      "title": "代本公司之子公司兆豐國際商業銀行股份有限公司公告 其董事會通過辦理115年度應分攤捐助財團法人中小企業信 用保證基金款項",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2886&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "companyId": "2886",
-        "marketKind": "sii",
-        "enterDate": "1151106"
-      }
     }
   ],
   "references": [
@@ -541,13 +535,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-08T12:30:59.578Z",
-      "row_count": 90,
+      "fetched_at": "2026-12-09T00:15:45.192Z",
+      "row_count": 117,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-08T12:34:07.365Z",
       "row_count": 24,
       "detail_count": 4,
