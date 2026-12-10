@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-09T12:31:33.353Z",
+  "generated_at": "2026-12-10T00:15:56.335Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -33,7 +33,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -50,7 +50,7 @@
       "rationale": "財務品質分數 75。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -67,7 +67,7 @@
       "rationale": "月營收分數 72；財務品質分數 74。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -76,15 +76,31 @@
       "source_ids": [
         "twse_material_events"
       ],
-      "evidence_level": "medium",
-      "event_count": 0,
+      "evidence_level": "high",
+      "event_count": 1,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 73,
+      "score": 76,
       "rationale": "月營收分數 81；財務品質分數 69。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-09",
+          "announce_date": "2026-12-09",
+          "time": "143153",
+          "title": "發布本公司115年11月份業績資料",
+          "clause": "第51款",
+          "description": "1.事實發生日:115/12/09 2.公司名稱:台達電子工業股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由:發布本公司115年11月份業績資料 6.因應措施:不適用 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第9款所定對股東權益或證券價格有重大影響之事項): 本公司115年11月份合併營業額為新台幣719.59億元，較去年同期合併營業額 新台幣505.43億元成長42.4%，較上月份合併營業額新台幣746.66億元減少3.6%； 115年1~11月份累積合併營業額為新台幣6,862.93億元，較去年同期累積合併營業 額新台幣5,011.99億元成長36.9%。",
+          "source_id": "twse_material_events",
+          "sentiment": "neutral",
+          "risk_class": "neutral",
+          "risk_category": null,
+          "risk_category_label": null,
+          "risk_points": 0,
+          "matched_patterns": []
+        }
+      ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -101,7 +117,7 @@
       "rationale": "月營收分數 81；財務品質分數 79。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -118,7 +134,7 @@
       "rationale": "財務品質分數 89。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -127,31 +143,15 @@
       "source_ids": [
         "twse_material_events"
       ],
-      "evidence_level": "high",
-      "event_count": 1,
+      "evidence_level": "medium",
+      "event_count": 0,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 60,
+      "score": 57,
       "rationale": "財務品質分數 79。",
-      "events": [
-        {
-          "date": "2026-12-08",
-          "announce_date": "2026-12-08",
-          "time": "180231",
-          "title": "代本公司之子公司兆豐票券金融公司公告董事長生效日",
-          "clause": "第6款",
-          "description": "1.董事會決議日期或發生變動日期:115/12/08 2.人員別（請輸入董事長或總經理）:董事長 3.舊任者姓名:不適用 4.舊任者簡歷:不適用 5.新任者姓名:張傳章 6.新任者簡歷:兆豐金融控股公司總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「職務調整」、「資遣」、 「退休」、「逝世」或「新任」）:新任 8.異動原因:新任 9.新任生效日期:115/12/08 10.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第6款所定對股東權益或證券價格有重大影響之事項): 經金融監督管理委員會115年12月08日金管銀控字第1150245823號函同意備查。",
-          "source_id": "twse_material_events",
-          "sentiment": "neutral",
-          "risk_class": "neutral",
-          "risk_category": null,
-          "risk_category_label": null,
-          "risk_points": 0,
-          "matched_patterns": []
-        }
-      ],
+      "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -168,7 +168,7 @@
       "rationale": "月營收分數 79。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -185,7 +185,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -218,7 +218,7 @@
         }
       ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -235,7 +235,7 @@
       "rationale": "財務品質分數 71。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -252,7 +252,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-09T12:31:33.353Z"
+      "refreshed_at": "2026-12-10T00:15:56.335Z"
     }
   }
 }
