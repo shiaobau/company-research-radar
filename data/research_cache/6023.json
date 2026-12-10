@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-10T00:16:45.519Z",
+  "collected_at": "2026-12-10T12:32:30.945Z",
   "company": {
     "id": "tpex-6023",
     "ticker": "6023",
@@ -10,21 +10,6 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
-    {
-      "id": "c45e591e6e6ddf0a0538",
-      "date": "2026-12-08",
-      "announced_date": "2026-12-08",
-      "fact_date": "2026-12-08",
-      "announced_time": "135011",
-      "title": "元大期貨公告115年11月份營運概況",
-      "description": "1.事實發生日:115/12/08 2.公司名稱:元大期貨股份有限公司 3.與公司關係(請輸入本公司或子公司):本公司 4.相互持股比例:不適用 5.發生緣由: 元大期貨公告115年11月份自結合併損益: (1)11月份稅前淨利：562,767仟元、每股稅前淨利1.44元。 (2)11月份稅後淨利：465,108仟元、每股稅後淨利1.19元。 (3)1至11月份累計稅前淨利：4,260,315 仟元、每股稅前淨利10.94元。 (4)1至11月份累計稅後淨利：3,381,148 仟元、每股稅後淨利8.68元。 以上資料係本公司自行結算結果，尚未經會計師查核簽證。 6.因應措施:無 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司， 本則重大訊息同時符合證券交易法施行細則第7條第9款所定 對股東權益或證券價格有重大影響之事項):無",
-      "clause": "第53款",
-      "source_id": "tpex_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
     {
       "id": "mops-history-6023-1151208-1",
       "date": "2026-12-08",
@@ -507,6 +492,27 @@
         "companyId": "6023",
         "marketKind": "otc"
       }
+    },
+    {
+      "id": "mops-history-6023-1150617-4",
+      "date": "2026-06-17",
+      "announced_date": "2026-06-17",
+      "fact_date": null,
+      "announced_time": "13:52:18",
+      "title": "元大期貨公告補充說明本公司於114年7月30日公告董事會 決議發行之無擔保次順位普通公司債發行條件",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=6023&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1150617",
+        "serialNumber": "4",
+        "companyId": "6023",
+        "marketKind": "otc"
+      }
     }
   ],
   "references": [
@@ -535,13 +541,13 @@
     {
       "source_id": "tpex_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-10T00:15:51.758Z",
-      "row_count": 59,
+      "fetched_at": "2026-12-10T12:31:16.481Z",
+      "row_count": 58,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-10T00:17:54.457Z",
       "row_count": 24,
       "detail_count": 4,

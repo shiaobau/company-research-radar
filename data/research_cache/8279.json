@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-10T00:16:45.519Z",
+  "collected_at": "2026-12-10T12:32:30.945Z",
   "company": {
     "id": "tpex-8279",
     "ticker": "8279",
@@ -541,13 +541,13 @@
     {
       "source_id": "tpex_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-10T00:15:51.758Z",
-      "row_count": 59,
+      "fetched_at": "2026-12-10T12:31:16.481Z",
+      "row_count": 58,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-10T00:18:00.509Z",
       "row_count": 24,
       "detail_count": 4,
