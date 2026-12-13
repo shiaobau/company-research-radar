@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-13T00:16:19.666Z",
+  "collected_at": "2026-12-13T12:31:31.720Z",
   "company": {
     "id": "twse-1707",
     "ticker": "1707",
@@ -541,13 +541,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-13T00:15:47.116Z",
+      "fetched_at": "2026-12-13T12:30:56.448Z",
       "row_count": 1,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-13T00:16:33.855Z",
       "row_count": 24,
       "detail_count": 4,
