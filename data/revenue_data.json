@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-13T12:30:58.524Z",
+  "generated_at": "2026-12-14T00:15:50.720Z",
   "sources": [
     {
       "id": "twse_monthly_revenue",
@@ -37,7 +37,7 @@
       "score": 60,
       "rationale": "2026-11 月營收 YoY 3.98%，MoM -1.48%，累計 YoY 2.74%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -58,7 +58,7 @@
       "score": 52,
       "rationale": "2026-11 月營收 YoY -5.91%，MoM 37.32%，累計 YoY -8.55%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -79,7 +79,7 @@
       "score": 72,
       "rationale": "2026-11 月營收 YoY 17.5%，MoM -0.98%，累計 YoY 16.44%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -100,7 +100,7 @@
       "score": 77,
       "rationale": "2026-11 月營收 YoY 42.37%，MoM -3.63%，累計 YoY 36.93%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -121,7 +121,7 @@
       "score": 77,
       "rationale": "2026-11 月營收 YoY 63.53%，MoM -4.26%，累計 YoY 45.29%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -140,7 +140,7 @@
       "cumulative_revenue_thousand_twd": 166553285,
       "cumulative_yoy_pct": 90.56,
       "score": 66,
-      "rationale": "2026-10 月營收 YoY 3.03%，MoM -13.72%，累計 YoY 90.56%。 本次端點未回傳資料，暫時保留上一版快取。 本次端點未回傳資料，暫時保留上一版快取。",
+      "rationale": "2026-10 月營收 YoY 3.03%，MoM -13.72%，累計 YoY 90.56%。 本次端點未回傳資料，暫時保留上一版快取。 本次端點未回傳資料，暫時保留上一版快取。 本次端點未回傳資料，暫時保留上一版快取。",
       "cache_status": "stale",
       "refreshed_at": "2026-12-10T12:31:18.702Z"
     },
@@ -163,7 +163,7 @@
       "score": 48,
       "rationale": "2026-11 月營收 YoY -13.87%，MoM -19.36%，累計 YoY 11.76%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -184,7 +184,7 @@
       "score": 81,
       "rationale": "2026-11 月營收 YoY 105.63%，MoM 58.91%，累計 YoY 91.14%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -205,7 +205,7 @@
       "score": 61,
       "rationale": "2026-11 月營收 YoY 2.43%，MoM -5.01%，累計 YoY 9.07%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -226,7 +226,7 @@
       "score": 81,
       "rationale": "2026-11 月營收 YoY 61.18%，MoM 65%，累計 YoY 35.41%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -247,7 +247,7 @@
       "score": 60,
       "rationale": "2026-11 月營收 YoY 16.77%，MoM -15.52%，累計 YoY -2.23%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -268,7 +268,7 @@
       "score": 72,
       "rationale": "2026-11 月營收 YoY 24.01%，MoM -1.71%，累計 YoY 5.93%。",
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-13T12:30:58.524Z"
+      "refreshed_at": "2026-12-14T00:15:50.720Z"
     }
   }
 }
