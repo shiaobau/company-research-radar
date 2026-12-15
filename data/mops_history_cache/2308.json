@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1",
   "ticker": "2308",
-  "fetched_at": "2026-12-14T12:34:47.012Z",
+  "fetched_at": "2026-12-15T12:35:38.516Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -13,6 +13,27 @@
   "event_count": 24,
   "detail_count": 4,
   "events": [
+    {
+      "id": "mops-history-2308-1151215-1",
+      "date": "2026-12-15",
+      "announced_date": "2026-12-15",
+      "fact_date": "2026-12-15",
+      "announced_time": "18:40:06",
+      "title": "本公司代子公司Delta America Ltd.公告擬取得土地及建物",
+      "description": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 坐落7033 Louis Stephens Drive, Morrisville, NC 27560, USA土地及建物 2.事實發生日:115/12/15~115/12/15 3.董事會通過日期: 民國115年12月14日 4.其他核決日期: 不適用 5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額: 土地面積：約27.23英畝 建物面積：約211,203平方英尺 交易總金額：約美金64.5佰萬元 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: 交易相對人：Et Raleigh, LLC 與公司之關係：無 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之 所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期 及移轉金額: 不適用 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係 人之取得及處分日期、價格及交易當時與公司之關係: 不適用 9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明 認列情形）: 不適用 10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 交付或付款條件：依買賣雙方所簽訂之契約約定付款 契約限制條款及其他重要約定：依買賣雙方所簽訂之契約履行 11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及 決策單位: Delta America Ltd.董事會參考專業估價機構之估價金額及市場行情等因素後決議辦理 12.專業估價者事務所或公司名稱及其估價金額: (一)專業估價者事務所 事務所名稱：CBRE, Inc. 估價金額：美金67.6佰萬元 (二)專業估價者事務所 事務所名稱：JLL Valuation & Advisory Services, LLC 估價金額：美金93.4佰萬元 13.專業估價師姓名: (一) CBRE, Inc.：Alan McNulty及Alden Mueller (二) JLL Valuation & Advisory Services, LLC：Anthony Haake及Nicholas Askew 14.專業估價師開業證書字號: (一)北卡羅來納州A5991及北卡羅來納州A8138 (二)北卡羅來納州11963及北卡羅來納州11966 15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用 16.是否尚未取得估價報告:否或不適用 17.尚未取得估價報告之原因: 不適用 18.估價結果有重大差異時，其差異原因及會計師意見: 不適用 19.會計師事務所名稱: 不適用 20.會計師姓名: 不適用 21.會計師開業證書字號: 不適用 22.經紀人及經紀費用: 經紀人為Jason High及Bill Sandridge並由賣方支付經紀費用 23.取得或處分之具體目的或用途: 因應營運需求 24.本次交易表示異議之董事之意見: 無 25.本次交易為關係人交易:否 26.監察人承認或審計委員會同意日期: 不適用 27.本次交易係向關係人取得不動產或其使用權資產:否 28.依「公開發行公司取得或處分資產處理準則」第十六條規定 評估之價格:不適用 29.依前項評估之價格較交易價格為低者，依同準則第十七條規 定評估之價格:不適用 30.前已就同一件事件發布重大訊息日期: 不適用 31.其他敘明事項: 經子公司Delta America Ltd.董事會於美國時間西元2026年12月14日(台灣時間民國115年 12月15日)決議通過。",
+      "clause": "第20款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "marketKind": "sii",
+        "companyId": "2308",
+        "serialNumber": "1",
+        "enterDate": "1151215"
+      }
+    },
     {
       "id": "mops-history-2308-1151208-1",
       "date": "2026-12-09",
@@ -28,10 +49,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151208",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151208"
       }
     },
     {
@@ -49,10 +70,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151207",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151207"
       }
     },
     {
@@ -70,31 +91,31 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151203",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151203"
       }
     },
     {
       "id": "mops-history-2308-1151201-2",
       "date": "2026-12-01",
       "announced_date": "2026-12-01",
-      "fact_date": "2026-12-01",
+      "fact_date": null,
       "announced_time": "17:44:29",
       "title": "本公司代子公司Delta International Holding Limited B.V.公告115年股東常會重要決議事項",
-      "description": "1.股東常會日期:115/12/01 2.重要決議事項一、盈餘分配或盈虧撥補:無 3.重要決議事項二、章程修訂:無 4.重要決議事項三、營業報告書及財務報表:承認2025年年度報表 5.重要決議事項四、董監事選舉:無 6.重要決議事項五、其他事項:無 7.其他應敘明事項:無",
-      "clause": "第18款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151201",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151201"
       }
     },
     {
@@ -112,10 +133,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151201",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151201"
       }
     },
     {
@@ -133,10 +154,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151130",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151130"
       }
     },
     {
@@ -154,10 +175,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151119",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151119"
       }
     },
     {
@@ -175,10 +196,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151118",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151118"
       }
     },
     {
@@ -196,10 +217,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151118",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151118"
       }
     },
     {
@@ -217,10 +238,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151116",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151116"
       }
     },
     {
@@ -238,10 +259,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151111",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151111"
       }
     },
     {
@@ -259,10 +280,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151110",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151110"
       }
     },
     {
@@ -280,10 +301,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151110",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151110"
       }
     },
     {
@@ -301,10 +322,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151109",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151109"
       }
     },
     {
@@ -322,10 +343,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151109",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151109"
       }
     },
     {
@@ -343,10 +364,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151106",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151106"
       }
     },
     {
@@ -364,10 +385,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151105",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151105"
       }
     },
     {
@@ -385,10 +406,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151103",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151103"
       }
     },
     {
@@ -406,10 +427,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151030",
-        "serialNumber": "4",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "4",
+        "enterDate": "1151030"
       }
     },
     {
@@ -427,10 +448,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151030",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "3",
+        "enterDate": "1151030"
       }
     },
     {
@@ -448,10 +469,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151030",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151030"
       }
     },
     {
@@ -469,10 +490,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151030",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2308",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151030"
       }
     },
     {
@@ -490,31 +511,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151028",
+        "marketKind": "sii",
+        "companyId": "2308",
         "serialNumber": "5",
-        "companyId": "2308",
-        "marketKind": "sii"
-      }
-    },
-    {
-      "id": "mops-history-2308-1151027-1",
-      "date": "2026-10-28",
-      "announced_date": "2026-10-28",
-      "fact_date": null,
-      "announced_time": "18:20:48",
-      "title": "公告本公司115年第3季合併財務報告業經董事會通過",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "enterDate": "1151027",
-        "serialNumber": "1",
-        "companyId": "2308",
-        "marketKind": "sii"
+        "enterDate": "1151028"
       }
     }
   ]
