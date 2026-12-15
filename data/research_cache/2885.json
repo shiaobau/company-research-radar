@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-14T12:34:13.480Z",
+  "collected_at": "2026-12-15T00:16:43.196Z",
   "company": {
     "id": "twse-2885",
     "ticker": "2885",
@@ -10,6 +10,21 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "654291d314811d8563e6",
+      "date": "2026-12-14",
+      "announced_date": "2026-12-14",
+      "fact_date": "2026-12-14",
+      "announced_time": "173956",
+      "title": "元大金控代子公司元大證券公告向元鼎投資股份有限公司原取得 使用權資產租賃範圍調整及更正租賃期間",
+      "description": "1. 原公告日期： 114/12/23 2. 簡述原公告申報內容： 元大證券向元鼎投資股份有限公司取得臺北市中山區長春段一小段764及764-1等2筆 地號之新建大樓8樓B戶及9樓A、B戶辦公室與地下層B2及B3車位共14個： (1)租賃面積：929.18坪 (2)每月租金為新臺幣3,716,822元(含稅) (3)使用權資產金額為新臺幣401,109,281元 (4)租賃期間：租賃標的物完成綠建築履勘翌日起算10年 3. 變動緣由及主要內容： 因業務需要調整租賃面積及更正租賃期間： (1)租賃範圍調整為臺北市中山區長春段一小段764及764-1等2筆地號之新建大樓8樓 B戶辦公室與地下層B2及B3車位共11個 (2)調整後租賃面積：282.55坪 (3)每月租金調整為新臺幣1,169,765元(含稅) (4)使用權資產總額調整為新臺幣124,239,614元 (5)租賃期間：租賃標的物點交日起算10年 4. 變動後對公司財務業務之影響： 無重大影響 5. 其他應敘明事項： 實際內容以雙方簽訂增補契約為準，如有差異將另行公告。",
+      "clause": "第20款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
     {
       "id": "mops-history-2885-1151214-1",
       "date": "2026-12-14",
@@ -492,27 +507,6 @@
         "companyId": "2885",
         "marketKind": "sii"
       }
-    },
-    {
-      "id": "mops-history-2885-1151028-1",
-      "date": "2026-10-28",
-      "announced_date": "2026-10-28",
-      "fact_date": null,
-      "announced_time": "16:23:37",
-      "title": "元大金控補充公告法務長真除",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "enterDate": "1151028",
-        "serialNumber": "1",
-        "companyId": "2885",
-        "marketKind": "sii"
-      }
     }
   ],
   "references": [
@@ -541,13 +535,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-14T12:32:51.162Z",
-      "row_count": 4,
+      "fetched_at": "2026-12-15T00:15:48.202Z",
+      "row_count": 108,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-14T12:35:04.189Z",
       "row_count": 24,
       "detail_count": 4,
