@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-15T12:35:08.494Z",
+  "collected_at": "2026-12-16T00:16:37.874Z",
   "company": {
     "id": "twse-9939",
     "ticker": "9939",
@@ -10,21 +10,6 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
-    {
-      "id": "61ea13e0a0b7e876e953",
-      "date": "2026-12-14",
-      "announced_date": "2026-12-14",
-      "fact_date": "2026-12-14",
-      "announced_time": "175645",
-      "title": "代重要子公司宏全控股有限公司公告董事會新增對單一 企業宏全中國控股股份有限公司資金貸與金額達新台幣一千萬 以上且達本公司最近期財務報表淨值百分之二以上",
-      "description": "1.事實發生日:115/12/14 2.接受資金貸與之: (1)公司名稱:宏全中國控股股份有限公司 (2)與資金貸與他人公司之關係: 宏全中國控股股份有限公司係為宏全控股有限公司持有100%之子公司 (3)資金貸與之限額(仟元):12,120,031 (4)原資金貸與之餘額(仟元):4,008,317 (5)本次新增資金貸與之金額(仟元):2,315,261 (6)是否為董事會授權董事長對同一貸與對象分次撥貸或循環動用之資金貸與:否 (7)迄事實發生日止資金貸與餘額(仟元):6,323,578 (8)本次新增資金貸與之原因: 因前期借款到期償還所需 3.接受資金貸與公司所提供擔保品之: (1)內容: 無 (2)價值(仟元):0 4.接受資金貸與公司最近期財務報表之: (1)資本(仟元):467,849 (2)累積盈虧金額(仟元):4,378,074 5.計息方式: 2%+浮動利率 6.還款之: (1)條件: 無 (2)日期: 每筆借款期限以一年為限 7.迄事實發生日為止，資金貸與餘額(仟元): 6,971,156 8.迄事實發生日為止，資金貸與餘額占公開發行公司最近期財務報表淨值之比率: 32.84 9.公司貸與他人資金之來源: 子公司本身 10.其他應敘明事項: 無",
-      "clause": "第23款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
     {
       "id": "mops-history-9939-1151214-1",
       "date": "2026-12-14",
@@ -507,6 +492,27 @@
         "serialNumber": "1",
         "enterDate": "1150528"
       }
+    },
+    {
+      "id": "mops-history-9939-1150522-7",
+      "date": "2026-05-22",
+      "announced_date": "2026-05-22",
+      "fact_date": null,
+      "announced_time": "18:23:44",
+      "title": "代重要子公司宏全食品包裝（清新）有限公司公告 董監事異動案",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=9939&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "marketKind": "sii",
+        "companyId": "9939",
+        "serialNumber": "7",
+        "enterDate": "1150522"
+      }
     }
   ],
   "references": [
@@ -535,13 +541,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-15T12:32:21.620Z",
-      "row_count": 108,
+      "fetched_at": "2026-12-16T00:15:48.320Z",
+      "row_count": 149,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-15T12:36:47.877Z",
       "row_count": 24,
       "detail_count": 4,

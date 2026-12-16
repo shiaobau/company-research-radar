@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-15T12:32:54.045Z",
+  "generated_at": "2026-12-16T00:15:51.314Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -53,7 +53,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -76,85 +76,10 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "twse-2303": {
       "ticker": "2303",
-      "market": "TWSE",
-      "status": "ok",
-      "source_ids": [
-        "twse_material_events",
-        "twse_disclosure_violations"
-      ],
-      "evidence_level": "high",
-      "event_count": 4,
-      "negative_event_count": 0,
-      "positive_event_count": 0,
-      "review_event_count": 3,
-      "negative_event_points": 0,
-      "negative_event_categories": {},
-      "disclosure_violation_count": 0,
-      "score": 90,
-      "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [
-        {
-          "date": "2026-12-14",
-          "announce_date": "2026-12-14",
-          "time": "150736",
-          "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告董事會決議召開2026年第一次臨時股東會",
-          "clause": "第17款",
-          "description": "1.董事會決議日期:115/12/14 2.股東臨時會召開日期:115/12/14 3.股東臨時會召開地點:中國福建省廈門市翔安區萬家春路899號 4.召集事由一、報告事項:無 5.召集事由二、承認事項:無 6.召集事由三、討論事項:擬解除本公司董事之競業禁止限制 7.召集事由四、選舉事項:本公司董事會成員異動 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
-          "source_id": "twse_material_events",
-          "sentiment": "review",
-          "risk_class": "review",
-          "risk_category": "routine",
-          "risk_category_label": "例行或權利事件",
-          "risk_points": 0,
-          "matched_patterns": [
-            "股東會"
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "announce_date": "2026-12-14",
-          "time": "150822",
-          "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告2026年第一次臨時股東會重要決議事項",
-          "clause": "第18款",
-          "description": "1.股東臨時會日期:115/12/14 2.重要決議事項: (1)本公司董事會成員異動 (2)解除本公司董事之競業禁止限制 3.其他應敘明事項:無",
-          "source_id": "twse_material_events",
-          "sentiment": "review",
-          "risk_class": "review",
-          "risk_category": "routine",
-          "risk_category_label": "例行或權利事件",
-          "risk_points": 0,
-          "matched_patterns": [
-            "股東會"
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "announce_date": "2026-12-14",
-          "time": "150931",
-          "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告臨時股東會決議解除新任董事競業禁止之限制",
-          "clause": "第21款",
-          "description": "1.股東會決議日:115/12/14 2.許可從事競業行為之董事姓名及職稱:談文毅 董事 3.許可從事競業行為之項目: 聯華電子股份有限公司 副總經理 和艦芯片製造（蘇州）股份有限公司 董事 4.許可從事競業行為之期間:任職聯芯集成電路製造（廈門）有限公司董事之職務期間 5.決議情形（請依公司法第209條說明表決結果）:全體出席股東一致通過 6.所許可之競業行為如屬大陸地區事業之營業者，董事姓名及職稱 （非屬大陸地區事業之營業者，以下請輸〝不適用〞）: 談文毅 董事 7.所擔任該大陸地區事業之公司名稱及職務: 和艦芯片製造（蘇州）股份有限公司 董事 8.所擔任該大陸地區事業地址: 蘇州工業園區星華街333號 9.所擔任該大陸地區事業營業項目:集成電路製造銷售 10.對本公司財務業務之影響程度:無 11.董事如有對該大陸地區事業從事投資者，其投資金額及持股比例:不適用 12.其他應敘明事項:無",
-          "source_id": "twse_material_events",
-          "sentiment": "review",
-          "risk_class": "review",
-          "risk_category": "routine",
-          "risk_category_label": "例行或權利事件",
-          "risk_points": 0,
-          "matched_patterns": [
-            "股東會"
-          ]
-        }
-      ],
-      "violations": [],
-      "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
-    },
-    "twse-2308": {
-      "ticker": "2308",
       "market": "TWSE",
       "status": "ok",
       "source_ids": [
@@ -174,7 +99,30 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
+    },
+    "twse-2308": {
+      "ticker": "2308",
+      "market": "TWSE",
+      "status": "ok",
+      "source_ids": [
+        "twse_material_events",
+        "twse_disclosure_violations"
+      ],
+      "evidence_level": "high",
+      "event_count": 1,
+      "negative_event_count": 0,
+      "positive_event_count": 0,
+      "review_event_count": 0,
+      "negative_event_points": 0,
+      "negative_event_categories": {},
+      "disclosure_violation_count": 0,
+      "score": 92,
+      "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
+      "events": [],
+      "violations": [],
+      "cache_status": "fresh",
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -197,7 +145,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -208,37 +156,19 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 1,
+      "event_count": 0,
       "negative_event_count": 0,
       "positive_event_count": 0,
-      "review_event_count": 1,
+      "review_event_count": 0,
       "negative_event_points": 0,
       "negative_event_categories": {},
       "disclosure_violation_count": 0,
-      "score": 91,
+      "score": 92,
       "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [
-        {
-          "date": "2026-12-14",
-          "announce_date": "2026-12-14",
-          "time": "173956",
-          "title": "元大金控代子公司元大證券公告向元鼎投資股份有限公司原取得 使用權資產租賃範圍調整及更正租賃期間",
-          "clause": "第20款",
-          "description": "1. 原公告日期： 114/12/23 2. 簡述原公告申報內容： 元大證券向元鼎投資股份有限公司取得臺北市中山區長春段一小段764及764-1等2筆 地號之新建大樓8樓B戶及9樓A、B戶辦公室與地下層B2及B3車位共14個： (1)租賃面積：929.18坪 (2)每月租金為新臺幣3,716,822元(含稅) (3)使用權資產金額為新臺幣401,109,281元 (4)租賃期間：租賃標的物完成綠建築履勘翌日起算10年 3. 變動緣由及主要內容： 因業務需要調整租賃面積及更正租賃期間： (1)租賃範圍調整為臺北市中山區長春段一小段764及764-1等2筆地號之新建大樓8樓 B戶辦公室與地下層B2及B3車位共11個 (2)調整後租賃面積：282.55坪 (3)每月租金調整為新臺幣1,169,765元(含稅) (4)使用權資產總額調整為新臺幣124,239,614元 (5)租賃期間：租賃標的物點交日起算10年 4. 變動後對公司財務業務之影響： 無重大影響 5. 其他應敘明事項： 實際內容以雙方簽訂增補契約為準，如有差異將另行公告。",
-          "source_id": "twse_material_events",
-          "sentiment": "review",
-          "risk_class": "review",
-          "risk_category": "correction",
-          "risk_category_label": "更正或補充",
-          "risk_points": 0,
-          "matched_patterns": [
-            "更正"
-          ]
-        }
-      ],
+      "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -261,7 +191,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -284,7 +214,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -295,7 +225,7 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 0,
+      "event_count": 2,
       "negative_event_count": 0,
       "positive_event_count": 0,
       "review_event_count": 0,
@@ -307,7 +237,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -330,7 +260,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -353,7 +283,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -364,7 +294,7 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 1,
+      "event_count": 0,
       "negative_event_count": 0,
       "positive_event_count": 0,
       "review_event_count": 0,
@@ -376,7 +306,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-15T12:32:54.045Z"
+      "refreshed_at": "2026-12-16T00:15:51.314Z"
     }
   }
 }

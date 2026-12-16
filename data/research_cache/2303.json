@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-15T12:35:08.494Z",
+  "collected_at": "2026-12-16T00:16:37.874Z",
   "company": {
     "id": "twse-2303",
     "ticker": "2303",
@@ -10,66 +10,6 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
-    {
-      "id": "c7afc887b0254f5b39c2",
-      "date": "2026-12-14",
-      "announced_date": "2026-12-14",
-      "fact_date": "2026-12-14",
-      "announced_time": "150931",
-      "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告臨時股東會決議解除新任董事競業禁止之限制",
-      "description": "1.股東會決議日:115/12/14 2.許可從事競業行為之董事姓名及職稱:談文毅 董事 3.許可從事競業行為之項目: 聯華電子股份有限公司 副總經理 和艦芯片製造（蘇州）股份有限公司 董事 4.許可從事競業行為之期間:任職聯芯集成電路製造（廈門）有限公司董事之職務期間 5.決議情形（請依公司法第209條說明表決結果）:全體出席股東一致通過 6.所許可之競業行為如屬大陸地區事業之營業者，董事姓名及職稱 （非屬大陸地區事業之營業者，以下請輸〝不適用〞）: 談文毅 董事 7.所擔任該大陸地區事業之公司名稱及職務: 和艦芯片製造（蘇州）股份有限公司 董事 8.所擔任該大陸地區事業地址: 蘇州工業園區星華街333號 9.所擔任該大陸地區事業營業項目:集成電路製造銷售 10.對本公司財務業務之影響程度:無 11.董事如有對該大陸地區事業從事投資者，其投資金額及持股比例:不適用 12.其他應敘明事項:無",
-      "clause": "第21款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "ffe9d1d0efb65ecc314e",
-      "date": "2026-12-14",
-      "announced_date": "2026-12-14",
-      "fact_date": "2026-12-14",
-      "announced_time": "150858",
-      "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告董事會成員異動",
-      "description": "1.發生變動日期:115/12/14 2.選任或變動人員別（請輸入法人董事、法人監察人、獨立董事、自然人董事 或自然人監察人）:自然人董事 3.舊任者職稱及姓名:董事 林偉聖 4.舊任者簡歷: 聯芯集成電路製造（廈門）有限公司 董事 5.新任者職稱及姓名:董事 談文毅 6.新任者簡歷: 聯華電子股份有限公司 副總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「逝世」或「新任」）: 解任及新任 8.異動原因:董事異動 9.新任者選任時持股數:不適用 10.原任期（例xx/xx/xx ~ xx/xx/xx）:114/08/12～116/04/21 11.新任生效日期:115/12/14 12.同任期董事變動比率:1/5 13.同任期獨立董事變動比率:不適用 14.同任期監察人變動比率:不適用 15.屬三分之一以上董事發生變動（請輸入是或否）:否 16.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第6款所定對股東權益或證券價格有重大影響之事項): 無",
-      "clause": "第6款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "8e309e59246ea17bf330",
-      "date": "2026-12-14",
-      "announced_date": "2026-12-14",
-      "fact_date": "2026-12-14",
-      "announced_time": "150822",
-      "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告2026年第一次臨時股東會重要決議事項",
-      "description": "1.股東臨時會日期:115/12/14 2.重要決議事項: (1)本公司董事會成員異動 (2)解除本公司董事之競業禁止限制 3.其他應敘明事項:無",
-      "clause": "第18款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "95118bfcf55be8f59bd9",
-      "date": "2026-12-14",
-      "announced_date": "2026-12-14",
-      "fact_date": "2026-12-14",
-      "announced_time": "150736",
-      "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告董事會決議召開2026年第一次臨時股東會",
-      "description": "1.董事會決議日期:115/12/14 2.股東臨時會召開日期:115/12/14 3.股東臨時會召開地點:中國福建省廈門市翔安區萬家春路899號 4.召集事由一、報告事項:無 5.召集事由二、承認事項:無 6.召集事由三、討論事項:擬解除本公司董事之競業禁止限制 7.召集事由四、選舉事項:本公司董事會成員異動 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
-      "clause": "第17款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
     {
       "id": "mops-history-2303-1151214-4",
       "date": "2026-12-14",
@@ -489,6 +429,90 @@
         "serialNumber": "2",
         "enterDate": "1151028"
       }
+    },
+    {
+      "id": "mops-history-2303-1151028-1",
+      "date": "2026-10-28",
+      "announced_date": "2026-10-28",
+      "fact_date": null,
+      "announced_time": "17:00:12",
+      "title": "公告本公司董事會決議通過民國115年第三季合併財務報告",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "marketKind": "sii",
+        "companyId": "2303",
+        "serialNumber": "1",
+        "enterDate": "1151028"
+      }
+    },
+    {
+      "id": "mops-history-2303-1151022-1",
+      "date": "2026-10-23",
+      "announced_date": "2026-10-23",
+      "fact_date": null,
+      "announced_time": "16:24:53",
+      "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告總經理異動",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "marketKind": "sii",
+        "companyId": "2303",
+        "serialNumber": "1",
+        "enterDate": "1151022"
+      }
+    },
+    {
+      "id": "mops-history-2303-1151013-1",
+      "date": "2026-10-13",
+      "announced_date": "2026-10-13",
+      "fact_date": null,
+      "announced_time": "14:57:08",
+      "title": "本公司召開2026年第三季法人說明會",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "marketKind": "sii",
+        "companyId": "2303",
+        "serialNumber": "1",
+        "enterDate": "1151013"
+      }
+    },
+    {
+      "id": "mops-history-2303-1151007-1",
+      "date": "2026-10-07",
+      "announced_date": "2026-10-07",
+      "fact_date": null,
+      "announced_time": "14:40:13",
+      "title": "說明115年10月6日中時電子報報導",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "marketKind": "sii",
+        "companyId": "2303",
+        "serialNumber": "1",
+        "enterDate": "1151007"
+      }
     }
   ],
   "references": [
@@ -517,13 +541,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-15T12:32:21.620Z",
-      "row_count": 108,
+      "fetched_at": "2026-12-16T00:15:48.320Z",
+      "row_count": 149,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-15T12:35:31.620Z",
       "row_count": 24,
       "detail_count": 4,
