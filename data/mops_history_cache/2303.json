@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1",
   "ticker": "2303",
-  "fetched_at": "2026-12-15T12:35:31.620Z",
+  "fetched_at": "2026-12-16T12:36:34.247Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -13,6 +13,48 @@
   "event_count": 24,
   "detail_count": 4,
   "events": [
+    {
+      "id": "mops-history-2303-1151216-2",
+      "date": "2026-12-16",
+      "announced_date": "2026-12-16",
+      "fact_date": "2026-12-16",
+      "announced_time": "18:02:49",
+      "title": "公告本公司取得無形資產之相關資料",
+      "description": "1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件，如股息率等）: 無形資產-矽智財 2.事實發生日:115/6/9~115/12/16 3.董事會通過日期: 民國115年12月16日 4.其他核決日期: 不適用 5.交易數量、每單位價格及交易總金額: 交易單位數量：一批； 每單位平均價格：新台幣319,165,000元； 總金額：新台幣319,165,000元。 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之 關係人者，得免揭露其姓名）: 智原科技股份有限公司；關聯企業。 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移 轉之所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次 移轉日期及移轉金額: 選定關係人為交易對象之原因：其IP產品具備完整矽智財量產驗證紀錄 （Silicon-proven），與本公司現行晶片架構相容性高，且雙方具備多 年合作基礎，於工具鏈支援及技術整合效率良好，此IP授權具備高度商業 合理性與經濟效益； 前次移轉之所有人及其與公司及交易相對人間相互之關係：不適用； 前次移轉日期及移轉金額：不適用。 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係人之取 得及處分日期、價格及交易當時與公司之關係: 不適用 9.本次係處分債權之相關事項（含處分之債權附隨擔保品種類、處分債權 如有屬對關係人債權者尚需公告關係人名稱及本次處分該關係人之債權 帳面金額: 不適用 10.處分利益（或損失）（取得有價證券者不適用）（原遞延者應列表說明 認列情形）: 不適用 11.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 依訂單條件付款。契約限制條款:無。其他重要約定事項:無。 12.本次交易之決定方式、價格決定之參考依據及決策單位: 交易決定方式:議價。 價格決定之參考依據:按市場行情。 決策單位:依公司核決權限。 13.取得或處分有價證券標的公司每股淨值: 不適用 14.迄目前為止，累積持有本交易證券（含本次交易）之數量、金額、持股 比例及權利受限情形（如質押情形）: 不適用 15.迄目前為止，依「公開發行公司取得或處分資產處理準則」第三條所列 之有價證券投資（含本次交易）占公司最近期財務報表中總資產及歸屬 於母公司業主之權益之比例暨最近期財務報表中營運資金數額（註二）: 不適用 16.經紀人及經紀費用: 無 17.取得或處分之具體目的或用途: 供研發及生產使用 18.本次交易表示異議董事之意見: 不適用 19.本次交易為關係人交易:是 20.監察人承認或審計委員會同意日期: 民國115年12月16日 21.本次交易會計師出具非合理性意見:否 22.會計師事務所名稱: 高威聯合會計師事務所 23.會計師姓名: 蔡文精 24.會計師開業證書字號: 台財證登(六)字第一四九四號 25.是否涉及營運模式變更:否 26.營運模式變更說明: 不適用 27.過去一年及預計未來一年內與交易相對人交易情形: 視公司營運需求 28.資金來源: 營運資金 29.前已就同一件事件發布重大訊息日期: 不適用 30.其他敘明事項: 無",
+      "clause": "第20款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151216",
+        "marketKind": "sii",
+        "companyId": "2303",
+        "serialNumber": "2"
+      }
+    },
+    {
+      "id": "mops-history-2303-1151216-1",
+      "date": "2026-12-16",
+      "announced_date": "2026-12-16",
+      "fact_date": "2026-12-16",
+      "announced_time": "18:00:38",
+      "title": "本公司董事會通過資本預算執行案",
+      "description": "1.董事會或股東會決議日期:115/12/16 2.投資計畫內容:資本預算執行案 3.預計投資金額:新台幣138,926佰萬元 4.預計投資日期:依各資本支出預算案計畫 5.資金來源:營運資金 6.具體目的:供產能建置需求 7.其他應敘明事項:無",
+      "clause": "第15款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151216",
+        "marketKind": "sii",
+        "companyId": "2303",
+        "serialNumber": "1"
+      }
+    },
     {
       "id": "mops-history-2303-1151214-4",
       "date": "2026-12-14",
@@ -28,10 +70,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151214",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "4",
-        "enterDate": "1151214"
+        "serialNumber": "4"
       }
     },
     {
@@ -49,52 +91,52 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151214",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "3",
-        "enterDate": "1151214"
+        "serialNumber": "3"
       }
     },
     {
       "id": "mops-history-2303-1151214-2",
       "date": "2026-12-14",
       "announced_date": "2026-12-14",
-      "fact_date": "2026-12-14",
+      "fact_date": null,
       "announced_time": "15:08:22",
       "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告2026年第一次臨時股東會重要決議事項",
-      "description": "1.股東臨時會日期:115/12/14 2.重要決議事項: (1)本公司董事會成員異動 (2)解除本公司董事之競業禁止限制 3.其他應敘明事項:無",
-      "clause": "第18款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151214",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "2",
-        "enterDate": "1151214"
+        "serialNumber": "2"
       }
     },
     {
       "id": "mops-history-2303-1151214-1",
       "date": "2026-12-14",
       "announced_date": "2026-12-14",
-      "fact_date": "2026-12-14",
+      "fact_date": null,
       "announced_time": "15:07:36",
       "title": "代重要子公司聯芯集成電路製造（廈門）有限公司 公告董事會決議召開2026年第一次臨時股東會",
-      "description": "1.董事會決議日期:115/12/14 2.股東臨時會召開日期:115/12/14 3.股東臨時會召開地點:中國福建省廈門市翔安區萬家春路899號 4.召集事由一、報告事項:無 5.召集事由二、承認事項:無 6.召集事由三、討論事項:擬解除本公司董事之競業禁止限制 7.召集事由四、選舉事項:本公司董事會成員異動 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
-      "clause": "第17款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151214",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151214"
+        "serialNumber": "1"
       }
     },
     {
@@ -112,10 +154,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151210",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151210"
+        "serialNumber": "1"
       }
     },
     {
@@ -133,10 +175,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151204",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151204"
+        "serialNumber": "1"
       }
     },
     {
@@ -154,10 +196,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151127",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "3",
-        "enterDate": "1151127"
+        "serialNumber": "3"
       }
     },
     {
@@ -175,10 +217,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151127",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "2",
-        "enterDate": "1151127"
+        "serialNumber": "2"
       }
     },
     {
@@ -196,10 +238,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151127",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151127"
+        "serialNumber": "1"
       }
     },
     {
@@ -217,10 +259,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151126",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151126"
+        "serialNumber": "1"
       }
     },
     {
@@ -238,10 +280,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151117",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151117"
+        "serialNumber": "1"
       }
     },
     {
@@ -259,10 +301,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151113",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151113"
+        "serialNumber": "1"
       }
     },
     {
@@ -280,10 +322,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151111",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151111"
+        "serialNumber": "1"
       }
     },
     {
@@ -301,10 +343,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151110",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "3",
-        "enterDate": "1151110"
+        "serialNumber": "3"
       }
     },
     {
@@ -322,10 +364,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151110",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "2",
-        "enterDate": "1151110"
+        "serialNumber": "2"
       }
     },
     {
@@ -343,10 +385,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151110",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151110"
+        "serialNumber": "1"
       }
     },
     {
@@ -364,10 +406,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151103",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151103"
+        "serialNumber": "1"
       }
     },
     {
@@ -385,10 +427,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151028",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "5",
-        "enterDate": "1151028"
+        "serialNumber": "5"
       }
     },
     {
@@ -406,10 +448,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151028",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "3",
-        "enterDate": "1151028"
+        "serialNumber": "3"
       }
     },
     {
@@ -427,10 +469,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151028",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "2",
-        "enterDate": "1151028"
+        "serialNumber": "2"
       }
     },
     {
@@ -448,10 +490,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151028",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151028"
+        "serialNumber": "1"
       }
     },
     {
@@ -469,52 +511,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
+        "enterDate": "1151022",
         "marketKind": "sii",
         "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151022"
-      }
-    },
-    {
-      "id": "mops-history-2303-1151013-1",
-      "date": "2026-10-13",
-      "announced_date": "2026-10-13",
-      "fact_date": null,
-      "announced_time": "14:57:08",
-      "title": "本公司召開2026年第三季法人說明會",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151013"
-      }
-    },
-    {
-      "id": "mops-history-2303-1151007-1",
-      "date": "2026-10-07",
-      "announced_date": "2026-10-07",
-      "fact_date": null,
-      "announced_time": "14:40:13",
-      "title": "說明115年10月6日中時電子報報導",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2303&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2303",
-        "serialNumber": "1",
-        "enterDate": "1151007"
+        "serialNumber": "1"
       }
     }
   ]
