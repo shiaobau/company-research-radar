@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-16T12:34:18.113Z",
+  "generated_at": "2026-12-17T00:16:24.378Z",
   "sources": [
     {
       "id": "twse_stock_day",
@@ -45,7 +45,7 @@
       "rationale": "近 253 個交易日，收盤 82.6，位於一年區間 27.35%，20 日報酬 -11.18%，60 日報酬 -41.83%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -74,7 +74,7 @@
       "rationale": "近 253 個交易日，收盤 74.4，位於一年區間 3.97%，20 日報酬 -4.86%，60 日報酬 -13.99%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
     "twse-1231": {
       "ticker": "1231",
@@ -103,36 +103,7 @@
       "rationale": "近 253 個交易日，收盤 68，位於一年區間 3.03%，20 日報酬 -3.13%，60 日報酬 -14.25%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
-    },
-    "twse-2330": {
-      "ticker": "2330",
-      "market": "TWSE",
-      "status": "ok",
-      "source_ids": [
-        "twse_stock_day"
-      ],
-      "evidence_level": "high",
-      "trading_days": 253,
-      "latest_trade_date": "2026-12-16",
-      "latest_close": 2020,
-      "year_high": 2585,
-      "year_low": 1410,
-      "price_range_basis": "近一年交易區間",
-      "scoring_high": 2585,
-      "scoring_low": 1410,
-      "position_pct": 51.91,
-      "ma20": 2143,
-      "ma60": 2316.08,
-      "return_20d_pct": -7.13,
-      "return_60d_pct": -15.13,
-      "average_volume_20d": 44034797,
-      "volume_ratio_20d": 0.93,
-      "score": 53,
-      "rationale": "近 253 個交易日，收盤 2020，位於一年區間 51.91%，20 日報酬 -7.13%，60 日報酬 -15.13%。",
-      "errors": [],
-      "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -161,7 +132,36 @@
       "rationale": "近 253 個交易日，收盤 971，位於一年區間 4.97%，20 日報酬 -8.4%，60 日報酬 -43.22%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
+    },
+    "twse-2330": {
+      "ticker": "2330",
+      "market": "TWSE",
+      "status": "ok",
+      "source_ids": [
+        "twse_stock_day"
+      ],
+      "evidence_level": "high",
+      "trading_days": 253,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 2020,
+      "year_high": 2585,
+      "year_low": 1410,
+      "price_range_basis": "近一年交易區間",
+      "scoring_high": 2585,
+      "scoring_low": 1410,
+      "position_pct": 51.91,
+      "ma20": 2143,
+      "ma60": 2316.08,
+      "return_20d_pct": -7.13,
+      "return_60d_pct": -15.13,
+      "average_volume_20d": 44034797,
+      "volume_ratio_20d": 0.93,
+      "score": 53,
+      "rationale": "近 253 個交易日，收盤 2020，位於一年區間 51.91%，20 日報酬 -7.13%，60 日報酬 -15.13%。",
+      "errors": [],
+      "cache_status": "fresh",
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -190,7 +190,7 @@
       "rationale": "近 253 個交易日，收盤 55，位於一年區間 51.13%，20 日報酬 -15.25%，60 日報酬 -20.75%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -219,7 +219,7 @@
       "rationale": "近 253 個交易日，收盤 46.95，位於一年區間 50.44%，20 日報酬 -10.74%，60 日報酬 -7.76%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -248,65 +248,36 @@
       "rationale": "近 253 個交易日，收盤 31.6，位於近 60 日區間 9.94%，20 日報酬 -13.54%，60 日報酬 -35.11%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
-    "tpex-3115": {
-      "ticker": "3115",
+    "tpex-8279": {
+      "ticker": "8279",
       "market": "TPEx",
       "status": "ok",
       "source_ids": [
         "tpex_trading_stock"
       ],
       "evidence_level": "high",
-      "trading_days": 226,
+      "trading_days": 250,
       "latest_trade_date": "2026-12-16",
-      "latest_close": 6.36,
-      "year_high": 11,
-      "year_low": 6.36,
+      "latest_close": 78.6,
+      "year_high": 137,
+      "year_low": 77.4,
       "price_range_basis": "近一年交易區間",
-      "scoring_high": 11,
-      "scoring_low": 6.36,
-      "position_pct": 0,
-      "ma20": 7.42,
-      "ma60": 7.78,
-      "return_20d_pct": -8.88,
-      "return_60d_pct": -24.01,
-      "average_volume_20d": 12850,
-      "volume_ratio_20d": 1.95,
-      "score": 42,
-      "rationale": "近 226 個交易日，收盤 6.36，位於一年區間 0%，20 日報酬 -8.88%，60 日報酬 -24.01%。",
+      "scoring_high": 137,
+      "scoring_low": 77.4,
+      "position_pct": 2.01,
+      "ma20": 78.68,
+      "ma60": 79.74,
+      "return_20d_pct": -1.13,
+      "return_60d_pct": 0.26,
+      "average_volume_20d": 15850,
+      "volume_ratio_20d": 0.5,
+      "score": 52,
+      "rationale": "近 250 個交易日，收盤 78.6，位於一年區間 2.01%，20 日報酬 -1.13%，60 日報酬 0.26%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
-    },
-    "twse-9939": {
-      "ticker": "9939",
-      "market": "TWSE",
-      "status": "ok",
-      "source_ids": [
-        "twse_stock_day"
-      ],
-      "evidence_level": "high",
-      "trading_days": 253,
-      "latest_trade_date": "2026-12-16",
-      "latest_close": 123,
-      "year_high": 144.5,
-      "year_low": 110,
-      "price_range_basis": "近一年交易區間",
-      "scoring_high": 144.5,
-      "scoring_low": 110,
-      "position_pct": 37.68,
-      "ma20": 120.55,
-      "ma60": 122.91,
-      "return_20d_pct": 4.24,
-      "return_60d_pct": -1.99,
-      "average_volume_20d": 1189502,
-      "volume_ratio_20d": 0.89,
-      "score": 64,
-      "rationale": "近 253 個交易日，收盤 123，位於一年區間 37.68%，20 日報酬 4.24%，60 日報酬 -1.99%。",
-      "errors": [],
-      "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -335,38 +306,65 @@
       "rationale": "近 253 個交易日，收盤 83.3，位於一年區間 18.48%，20 日報酬 4%，60 日報酬 -2%。",
       "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     },
-    "tpex-8279": {
-      "ticker": "8279",
+    "twse-9939": {
+      "ticker": "9939",
+      "market": "TWSE",
+      "status": "ok",
+      "source_ids": [
+        "twse_stock_day"
+      ],
+      "evidence_level": "high",
+      "trading_days": 253,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 123,
+      "year_high": 144.5,
+      "year_low": 110,
+      "price_range_basis": "近一年交易區間",
+      "scoring_high": 144.5,
+      "scoring_low": 110,
+      "position_pct": 37.68,
+      "ma20": 120.55,
+      "ma60": 122.91,
+      "return_20d_pct": 4.24,
+      "return_60d_pct": -1.99,
+      "average_volume_20d": 1189502,
+      "volume_ratio_20d": 0.89,
+      "score": 64,
+      "rationale": "近 253 個交易日，收盤 123，位於一年區間 37.68%，20 日報酬 4.24%，60 日報酬 -1.99%。",
+      "errors": [],
+      "cache_status": "fresh",
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
+    },
+    "tpex-3115": {
+      "ticker": "3115",
       "market": "TPEx",
       "status": "ok",
       "source_ids": [
         "tpex_trading_stock"
       ],
       "evidence_level": "high",
-      "trading_days": 230,
+      "trading_days": 226,
       "latest_trade_date": "2026-12-16",
-      "latest_close": 78.6,
-      "year_high": 137,
-      "year_low": 77.4,
+      "latest_close": 6.36,
+      "year_high": 11,
+      "year_low": 6.36,
       "price_range_basis": "近一年交易區間",
-      "scoring_high": 137,
-      "scoring_low": 77.4,
-      "position_pct": 2.01,
-      "ma20": 78.68,
-      "ma60": 79.74,
-      "return_20d_pct": -1.13,
-      "return_60d_pct": 0.26,
-      "average_volume_20d": 15850,
-      "volume_ratio_20d": 0.5,
-      "score": 52,
-      "rationale": "近 230 個交易日，收盤 78.6，位於一年區間 2.01%，20 日報酬 -1.13%，60 日報酬 0.26%。",
-      "errors": [
-        "2026-04: This operation was aborted"
-      ],
+      "scoring_high": 11,
+      "scoring_low": 6.36,
+      "position_pct": 0,
+      "ma20": 7.42,
+      "ma60": 7.78,
+      "return_20d_pct": -8.88,
+      "return_60d_pct": -24.01,
+      "average_volume_20d": 12850,
+      "volume_ratio_20d": 1.95,
+      "score": 42,
+      "rationale": "近 226 個交易日，收盤 6.36，位於一年區間 0%，20 日報酬 -8.88%，60 日報酬 -24.01%。",
+      "errors": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-16T12:34:18.113Z"
+      "refreshed_at": "2026-12-17T00:16:24.378Z"
     }
   }
 }
