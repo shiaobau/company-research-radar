@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-20T00:16:21.746Z",
+  "collected_at": "2026-12-20T12:33:14.083Z",
   "company": {
     "id": "tpex-6023",
     "ticker": "6023",
@@ -541,13 +541,13 @@
     {
       "source_id": "tpex_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-20T00:15:51.372Z",
-      "row_count": 87,
+      "fetched_at": "2026-12-20T12:32:12.244Z",
+      "row_count": 6,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-20T00:17:29.452Z",
       "row_count": 24,
       "detail_count": 4,
