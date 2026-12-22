@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-21T12:31:14.274Z",
+  "generated_at": "2026-12-22T00:18:34.348Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -25,15 +25,31 @@
       "source_ids": [
         "twse_material_events"
       ],
-      "evidence_level": "medium",
-      "event_count": 0,
+      "evidence_level": "high",
+      "event_count": 1,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 53,
+      "score": 56,
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-22",
+          "announce_date": "2026-12-21",
+          "time": "181744",
+          "title": "公告本公司召開線上法說會",
+          "clause": "第12款",
+          "description": "符合條款第四條第XX款：12 事實發生日：115/12/22 1.召開法人說明會之日期：115/12/22 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：公司簡介及營運概況說明 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+          "source_id": "twse_material_events",
+          "sentiment": "neutral",
+          "risk_class": "neutral",
+          "risk_category": null,
+          "risk_category_label": null,
+          "risk_points": 0,
+          "matched_patterns": []
+        }
+      ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -50,7 +66,7 @@
       "rationale": "財務品質分數 75。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -67,7 +83,7 @@
       "rationale": "月營收分數 72；財務品質分數 74。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -84,7 +100,7 @@
       "rationale": "月營收分數 77；財務品質分數 69。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -101,7 +117,7 @@
       "rationale": "月營收分數 77；財務品質分數 79。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -118,7 +134,7 @@
       "rationale": "財務品質分數 89。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -135,7 +151,7 @@
       "rationale": "財務品質分數 79。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -152,7 +168,7 @@
       "rationale": "月營收分數 81。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -169,7 +185,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -186,7 +202,7 @@
       "rationale": "月營收分數 81；財務品質分數 78。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -203,7 +219,7 @@
       "rationale": "財務品質分數 71。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -220,7 +236,7 @@
       "rationale": "月營收分數 72。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-21T12:31:14.274Z"
+      "refreshed_at": "2026-12-22T00:18:34.348Z"
     }
   }
 }

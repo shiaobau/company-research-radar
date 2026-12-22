@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-21T12:31:14.274Z",
+  "generated_at": "2026-12-22T00:18:34.348Z",
   "note": "產業基本面公式化資料。未完成來源支持的產業子檢核時，不產生產業基本面分數。",
   "sources": [
     {
@@ -321,7 +321,7 @@
       "industry_evidence_total_count": 5,
       "revenue_score": 60,
       "financial_score": 62,
-      "catalyst_score": 53,
+      "catalyst_score": 56,
       "risk_score": 92,
       "score": null,
       "rationale": "產業證據尚未完成所有來源支持的子檢核，因此不產生產業基本面分數。"

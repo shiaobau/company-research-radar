@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-21T12:31:14.274Z",
+  "generated_at": "2026-12-22T00:18:34.348Z",
   "note": "Display-only public facts generated from structured public datasets. Items without available source-backed data are omitted.",
   "sources": [
     {
@@ -60,6 +60,13 @@
       "note": "上市公司每日外資、投信、自營商與合計買賣超。"
     },
     {
+      "id": "twse_material_events",
+      "title": "臺灣證券交易所 OpenAPI：上市公司每日重大訊息",
+      "short_title": "TWSE 重大訊息",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "note": "上市公司每日重大訊息，用於催化事件與新聞/重大訊息風險評分。"
+    },
+    {
       "id": "twse_major_shareholders",
       "title": "臺灣證券交易所 OpenAPI：上市公司持股逾 10% 大股東名單",
       "short_title": "TWSE 大股東",
@@ -79,13 +86,6 @@
       "short_title": "TWSE 申報違規",
       "url": "https://openapi.twse.com.tw/v1/opendata/t187ap23_L",
       "note": "上市公司資訊申報與重大訊息違規資料，用於新聞/重大訊息風險評分。"
-    },
-    {
-      "id": "twse_material_events",
-      "title": "臺灣證券交易所 OpenAPI：上市公司每日重大訊息",
-      "short_title": "TWSE 重大訊息",
-      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "note": "上市公司每日重大訊息，用於催化事件與新聞/重大訊息風險評分。"
     },
     {
       "id": "twse_financial_income_fh",
@@ -204,7 +204,7 @@
     "twse-1231": {
       "ticker": "1231",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -257,6 +257,14 @@
           ]
         },
         {
+          "id": "latest_disclosure",
+          "label": "近期重大訊息",
+          "value": "2026-12-21：公告本公司召開線上法說會。",
+          "source_ids": [
+            "twse_material_events"
+          ]
+        },
+        {
           "id": "major_shareholders",
           "label": "大股東資料",
           "value": "持股逾 10% 大股東：國衡投資有限公司、鑫德投資有限公司。",
@@ -277,7 +285,7 @@
         {
           "id": "event_risk_snapshot",
           "label": "事件與合規",
-          "value": "官方事件 0 則；申報違規 0 筆。",
+          "value": "官方事件 1 則；申報違規 0 筆。",
           "source_ids": [
             "twse_material_events",
             "twse_disclosure_violations"
@@ -288,7 +296,7 @@
     "twse-1707": {
       "ticker": "1707",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -364,7 +372,7 @@
     "twse-2303": {
       "ticker": "2303",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -440,7 +448,7 @@
     "twse-2308": {
       "ticker": "2308",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -524,7 +532,7 @@
     "twse-2330": {
       "ticker": "2330",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -600,7 +608,7 @@
     "twse-2885": {
       "ticker": "2885",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -676,7 +684,7 @@
     "twse-2886": {
       "ticker": "2886",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -752,7 +760,7 @@
     "tpex-3115": {
       "ticker": "3115",
       "market": "TPEx",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -836,7 +844,7 @@
     "twse-3481": {
       "ticker": "3481",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -912,7 +920,7 @@
     "tpex-6023": {
       "ticker": "6023",
       "market": "TPEx",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -996,7 +1004,7 @@
     "tpex-8279": {
       "ticker": "8279",
       "market": "TPEx",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1080,7 +1088,7 @@
     "twse-9939": {
       "ticker": "9939",
       "market": "TWSE",
-      "generated_at": "2026-12-21T12:31:14.274Z",
+      "generated_at": "2026-12-22T00:18:34.348Z",
       "facts": [
         {
           "id": "official_classification",

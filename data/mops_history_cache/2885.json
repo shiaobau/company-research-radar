@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1",
   "ticker": "2885",
-  "fetched_at": "2026-12-21T00:18:32.887Z",
+  "fetched_at": "2026-12-22T00:23:22.059Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -28,10 +28,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151218",
-        "serialNumber": "4",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "4",
+        "enterDate": "1151218"
       }
     },
     {
@@ -49,10 +49,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151218",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "3",
+        "enterDate": "1151218"
       }
     },
     {
@@ -70,10 +70,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151218",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151218"
       }
     },
     {
@@ -91,10 +91,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151218",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151218"
       }
     },
     {
@@ -112,10 +112,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151217",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151217"
       }
     },
     {
@@ -133,10 +133,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151214",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151214"
       }
     },
     {
@@ -154,10 +154,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151211",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151211"
       }
     },
     {
@@ -175,10 +175,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151210",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151210"
       }
     },
     {
@@ -196,10 +196,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151204",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "3",
+        "enterDate": "1151204"
       }
     },
     {
@@ -217,10 +217,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151204",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151204"
       }
     },
     {
@@ -238,10 +238,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151204",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151204"
       }
     },
     {
@@ -259,10 +259,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151202",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151202"
       }
     },
     {
@@ -280,10 +280,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151130",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "3",
+        "enterDate": "1151130"
       }
     },
     {
@@ -301,10 +301,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151130",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151130"
       }
     },
     {
@@ -322,10 +322,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151130",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151130"
       }
     },
     {
@@ -343,10 +343,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151127",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151127"
       }
     },
     {
@@ -364,10 +364,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151127",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151127"
       }
     },
     {
@@ -385,10 +385,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151126",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "3",
+        "enterDate": "1151126"
       }
     },
     {
@@ -406,10 +406,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151126",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151126"
       }
     },
     {
@@ -427,10 +427,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151120",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151120"
       }
     },
     {
@@ -448,10 +448,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151119",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151119"
       }
     },
     {
@@ -469,10 +469,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151117",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151117"
       }
     },
     {
@@ -490,10 +490,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151111",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151111"
       }
     },
     {
@@ -511,10 +511,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151111",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151111"
       }
     }
   ]

@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=1231&firstin=true&step=1",
   "ticker": "1231",
-  "fetched_at": "2026-12-21T00:17:56.334Z",
+  "fetched_at": "2026-12-22T00:22:41.282Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -13,6 +13,27 @@
   "event_count": 24,
   "detail_count": 4,
   "events": [
+    {
+      "id": "mops-history-1231-1151221-1",
+      "date": "2026-12-21",
+      "announced_date": "2026-12-21",
+      "fact_date": "2026-12-22",
+      "announced_time": "18:17:44",
+      "title": "公告本公司召開線上法說會",
+      "description": "符合條款第四條第XX款：12 事實發生日：115/12/22 1.召開法人說明會之日期：115/12/22 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：公司簡介及營運概況說明 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "clause": "第12款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=1231&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "marketKind": "sii",
+        "companyId": "1231",
+        "serialNumber": "1",
+        "enterDate": "1151221"
+      }
+    },
     {
       "id": "mops-history-1231-1151110-2",
       "date": "2026-11-10",
@@ -28,10 +49,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151110",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1151110"
       }
     },
     {
@@ -49,10 +70,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1151110",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1151110"
       }
     },
     {
@@ -70,31 +91,31 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150731",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150731"
       }
     },
     {
       "id": "mops-history-1231-1150729-1",
       "date": "2026-07-29",
       "announced_date": "2026-07-29",
-      "fact_date": "2026-07-29",
+      "fact_date": null,
       "announced_time": "17:43:17",
       "title": "公告本公司115年第二季合併財務報告董事會預計召開日期為 115年8月6日",
-      "description": "1.董事會召集通知日:115/07/29 2.董事會預計召開日期:115/08/06 3.預計提報董事會或經董事會決議之財務報告或 年度自結財務資訊年季:115年第二季財務報告 4.其他應敘明事項:無",
-      "clause": "第31款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=1231&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150729",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150729"
       }
     },
     {
@@ -112,10 +133,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150714",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150714"
       }
     },
     {
@@ -133,10 +154,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150618",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1150618"
       }
     },
     {
@@ -154,10 +175,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150618",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150618"
       }
     },
     {
@@ -175,10 +196,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150622",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1150622"
       }
     },
     {
@@ -196,10 +217,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150622",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150622"
       }
     },
     {
@@ -217,10 +238,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150511",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150511"
       }
     },
     {
@@ -238,10 +259,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150505",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1150505"
       }
     },
     {
@@ -259,10 +280,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150505",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150505"
       }
     },
     {
@@ -280,10 +301,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150420",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150420"
       }
     },
     {
@@ -301,10 +322,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150226",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150226"
       }
     },
     {
@@ -322,10 +343,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150310",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "3",
+        "enterDate": "1150310"
       }
     },
     {
@@ -343,10 +364,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150310",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "2",
+        "enterDate": "1150310"
       }
     },
     {
@@ -364,10 +385,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150310",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150310"
       }
     },
     {
@@ -385,10 +406,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1150209",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1150209"
       }
     },
     {
@@ -406,10 +427,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1141231",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1141231"
       }
     },
     {
@@ -427,10 +448,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1141216",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1141216"
       }
     },
     {
@@ -448,10 +469,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1141105",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1141105"
       }
     },
     {
@@ -469,10 +490,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1141030",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
+        "serialNumber": "1",
+        "enterDate": "1141030"
       }
     },
     {
@@ -490,31 +511,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "enterDate": "1140807",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "1231",
-        "marketKind": "sii"
-      }
-    },
-    {
-      "id": "mops-history-1231-1140804-1",
-      "date": "2025-08-05",
-      "announced_date": "2025-08-05",
-      "fact_date": null,
-      "announced_time": "14:40:09",
-      "title": "公告本公司訂定114年除權息基準日及相關事宜",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=1231&firstin=true&step=1&year=114",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "enterDate": "1140804",
         "serialNumber": "1",
-        "companyId": "1231",
-        "marketKind": "sii"
+        "enterDate": "1140807"
       }
     }
   ]
