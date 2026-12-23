@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-23T00:18:51.796Z",
+  "collected_at": "2026-12-23T12:32:18.960Z",
   "company": {
     "id": "twse-9939",
     "ticker": "9939",
@@ -10,6 +10,27 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "mops-history-9939-1151223-1",
+      "date": "2026-12-23",
+      "announced_date": "2026-12-23",
+      "fact_date": "2026-12-24",
+      "announced_time": "15:38:48",
+      "title": "本公司受邀參加中國信託綜合證券所舉辦之線上法說會",
+      "description": "符合條款第四條第XX款：12 事實發生日：115/12/24 1.召開法人說明會之日期：115/12/24 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：公司簡介財務、業務及相關資訊作業說明 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "clause": "第12款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=9939&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151223",
+        "serialNumber": "1",
+        "companyId": "9939",
+        "marketKind": "sii"
+      }
+    },
     {
       "id": "mops-history-9939-1151214-1",
       "date": "2026-12-14",
@@ -25,10 +46,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1151214",
         "serialNumber": "1",
-        "enterDate": "1151214"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -46,10 +67,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1151207",
         "serialNumber": "2",
-        "enterDate": "1151207"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -67,31 +88,31 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1151106",
         "serialNumber": "2",
-        "enterDate": "1151106"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
       "id": "mops-history-9939-1151106-1",
       "date": "2026-11-06",
       "announced_date": "2026-11-06",
-      "fact_date": "2026-11-06",
+      "fact_date": null,
       "announced_time": "17:23:25",
       "title": "公告本公司董事會通過115年度第3季合併財務報告",
-      "description": "1.提報董事會或經董事會決議日期:115/11/06 2.審計委員會通過日期:115/11/06 3.財務報告或年度自結財務資訊報導期間 起訖日期(XXX/XX/XX~XXX/XX/XX):115/01/01~115/09/30 4.1月1日累計至本期止營業收入(仟元):23,659,929 5.1月1日累計至本期止營業毛利(毛損) (仟元):5,882,561 6.1月1日累計至本期止營業利益(損失) (仟元):3,762,036 7.1月1日累計至本期止稅前淨利(淨損) (仟元):3,685,464 8.1月1日累計至本期止本期淨利(淨損) (仟元):2,977,039 9.1月1日累計至本期止歸屬於母公司業主淨利(損) (仟元):2,910,498 10.1月1日累計至本期止基本每股盈餘(損失) (元):9.84 11.期末總資產(仟元):50,260,069 12.期末總負債(仟元):28,566,264 13.期末歸屬於母公司業主之權益(仟元):21,230,140 14.其他應敘明事項:有關115年度第3季合併財務報表詳細資訊 將於主管機關規定期限內完成上傳作業，屆時相關之訊息請逕 向台灣證券交易所股市觀測站查詢。",
-      "clause": "第31款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=9939&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1151106",
         "serialNumber": "1",
-        "enterDate": "1151106"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -109,10 +130,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1151028",
         "serialNumber": "1",
-        "enterDate": "1151028"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -130,10 +151,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150914",
         "serialNumber": "1",
-        "enterDate": "1150914"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -151,10 +172,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150820",
         "serialNumber": "1",
-        "enterDate": "1150820"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -172,10 +193,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150817",
         "serialNumber": "1",
-        "enterDate": "1150817"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -193,10 +214,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150807",
         "serialNumber": "1",
-        "enterDate": "1150807"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -214,10 +235,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150730",
         "serialNumber": "1",
-        "enterDate": "1150730"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -235,10 +256,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150616",
         "serialNumber": "1",
-        "enterDate": "1150616"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -256,10 +277,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150604",
         "serialNumber": "1",
-        "enterDate": "1150604"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -277,10 +298,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150603",
         "serialNumber": "1",
-        "enterDate": "1150603"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -298,10 +319,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150529",
         "serialNumber": "12",
-        "enterDate": "1150529"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -319,10 +340,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150529",
         "serialNumber": "11",
-        "enterDate": "1150529"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -340,10 +361,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150529",
         "serialNumber": "9",
-        "enterDate": "1150529"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -361,10 +382,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150528",
         "serialNumber": "8",
-        "enterDate": "1150528"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -382,10 +403,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150528",
         "serialNumber": "7",
-        "enterDate": "1150528"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -403,10 +424,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150528",
         "serialNumber": "6",
-        "enterDate": "1150528"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -424,10 +445,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150528",
         "serialNumber": "4",
-        "enterDate": "1150528"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -445,10 +466,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150529",
         "serialNumber": "13",
-        "enterDate": "1150529"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -466,10 +487,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150528",
         "serialNumber": "3",
-        "enterDate": "1150528"
+        "companyId": "9939",
+        "marketKind": "sii"
       }
     },
     {
@@ -487,31 +508,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "9939",
+        "enterDate": "1150528",
         "serialNumber": "1",
-        "enterDate": "1150528"
-      }
-    },
-    {
-      "id": "mops-history-9939-1150522-7",
-      "date": "2026-05-22",
-      "announced_date": "2026-05-22",
-      "fact_date": null,
-      "announced_time": "18:23:44",
-      "title": "代重要子公司宏全食品包裝（清新）有限公司公告 董監事異動案",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=9939&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "marketKind": "sii",
         "companyId": "9939",
-        "serialNumber": "7",
-        "enterDate": "1150522"
+        "marketKind": "sii"
       }
     }
   ],
@@ -541,14 +541,14 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-23T00:16:54.852Z",
+      "fetched_at": "2026-12-23T12:30:57.780Z",
       "row_count": 163,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "fresh",
-      "fetched_at": "2026-12-22T00:23:59.821Z",
+      "cache_status": "updated",
+      "fetched_at": "2026-12-23T12:34:08.904Z",
       "row_count": 24,
       "detail_count": 4,
       "available": true
