@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-22T12:31:09.114Z",
+  "generated_at": "2026-12-23T00:16:57.287Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -25,31 +25,15 @@
       "source_ids": [
         "twse_material_events"
       ],
-      "evidence_level": "high",
-      "event_count": 1,
+      "evidence_level": "medium",
+      "event_count": 0,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 56,
+      "score": 53,
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
-      "events": [
-        {
-          "date": "2026-12-22",
-          "announce_date": "2026-12-21",
-          "time": "181744",
-          "title": "公告本公司召開線上法說會",
-          "clause": "第12款",
-          "description": "符合條款第四條第XX款：12 事實發生日：115/12/22 1.召開法人說明會之日期：115/12/22 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：公司簡介及營運概況說明 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
-          "source_id": "twse_material_events",
-          "sentiment": "neutral",
-          "risk_class": "neutral",
-          "risk_category": null,
-          "risk_category_label": null,
-          "risk_points": 0,
-          "matched_patterns": []
-        }
-      ],
+      "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -66,7 +50,7 @@
       "rationale": "財務品質分數 75。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -83,7 +67,7 @@
       "rationale": "月營收分數 72；財務品質分數 74。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -92,15 +76,33 @@
       "source_ids": [
         "twse_material_events"
       ],
-      "evidence_level": "medium",
-      "event_count": 0,
+      "evidence_level": "high",
+      "event_count": 1,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 67,
+      "score": 70,
       "rationale": "月營收分數 77；財務品質分數 69。",
-      "events": [],
+      "events": [
+        {
+          "date": "2027-01-13",
+          "announce_date": "2026-12-22",
+          "time": "163758",
+          "title": "本公司受邀參加法人說明會之相關資訊",
+          "clause": "第12款",
+          "description": "符合條款第四條第XX款：12 事實發生日：116/01/13 1.召開法人說明會之日期：116/01/13 ~ 116/01/15 2.召開法人說明會之時間：09 時 00 分 3.召開法人說明會之地點：香港 4.法人說明會擇要訊息：本公司受富邦證券邀請，將於上述時間地點，向法人投資者說明本公司115年第3季之財務報告相關資訊。 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+          "source_id": "twse_material_events",
+          "sentiment": "review",
+          "risk_class": "review",
+          "risk_category": "clarification",
+          "risk_category_label": "澄清或說明",
+          "risk_points": 0,
+          "matched_patterns": [
+            "說明"
+          ]
+        }
+      ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -117,7 +119,7 @@
       "rationale": "月營收分數 77；財務品質分數 79。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -126,15 +128,31 @@
       "source_ids": [
         "twse_material_events"
       ],
-      "evidence_level": "medium",
-      "event_count": 0,
+      "evidence_level": "high",
+      "event_count": 1,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 57,
+      "score": 60,
       "rationale": "財務品質分數 89。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-22",
+          "announce_date": "2026-12-22",
+          "time": "160626",
+          "title": "元大金控代子公司元大證券公告取得 遠東國際商業銀行股份有限公司115年度第1期次順位金融債券",
+          "clause": "第20款",
+          "description": "1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件，如股息率等）: 遠東國際商業銀行股份有限公司115年度第1期次順位金融債券 2.事實發生日:115/12/22~115/12/22 3.董事會通過日期: 不適用 4.其他核決日期: 核決層級:董事長核決 民國115年12月01日 5.交易單位數量、每單位價格及交易總金額: 交易數量：180張 單位價格：依票面金額均為新臺幣10,000仟元 交易總金額：新臺幣18億元整 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之 關係人者，得免揭露其姓名）: 交易相對人：遠東國際商業銀行股份有限公司 與公司關係：非利害關係人 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移 轉之所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次 移轉日期及移轉金額: 不適用 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係人之取 得及處分日期、價格及交易當時與公司之關係: 不適用 9.本次係處分債權之相關事項（含處分之債權附隨擔保品種類、處分債權 如有屬對關係人債權者尚需公告關係人名稱及本次處分該關係人之債權 帳面金額: 不適用 10.處分利益（或損失）（取得有價證券者不適用）（遞延者應列表說明 認列情形）: 不適用 11.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 交付或付款條件：一次付清/現金交割 契約限制條款及其他重要約定事項：無 12.本次交易之決定方式、價格決定之參考依據及決策單位: 本次交易之決定方式：議價 價格決定之參考依據：依議價結果 決策單位：依元大證券核決權限核決 13.取得或處分有價證券標的公司每股淨值: 不適用 14.迄目前為止，累積持有本交易證券（含本次交易）之數量、金額、持股 比例及權利受限情形（如質押情形）: 數量：180張 金額：新臺幣18億元整 持股比例：不適用 權利受限情形：無 15.迄目前為止，依「公開發行公司取得或處分資產處理準則」第三條所列 之有價證券投資（含本次交易）占公司最近期財務報表中總資產及歸屬 於母公司業主之權益之比例暨最近期財務報表中營運資金數額: 1.佔總資產比例：19.52% 2.佔股東權益比例：119.38% 3.營運資金：新臺幣 141,979,220,907元 16.經紀人及經紀費用: 不適用 17.取得或處分之具體目的或用途: 執行一般業務 18.本次交易表示異議董事之意見: 不適用 19.本次交易為關係人交易:否 20.監察人承認或審計委員會同意日期: 不適用 21.本次交易會計師出具非合理性意見:不適用 22.會計師事務所名稱: 不適用 23.會計師姓名: 不適用 24.會計師開業證書字號: 不適用 25.是否涉及營運模式變更:否 26.營運模式變更說明: 不適用 27.過去一年及預計未來一年內與交易相對人交易情形: 不適用 28.資金來源: 營運資金 29.前已就同一件事件發布重大訊息日期: 不適用 30.其他敘明事項: 無",
+          "source_id": "twse_material_events",
+          "sentiment": "neutral",
+          "risk_class": "neutral",
+          "risk_category": null,
+          "risk_category_label": null,
+          "risk_points": 0,
+          "matched_patterns": []
+        }
+      ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -143,15 +161,46 @@
       "source_ids": [
         "twse_material_events"
       ],
-      "evidence_level": "medium",
-      "event_count": 0,
+      "evidence_level": "high",
+      "event_count": 2,
       "positive_event_count": 0,
       "negative_event_count": 0,
-      "score": 57,
+      "score": 60,
       "rationale": "財務品質分數 79。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-22",
+          "announce_date": "2026-12-22",
+          "time": "151457",
+          "title": "公告本公司之子公司兆豐國際證券投資信託(股)公司 董事異動案",
+          "clause": "第6款",
+          "description": "1.發生變動日期:115/12/22 2.法人名稱:兆豐金融控股股份有限公司 3.舊任者姓名:不適用 4.舊任者簡歷:不適用 5.新任者姓名:陳文信 6.新任者簡歷:兆豐金控暨兆豐銀行副總經理 7.異動原因:董事會決議派任 8.原任期（例xx/xx/xx至xx/xx/xx）:114/04/08至117/04/07 9.新任生效日期:115/12/23 10.其他應敘明事項:無",
+          "source_id": "twse_material_events",
+          "sentiment": "neutral",
+          "risk_class": "neutral",
+          "risk_category": null,
+          "risk_category_label": null,
+          "risk_points": 0,
+          "matched_patterns": []
+        },
+        {
+          "date": "2026-12-22",
+          "announce_date": "2026-12-22",
+          "time": "151547",
+          "title": "公告本公司之子公司兆豐證券股份有限公司董事異動案",
+          "clause": "第6款",
+          "description": "1.發生變動日期:115/12/22 2.法人名稱:兆豐金融控股股份有限公司 3.舊任者姓名:不適用 4.舊任者簡歷:不適用 5.新任者姓名:董事，劉士豪 6.新任者簡歷:銘傳大學法律學院講座教授兼院長 7.異動原因:董事會決議派任 8.原任期（例xx/xx/xx至xx/xx/xx）:114/04/22至117/04/21 9.新任生效日期:115/12/23 10.其他應敘明事項:無",
+          "source_id": "twse_material_events",
+          "sentiment": "neutral",
+          "risk_class": "neutral",
+          "risk_category": null,
+          "risk_category_label": null,
+          "risk_points": 0,
+          "matched_patterns": []
+        }
+      ],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -168,7 +217,7 @@
       "rationale": "月營收分數 81。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -185,7 +234,7 @@
       "rationale": "近期重大訊息較少，主要依月營收與財務品質判斷催化。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -202,7 +251,7 @@
       "rationale": "月營收分數 81；財務品質分數 78。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -219,7 +268,7 @@
       "rationale": "財務品質分數 71。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -236,7 +285,7 @@
       "rationale": "月營收分數 72。",
       "events": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-22T12:31:09.114Z"
+      "refreshed_at": "2026-12-23T00:16:57.287Z"
     }
   }
 }
