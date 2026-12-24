@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-24T00:16:28.046Z",
+  "generated_at": "2026-12-24T12:37:21.791Z",
   "note": "Display-only public facts generated from structured public datasets. Items without available source-backed data are omitted.",
   "sources": [
     {
@@ -144,20 +144,6 @@
       "note": "全市場上櫃估值資料，用於官方產業同業百分位；不以觀察清單作比較母體。"
     },
     {
-      "id": "tpex_margin_balance",
-      "title": "證券櫃檯買賣中心：上櫃融資融券餘額",
-      "short_title": "TPEx 融資券",
-      "url": "https://www.tpex.org.tw/web/stock/margin_trading/margin_balance/margin_bal_result.php?l=zh-tw&o=json",
-      "note": "上櫃公司每日融資融券餘額與增減。"
-    },
-    {
-      "id": "tpex_institutional_trading",
-      "title": "證券櫃檯買賣中心：上櫃三大法人買賣超",
-      "short_title": "TPEx 三大法人",
-      "url": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php",
-      "note": "上櫃公司每日外資、投信、自營商與合計買賣超。"
-    },
-    {
       "id": "tpex_major_shareholders",
       "title": "證券櫃檯買賣中心 OpenAPI：上櫃公司持股逾 10% 大股東名單",
       "short_title": "TPEx 大股東",
@@ -198,13 +184,27 @@
       "short_title": "TPEx 證券期貨業資產負債",
       "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap07_O_bd",
       "note": "上櫃證券期貨業專用資產負債表，用於資產、權益與權益緩衝。"
+    },
+    {
+      "id": "tpex_margin_balance",
+      "title": "證券櫃檯買賣中心：上櫃融資融券餘額",
+      "short_title": "TPEx 融資券",
+      "url": "https://www.tpex.org.tw/web/stock/margin_trading/margin_balance/margin_bal_result.php?l=zh-tw&o=json",
+      "note": "上櫃公司每日融資融券餘額與增減。"
+    },
+    {
+      "id": "tpex_institutional_trading",
+      "title": "證券櫃檯買賣中心：上櫃三大法人買賣超",
+      "short_title": "TPEx 三大法人",
+      "url": "https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php",
+      "note": "上櫃公司每日外資、投信、自營商與合計買賣超。"
     }
   ],
   "companies": {
     "twse-1231": {
       "ticker": "1231",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -234,7 +234,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 72.6；區間報酬：20日 2.98%；60日 -8.91%；當日量為 20 日均量 0.82 倍。",
+          "value": "2026-12-24 收盤 72.8；區間報酬：20日 3.26%；60日 -8.54%；當日量為 20 日均量 0.6 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -250,7 +250,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -3,364 股；投信淨買賣 0 股；三大法人合計 -3,367 股；融資餘額 161 張；融券餘額 0 張。",
+          "value": "2026-12-24：外資淨買賣 3,384 股；投信淨買賣 0 股；三大法人合計 -1,339 股；融資餘額 161 張；融券餘額 0 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -288,7 +288,7 @@
     "twse-1707": {
       "ticker": "1707",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -318,7 +318,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 79；區間報酬：20日 4.64%；60日 -9.3%；當日量為 20 日均量 1.03 倍。",
+          "value": "2026-12-24 收盤 78.3；區間報酬：20日 1.95%；60日 -10%；當日量為 20 日均量 0.63 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -326,7 +326,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 11；股價淨值比 1.12；殖利率 7.59%。本益比相對有利 79 百分位；股淨比相對有利 81 百分位；殖利率相對有利 93 百分位。比較母體：生技醫療 158 家。",
+          "value": "本益比 11；股價淨值比 1.12；殖利率 7.59%。本益比相對有利 79 百分位；股淨比相對有利 81 百分位；殖利率相對有利 94 百分位。比較母體：生技醫療 158 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -334,7 +334,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 31,184 股；投信淨買賣 0 股；三大法人合計 25,184 股；融資餘額 371 張；融券餘額 0 張。",
+          "value": "2026-12-24：外資淨買賣 13,000 股；投信淨買賣 0 股；三大法人合計 14,000 股；融資餘額 371 張；融券餘額 0 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -364,7 +364,7 @@
     "twse-2303": {
       "ticker": "2303",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -394,7 +394,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 82.1；區間報酬：20日 -6.06%；60日 -48.69%；當日量為 20 日均量 0.68 倍。",
+          "value": "2026-12-24 收盤 82.3；區間報酬：20日 -7.32%；60日 -46.56%；當日量為 20 日均量 0.58 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -402,7 +402,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 12.13；股價淨值比 2.19；殖利率 3.18%。本益比相對有利 78 百分位；股淨比相對有利 52 百分位；殖利率相對有利 70 百分位。比較母體：半導體業 205 家。",
+          "value": "本益比 12.13；股價淨值比 2.19；殖利率 3.18%。本益比相對有利 78 百分位；股淨比相對有利 53 百分位；殖利率相對有利 70 百分位。比較母體：半導體業 205 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -410,7 +410,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -24,383,232 股；投信淨買賣 20,447,847 股；三大法人合計 -3,517,803 股；融資餘額 106,614 張；融券餘額 448 張。",
+          "value": "2026-12-24：外資淨買賣 -13,936,472 股；投信淨買賣 10,619,760 股；三大法人合計 -2,366,222 股；融資餘額 106,614 張；融券餘額 448 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -440,7 +440,7 @@
     "twse-2308": {
       "ticker": "2308",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -470,7 +470,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 990；區間報酬：20日 -6.16%；60日 -47.89%；當日量為 20 日均量 0.66 倍。",
+          "value": "2026-12-24 收盤 1,035；區間報酬：20日 -7.59%；60日 -45.81%；當日量為 20 日均量 0.58 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -486,7 +486,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -880,004 股；投信淨買賣 -142,079 股；三大法人合計 -1,022,639 股；融資餘額 8,778 張；融券餘額 91 張。",
+          "value": "2026-12-24：外資淨買賣 861,871 股；投信淨買賣 -107,398 股；三大法人合計 884,756 股；融資餘額 8,778 張；融券餘額 91 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -524,7 +524,7 @@
     "twse-2330": {
       "ticker": "2330",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -554,7 +554,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 2,065；區間報酬：20日 -3.95%；60日 -17.4%；當日量為 20 日均量 0.66 倍。",
+          "value": "2026-12-24 收盤 2,120；區間報酬：20日 -1.17%；60日 -14.34%；當日量為 20 日均量 0.41 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -570,7 +570,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -3,410,843 股；投信淨買賣 -66,728 股；三大法人合計 -3,039,726 股；融資餘額 27,988 張；融券餘額 16 張。",
+          "value": "2026-12-24：外資淨買賣 3,014,681 股；投信淨買賣 134,312 股；三大法人合計 3,801,919 股；融資餘額 27,988 張；融券餘額 16 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -608,7 +608,7 @@
     "twse-2885": {
       "ticker": "2885",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -638,7 +638,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 57.6；區間報酬：20日 -6.34%；60日 -17.24%；當日量為 20 日均量 0.5 倍。",
+          "value": "2026-12-24 收盤 58.1；區間報酬：20日 -8.93%；60日 -16.04%；當日量為 20 日均量 0.36 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -654,7 +654,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -2,689,391 股；投信淨買賣 1,148,043 股；三大法人合計 -606,475 股；融資餘額 1,083 張；融券餘額 12 張。",
+          "value": "2026-12-24：外資淨買賣 -534,693 股；投信淨買賣 179,392 股；三大法人合計 -120,815 股；融資餘額 1,083 張；融券餘額 12 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -692,7 +692,7 @@
     "twse-2886": {
       "ticker": "2886",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -722,7 +722,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 42.7；區間報酬：20日 -14.08%；60日 -14.6%；當日量為 20 日均量 2.24 倍。",
+          "value": "2026-12-24 收盤 42.7；區間報酬：20日 -11.5%；60日 -13.91%；當日量為 20 日均量 1.78 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -738,7 +738,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 95,045,841 股；投信淨買賣 -104,637,788 股；三大法人合計 -8,998,029 股；融資餘額 2,267 張；融券餘額 1,023 張。",
+          "value": "2026-12-24：外資淨買賣 89,043,600 股；投信淨買賣 -92,016,951 股；三大法人合計 -3,327,631 股；融資餘額 2,267 張；融券餘額 1,023 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -776,7 +776,7 @@
     "tpex-3115": {
       "ticker": "3115",
       "market": "TPEx",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -806,7 +806,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 7.15；區間報酬：20日 -10.62%；60日 -11.51%；當日量為 20 日均量 0.61 倍。",
+          "value": "2026-12-24 收盤 7.15；區間報酬：20日 -18%；60日 -13.44%；當日量為 20 日均量 0.28 倍。",
           "source_ids": [
             "tpex_trading_stock"
           ]
@@ -814,18 +814,9 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 0；股價淨值比 0.96；殖利率 0%。本益比相對有利 0 百分位；股淨比相對有利 81 百分位；殖利率相對有利 15 百分位。比較母體：電子零組件業 210 家。",
+          "value": "本益比 0；股價淨值比 0.96；殖利率 0%。本益比相對有利 0 百分位；股淨比相對有利 82 百分位；殖利率相對有利 15 百分位。比較母體：電子零組件業 210 家。",
           "source_ids": [
             "tpex_valuation"
-          ]
-        },
-        {
-          "id": "market_positioning_snapshot",
-          "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -2,000 股；投信淨買賣 -2,000 股；三大法人合計 -2,000 股。",
-          "source_ids": [
-            "tpex_margin_balance",
-            "tpex_institutional_trading"
           ]
         },
         {
@@ -860,7 +851,7 @@
     "twse-3481": {
       "ticker": "3481",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -890,7 +881,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 30.7；區間報酬：20日 0.49%；60日 -38.1%；當日量為 20 日均量 0.71 倍。",
+          "value": "2026-12-24 收盤 30.4；區間報酬：20日 -7.32%；60日 -38.65%；當日量為 20 日均量 0.69 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -906,7 +897,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -3,727,354 股；投信淨買賣 -5,000 股；三大法人合計 -6,147,901 股；融資餘額 213,373 張；融券餘額 1,367 張。",
+          "value": "2026-12-24：外資淨買賣 2,266,242 股；投信淨買賣 0 股；三大法人合計 2,945,834 股；融資餘額 213,373 張；融券餘額 1,367 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -936,7 +927,7 @@
     "tpex-6023": {
       "ticker": "6023",
       "market": "TPEx",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -966,7 +957,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 84.4；區間報酬：20日 4.07%；60日 -3.65%；當日量為 20 日均量 0.33 倍。",
+          "value": "2026-12-24 收盤 84.4；區間報酬：20日 3.43%；60日 -2.31%；當日量為 20 日均量 0.18 倍。",
           "source_ids": [
             "tpex_trading_stock"
           ]
@@ -982,7 +973,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 -12,379 股；投信淨買賣 -12,379 股；三大法人合計 -12,379 股；融資餘額 1,018 張；融券餘額 0 張。",
+          "value": "2026-12-24：外資淨買賣 -6,091 股；投信淨買賣 -6,091 股；三大法人合計 -6,091 股；融資餘額 1,018 張；融券餘額 0 張。",
           "source_ids": [
             "tpex_margin_balance",
             "tpex_institutional_trading"
@@ -1020,7 +1011,7 @@
     "tpex-8279": {
       "ticker": "8279",
       "market": "TPEx",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1050,7 +1041,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 78.5；區間報酬：20日 -0.63%；60日 0.51%；當日量為 20 日均量 1.36 倍。",
+          "value": "2026-12-24 收盤 78.5；區間報酬：20日 -0.63%；60日 0.51%；當日量為 20 日均量 0.61 倍。",
           "source_ids": [
             "tpex_trading_stock"
           ]
@@ -1058,7 +1049,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 10.4；股價淨值比 0.88；殖利率 6.37%。本益比相對有利 83 百分位；股淨比相對有利 89 百分位；殖利率相對有利 85 百分位。比較母體：生技醫療 158 家。",
+          "value": "本益比 10.4；股價淨值比 0.88；殖利率 6.37%。本益比相對有利 83 百分位；股淨比相對有利 89 百分位；殖利率相對有利 87 百分位。比較母體：生技醫療 158 家。",
           "source_ids": [
             "tpex_valuation"
           ]
@@ -1066,7 +1057,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 2,000 股；投信淨買賣 2,000 股；三大法人合計 2,000 股；融資餘額 192 張；融券餘額 0 張。",
+          "value": "2026-12-24：外資淨買賣 1,000 股；投信淨買賣 1,000 股；三大法人合計 968 股；融資餘額 192 張；融券餘額 0 張。",
           "source_ids": [
             "tpex_margin_balance",
             "tpex_institutional_trading"
@@ -1104,7 +1095,7 @@
     "twse-9939": {
       "ticker": "9939",
       "market": "TWSE",
-      "generated_at": "2026-12-24T00:16:28.046Z",
+      "generated_at": "2026-12-24T12:37:21.791Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1134,7 +1125,7 @@
         {
           "id": "market_snapshot",
           "label": "股價資料",
-          "value": "2026-12-23 收盤 136.5；區間報酬：20日 14.23%；60日 9.2%；當日量為 20 日均量 1.05 倍。",
+          "value": "2026-12-24 收盤 138；區間報酬：20日 16.95%；60日 10.84%；當日量為 20 日均量 0.89 倍。",
           "source_ids": [
             "twse_stock_day"
           ]
@@ -1150,7 +1141,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-23：外資淨買賣 375,561 股；投信淨買賣 165,000 股；三大法人合計 537,528 股；融資餘額 1,325 張；融券餘額 32 張。",
+          "value": "2026-12-24：外資淨買賣 250,553 股；投信淨買賣 243,000 股；三大法人合計 500,576 股；融資餘額 1,325 張；融券餘額 32 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
