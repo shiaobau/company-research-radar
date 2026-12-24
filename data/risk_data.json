@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-23T12:30:59.747Z",
+  "generated_at": "2026-12-24T00:16:28.046Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -53,7 +53,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -76,7 +76,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -99,51 +99,10 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "twse-2308": {
       "ticker": "2308",
-      "market": "TWSE",
-      "status": "ok",
-      "source_ids": [
-        "twse_material_events",
-        "twse_disclosure_violations"
-      ],
-      "evidence_level": "high",
-      "event_count": 1,
-      "negative_event_count": 0,
-      "positive_event_count": 0,
-      "review_event_count": 1,
-      "negative_event_points": 0,
-      "negative_event_categories": {},
-      "disclosure_violation_count": 0,
-      "score": 91,
-      "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [
-        {
-          "date": "2027-01-13",
-          "announce_date": "2026-12-22",
-          "time": "163758",
-          "title": "本公司受邀參加法人說明會之相關資訊",
-          "clause": "第12款",
-          "description": "符合條款第四條第XX款：12 事實發生日：116/01/13 1.召開法人說明會之日期：116/01/13 ~ 116/01/15 2.召開法人說明會之時間：09 時 00 分 3.召開法人說明會之地點：香港 4.法人說明會擇要訊息：本公司受富邦證券邀請，將於上述時間地點，向法人投資者說明本公司115年第3季之財務報告相關資訊。 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
-          "source_id": "twse_material_events",
-          "sentiment": "review",
-          "risk_class": "review",
-          "risk_category": "clarification",
-          "risk_category_label": "澄清或說明",
-          "risk_points": 0,
-          "matched_patterns": [
-            "說明"
-          ]
-        }
-      ],
-      "violations": [],
-      "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
-    },
-    "twse-2330": {
-      "ticker": "2330",
       "market": "TWSE",
       "status": "ok",
       "source_ids": [
@@ -163,10 +122,10 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
-    "twse-2885": {
-      "ticker": "2885",
+    "twse-2330": {
+      "ticker": "2330",
       "market": "TWSE",
       "status": "ok",
       "source_ids": [
@@ -186,7 +145,48 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
+    },
+    "twse-2885": {
+      "ticker": "2885",
+      "market": "TWSE",
+      "status": "ok",
+      "source_ids": [
+        "twse_material_events",
+        "twse_disclosure_violations"
+      ],
+      "evidence_level": "high",
+      "event_count": 2,
+      "negative_event_count": 0,
+      "positive_event_count": 0,
+      "review_event_count": 1,
+      "negative_event_points": 0,
+      "negative_event_categories": {},
+      "disclosure_violation_count": 0,
+      "score": 91,
+      "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
+      "events": [
+        {
+          "date": "2026-12-23",
+          "announce_date": "2026-12-23",
+          "time": "161130",
+          "title": "元大金控代子公司元大證券(韓國)補充公告 轉投資設立百分之百持股之韓國資產管理子公司事 (補充115年07月30日之公告)",
+          "clause": "第51款",
+          "description": "1.事實發生日:115/12/23 2.公司名稱:元大證券(韓國) 3.與公司關係(請輸入本公司或子公司):子公司 4.相互持股比例:61.49% 5.發生緣由:元大證券(韓國)轉投資持股百分之百之韓國資產管理子公司即 元大資產管理株式會社已完成設立 6.因應措施:不適用 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第9款所定對股東權益或證券價格有重大影響之事項): (1)元大資產管理株式會社之資本額為韓圜50億元。 (2)依韓國《商法》第172條及《商業登記法》第3條第2項規定，公司設立登記完成時， 其效力溯及自登記申請受理日起算。 因此，元大資產管理株式會社之設立日為其登記申請受理日。",
+          "source_id": "twse_material_events",
+          "sentiment": "review",
+          "risk_class": "review",
+          "risk_category": "correction",
+          "risk_category_label": "更正或補充",
+          "risk_points": 0,
+          "matched_patterns": [
+            "補充"
+          ]
+        }
+      ],
+      "violations": [],
+      "cache_status": "fresh",
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -197,7 +197,7 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 2,
+      "event_count": 1,
       "negative_event_count": 0,
       "positive_event_count": 0,
       "review_event_count": 0,
@@ -209,7 +209,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -232,7 +232,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -255,7 +255,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -278,7 +278,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -301,7 +301,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -312,7 +312,7 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 0,
+      "event_count": 1,
       "negative_event_count": 0,
       "positive_event_count": 0,
       "review_event_count": 0,
@@ -324,7 +324,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-23T12:30:59.747Z"
+      "refreshed_at": "2026-12-24T00:16:28.046Z"
     }
   }
 }

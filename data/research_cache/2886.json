@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-23T12:32:18.960Z",
+  "collected_at": "2026-12-24T00:17:30.648Z",
   "company": {
     "id": "twse-2886",
     "ticker": "2886",
@@ -10,6 +10,21 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "5faa3765bd84ed4df838",
+      "date": "2026-12-23",
+      "announced_date": "2026-12-23",
+      "fact_date": "2026-12-23",
+      "announced_time": "181717",
+      "title": "代本公司之子公司兆豐國際證券投資信託股份有限公司公告 董事會推選陳文信先生擔任代理董事長",
+      "description": "1.董事會決議日期或發生變動日期:115/12/23 2.人員別（請輸入董事長或總經理）:董事長 3.舊任者姓名:張傳章 4.舊任者簡歷:兆豐金控暨兆豐銀行總經理 5.新任者姓名:陳文信 6.新任者簡歷:兆豐金控暨兆豐銀行副總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「職務調整」、「資遣」、 「退休」、「逝世」或「新任」）: 職務調整 8.異動原因:董事會決議通過 9.新任生效日期:115/12/23 10.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第6款所定對股東權益或證券價格有重大影響之事項): 同日起，董事張傳章君免兼董事長職務。本次董事變動逾三分之一。",
+      "clause": "第6款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
     {
       "id": "mops-history-2886-1151223-1",
       "date": "2026-12-23",
@@ -30,36 +45,6 @@
         "companyId": "2886",
         "marketKind": "sii"
       }
-    },
-    {
-      "id": "a064f81d3a7b6dc2f54f",
-      "date": "2026-12-22",
-      "announced_date": "2026-12-22",
-      "fact_date": "2026-12-22",
-      "announced_time": "151547",
-      "title": "公告本公司之子公司兆豐證券股份有限公司董事異動案",
-      "description": "1.發生變動日期:115/12/22 2.法人名稱:兆豐金融控股股份有限公司 3.舊任者姓名:不適用 4.舊任者簡歷:不適用 5.新任者姓名:董事，劉士豪 6.新任者簡歷:銘傳大學法律學院講座教授兼院長 7.異動原因:董事會決議派任 8.原任期（例xx/xx/xx至xx/xx/xx）:114/04/22至117/04/21 9.新任生效日期:115/12/23 10.其他應敘明事項:無",
-      "clause": "第6款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "64368b91da17afc33cdb",
-      "date": "2026-12-22",
-      "announced_date": "2026-12-22",
-      "fact_date": "2026-12-22",
-      "announced_time": "151457",
-      "title": "公告本公司之子公司兆豐國際證券投資信託(股)公司 董事異動案",
-      "description": "1.發生變動日期:115/12/22 2.法人名稱:兆豐金融控股股份有限公司 3.舊任者姓名:不適用 4.舊任者簡歷:不適用 5.新任者姓名:陳文信 6.新任者簡歷:兆豐金控暨兆豐銀行副總經理 7.異動原因:董事會決議派任 8.原任期（例xx/xx/xx至xx/xx/xx）:114/04/08至117/04/07 9.新任生效日期:115/12/23 10.其他應敘明事項:無",
-      "clause": "第6款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
     },
     {
       "id": "mops-history-2886-1151222-2",
@@ -501,6 +486,27 @@
         "companyId": "2886",
         "marketKind": "sii"
       }
+    },
+    {
+      "id": "mops-history-2886-1151117-1",
+      "date": "2026-11-17",
+      "announced_date": "2026-11-17",
+      "fact_date": null,
+      "announced_time": "16:43:38",
+      "title": "公告本公司115年第三季合併財務報告業經審計委員會及 董事會決議通過",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2886&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151117",
+        "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii"
+      }
     }
   ],
   "references": [
@@ -529,13 +535,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-23T12:30:57.780Z",
-      "row_count": 163,
+      "fetched_at": "2026-12-24T00:16:16.889Z",
+      "row_count": 146,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-23T12:33:26.040Z",
       "row_count": 24,
       "detail_count": 4,

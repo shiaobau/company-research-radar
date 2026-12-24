@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-23T12:30:59.747Z",
+  "generated_at": "2026-12-24T00:16:28.046Z",
   "note": "全市場背景因子。估值百分位依上市櫃官方產業全樣本計算；官方產業樣本不足 10 家時才回退為全市場模板樣本，兩者皆不使用觀察清單。資料僅供研究快照與回測，尚未納入核心分數。",
   "sources": [
     "twse_valuation",
@@ -13,8 +13,8 @@
   "coverage": {
     "universe_count": 1974,
     "research_company_count": 12,
-    "valuation_count": 1959,
-    "margin_count": 1875,
+    "valuation_count": 1958,
+    "margin_count": 1876,
     "institutional_count": 1788
   },
   "companies": {
@@ -28,10 +28,10 @@
         "sample_count": 34
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 16.4,
-        "pb_ratio": 3.07,
-        "dividend_yield_pct": 3.42,
+        "as_of": "2026-12-23",
+        "pe_ratio": 16.31,
+        "pb_ratio": 3.05,
+        "dividend_yield_pct": 3.44,
         "favorable_percentiles": {
           "pe_ratio": 50,
           "pb_ratio": 6,
@@ -40,7 +40,7 @@
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 162,
+        "financing_balance_lots": 161,
         "short_balance_lots": null,
         "financing_change_lots": null,
         "short_change_lots": null
@@ -69,20 +69,20 @@
         "sample_count": 158
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 10.88,
-        "pb_ratio": 1.11,
-        "dividend_yield_pct": 7.68,
+        "as_of": "2026-12-23",
+        "pe_ratio": 11,
+        "pb_ratio": 1.12,
+        "dividend_yield_pct": 7.59,
         "favorable_percentiles": {
           "pe_ratio": 79,
-          "pb_ratio": 82,
-          "dividend_yield_pct": 94
+          "pb_ratio": 81,
+          "dividend_yield_pct": 93
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 369,
-        "short_balance_lots": 1,
+        "financing_balance_lots": 371,
+        "short_balance_lots": null,
         "financing_change_lots": null,
         "short_change_lots": null
       },
@@ -110,20 +110,20 @@
         "sample_count": 205
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 12.69,
-        "pb_ratio": 2.29,
-        "dividend_yield_pct": 3.04,
+        "as_of": "2026-12-23",
+        "pe_ratio": 12.13,
+        "pb_ratio": 2.19,
+        "dividend_yield_pct": 3.18,
         "favorable_percentiles": {
-          "pe_ratio": 75,
-          "pb_ratio": 49,
-          "dividend_yield_pct": 68
+          "pe_ratio": 78,
+          "pb_ratio": 52,
+          "dividend_yield_pct": 70
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 106081,
-        "short_balance_lots": 620,
+        "financing_balance_lots": 106614,
+        "short_balance_lots": 448,
         "financing_change_lots": null,
         "short_change_lots": null
       },
@@ -151,20 +151,20 @@
         "sample_count": 210
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 31.83,
-        "pb_ratio": 8.65,
-        "dividend_yield_pct": 1.09,
+        "as_of": "2026-12-23",
+        "pe_ratio": 29.73,
+        "pb_ratio": 8.08,
+        "dividend_yield_pct": 1.17,
         "favorable_percentiles": {
-          "pe_ratio": 24,
-          "pb_ratio": 3,
-          "dividend_yield_pct": 35
+          "pe_ratio": 25,
+          "pb_ratio": 2,
+          "dividend_yield_pct": 36
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 9059,
-        "short_balance_lots": 108,
+        "financing_balance_lots": 8778,
+        "short_balance_lots": 91,
         "financing_change_lots": null,
         "short_change_lots": null
       },
@@ -192,20 +192,20 @@
         "sample_count": 205
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 21.83,
-        "pb_ratio": 7.95,
-        "dividend_yield_pct": 1.03,
+        "as_of": "2026-12-23",
+        "pe_ratio": 21.02,
+        "pb_ratio": 7.65,
+        "dividend_yield_pct": 1.07,
         "favorable_percentiles": {
-          "pe_ratio": 45,
+          "pe_ratio": 46,
           "pb_ratio": 5,
-          "dividend_yield_pct": 35
+          "dividend_yield_pct": 36
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 27968,
-        "short_balance_lots": 24,
+        "financing_balance_lots": 27988,
+        "short_balance_lots": 16,
         "financing_change_lots": null,
         "short_change_lots": null
       },
@@ -233,20 +233,20 @@
         "sample_count": 40
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 12.61,
-        "pb_ratio": 2,
-        "dividend_yield_pct": 3.74,
+        "as_of": "2026-12-23",
+        "pe_ratio": 12.33,
+        "pb_ratio": 1.96,
+        "dividend_yield_pct": 3.82,
         "favorable_percentiles": {
           "pe_ratio": 33,
-          "pb_ratio": 5,
+          "pb_ratio": 8,
           "dividend_yield_pct": 23
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 1033,
-        "short_balance_lots": 16,
+        "financing_balance_lots": 1083,
+        "short_balance_lots": 12,
         "financing_change_lots": null,
         "short_change_lots": null
       },
@@ -274,20 +274,20 @@
         "sample_count": 40
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 15.81,
-        "pb_ratio": 1.53,
-        "dividend_yield_pct": 4.15,
+        "as_of": "2026-12-23",
+        "pe_ratio": 15.99,
+        "pb_ratio": 1.55,
+        "dividend_yield_pct": 4.1,
         "favorable_percentiles": {
-          "pe_ratio": 10,
-          "pb_ratio": 23,
-          "dividend_yield_pct": 38
+          "pe_ratio": 8,
+          "pb_ratio": 18,
+          "dividend_yield_pct": 40
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 2711,
-        "short_balance_lots": 78,
+        "financing_balance_lots": 2267,
+        "short_balance_lots": 1023,
         "financing_change_lots": null,
         "short_change_lots": null
       },
@@ -321,7 +321,7 @@
         "dividend_yield_pct": 0,
         "favorable_percentiles": {
           "pe_ratio": null,
-          "pb_ratio": 82,
+          "pb_ratio": 81,
           "dividend_yield_pct": 15
         }
       },
@@ -350,20 +350,20 @@
         "sample_count": 115
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 18.55,
-        "pb_ratio": 1.1,
-        "dividend_yield_pct": 3.12,
+        "as_of": "2026-12-23",
+        "pe_ratio": 17.75,
+        "pb_ratio": 1.05,
+        "dividend_yield_pct": 3.26,
         "favorable_percentiles": {
-          "pe_ratio": 59,
-          "pb_ratio": 62,
-          "dividend_yield_pct": 67
+          "pe_ratio": 57,
+          "pb_ratio": 64,
+          "dividend_yield_pct": 69
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 212954,
-        "short_balance_lots": 1528,
+        "financing_balance_lots": 213373,
+        "short_balance_lots": 1367,
         "financing_change_lots": null,
         "short_change_lots": null
       },
@@ -402,10 +402,10 @@
         }
       },
       "margin": {
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "financing_balance_lots": 1018,
         "short_balance_lots": 0,
-        "financing_change_lots": 4,
+        "financing_change_lots": 0,
         "short_change_lots": 0
       },
       "institutional": {
@@ -437,13 +437,13 @@
         "pb_ratio": 0.88,
         "dividend_yield_pct": 6.37,
         "favorable_percentiles": {
-          "pe_ratio": 84,
+          "pe_ratio": 83,
           "pb_ratio": 89,
           "dividend_yield_pct": 85
         }
       },
       "margin": {
-        "as_of": "2026-12-22",
+        "as_of": "2026-12-23",
         "financing_balance_lots": 192,
         "short_balance_lots": 0,
         "financing_change_lots": 0,
@@ -473,20 +473,20 @@
         "sample_count": 93
       },
       "valuation": {
-        "as_of": "2026-12-22",
-        "pe_ratio": 11.99,
-        "pb_ratio": 1.89,
-        "dividend_yield_pct": 4.56,
+        "as_of": "2026-12-23",
+        "pe_ratio": 12.04,
+        "pb_ratio": 1.9,
+        "dividend_yield_pct": 4.54,
         "favorable_percentiles": {
-          "pe_ratio": 54,
-          "pb_ratio": 29,
+          "pe_ratio": 53,
+          "pb_ratio": 28,
           "dividend_yield_pct": 57
         }
       },
       "margin": {
         "as_of": null,
-        "financing_balance_lots": 1401,
-        "short_balance_lots": 23,
+        "financing_balance_lots": 1325,
+        "short_balance_lots": 32,
         "financing_change_lots": null,
         "short_change_lots": null
       },

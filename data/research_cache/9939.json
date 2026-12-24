@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-23T12:32:18.960Z",
+  "collected_at": "2026-12-24T00:17:30.648Z",
   "company": {
     "id": "twse-9939",
     "ticker": "9939",
@@ -10,6 +10,21 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "01a182ed7b52ca4e2d4b",
+      "date": "2026-12-23",
+      "announced_date": "2026-12-23",
+      "fact_date": "2026-12-24",
+      "announced_time": "153848",
+      "title": "本公司受邀參加中國信託綜合證券所舉辦之線上法說會",
+      "description": "符合條款第四條第XX款：12 事實發生日：115/12/24 1.召開法人說明會之日期：115/12/24 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：線上法說會 4.法人說明會擇要訊息：公司簡介財務、業務及相關資訊作業說明 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "clause": "第12款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
     {
       "id": "mops-history-9939-1151223-1",
       "date": "2026-12-23",
@@ -492,27 +507,6 @@
         "companyId": "9939",
         "marketKind": "sii"
       }
-    },
-    {
-      "id": "mops-history-9939-1150528-1",
-      "date": "2026-05-29",
-      "announced_date": "2026-05-29",
-      "fact_date": null,
-      "announced_time": "18:07:09",
-      "title": "公告本公司115年股東常會重要決議事項",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=9939&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "enterDate": "1150528",
-        "serialNumber": "1",
-        "companyId": "9939",
-        "marketKind": "sii"
-      }
     }
   ],
   "references": [
@@ -541,13 +535,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-23T12:30:57.780Z",
-      "row_count": 163,
+      "fetched_at": "2026-12-24T00:16:16.889Z",
+      "row_count": 146,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-23T12:34:08.904Z",
       "row_count": 24,
       "detail_count": 4,
