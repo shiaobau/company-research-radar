@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-24T12:38:57.706Z",
+  "collected_at": "2026-12-27T00:17:00.909Z",
   "company": {
     "id": "tpex-8279",
     "ticker": "8279",
@@ -26,9 +26,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151027",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -47,9 +47,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150721",
-        "serialNumber": "4",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "4"
       }
     },
     {
@@ -68,9 +68,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150721",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -89,9 +89,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150721",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -110,9 +110,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150707",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -131,9 +131,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150602",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -152,9 +152,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150527",
-        "serialNumber": "3",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "3"
       }
     },
     {
@@ -173,9 +173,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150527",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -194,9 +194,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150525",
-        "serialNumber": "3",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "3"
       }
     },
     {
@@ -215,9 +215,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150525",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -236,9 +236,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150527",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -257,9 +257,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150523",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -278,9 +278,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150523",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -299,9 +299,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150420",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -320,9 +320,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150416",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -341,9 +341,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150223",
-        "serialNumber": "3",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "3"
       }
     },
     {
@@ -362,9 +362,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150223",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -383,9 +383,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150207",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -404,9 +404,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150206",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -425,9 +425,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1141224",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -446,9 +446,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1141023",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -467,9 +467,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1140930",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -488,9 +488,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1140718",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -509,9 +509,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1140714",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "8279",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     }
   ],
@@ -541,14 +541,14 @@
     {
       "source_id": "tpex_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-24T12:37:16.769Z",
-      "row_count": 75,
+      "fetched_at": "2026-12-27T00:16:22.311Z",
+      "row_count": 5,
       "available": true
     },
     {
       "source_id": "mops_history_api",
       "cache_status": "updated",
-      "fetched_at": "2026-12-24T12:41:08.288Z",
+      "fetched_at": "2026-12-27T00:18:16.411Z",
       "row_count": 24,
       "detail_count": 4,
       "available": true

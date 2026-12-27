@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=6023&firstin=true&step=1",
   "ticker": "6023",
-  "fetched_at": "2026-12-24T12:40:57.183Z",
+  "fetched_at": "2026-12-27T00:18:08.573Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -29,9 +29,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151208",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -50,9 +50,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151202",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -71,9 +71,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151117",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -92,9 +92,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151106",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -113,9 +113,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151105",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -134,9 +134,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151008",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -155,9 +155,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150930",
-        "serialNumber": "3",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "3"
       }
     },
     {
@@ -176,9 +176,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150930",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -197,9 +197,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150930",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -218,9 +218,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150929",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -239,9 +239,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150921",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -260,9 +260,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150908",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -281,9 +281,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150902",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -302,9 +302,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150827",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -323,9 +323,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150819",
-        "serialNumber": "3",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "3"
       }
     },
     {
@@ -344,9 +344,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150819",
-        "serialNumber": "2",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "2"
       }
     },
     {
@@ -365,9 +365,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150819",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -386,9 +386,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150807",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -407,9 +407,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150805",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -428,9 +428,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150729",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -449,9 +449,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150728",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -470,9 +470,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150723",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -491,9 +491,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150708",
-        "serialNumber": "1",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "1"
       }
     },
     {
@@ -512,9 +512,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1150617",
-        "serialNumber": "4",
+        "marketKind": "otc",
         "companyId": "6023",
-        "marketKind": "otc"
+        "serialNumber": "4"
       }
     }
   ]

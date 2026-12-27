@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-24T12:38:57.706Z",
+  "collected_at": "2026-12-27T00:17:00.909Z",
   "company": {
     "id": "twse-2886",
     "ticker": "2886",
@@ -26,9 +26,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151224",
-        "serialNumber": "4",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "4"
       }
     },
     {
@@ -47,9 +47,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151224",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "3"
       }
     },
     {
@@ -68,9 +68,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151224",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -89,25 +89,10 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151224",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
-    },
-    {
-      "id": "5faa3765bd84ed4df838",
-      "date": "2026-12-23",
-      "announced_date": "2026-12-23",
-      "fact_date": "2026-12-23",
-      "announced_time": "181717",
-      "title": "代本公司之子公司兆豐國際證券投資信託股份有限公司公告 董事會推選陳文信先生擔任代理董事長",
-      "description": "1.董事會決議日期或發生變動日期:115/12/23 2.人員別（請輸入董事長或總經理）:董事長 3.舊任者姓名:張傳章 4.舊任者簡歷:兆豐金控暨兆豐銀行總經理 5.新任者姓名:陳文信 6.新任者簡歷:兆豐金控暨兆豐銀行副總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「職務調整」、「資遣」、 「退休」、「逝世」或「新任」）: 職務調整 8.異動原因:董事會決議通過 9.新任生效日期:115/12/23 10.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第6款所定對股東權益或證券價格有重大影響之事項): 同日起，董事張傳章君免兼董事長職務。本次董事變動逾三分之一。",
-      "clause": "第6款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
     },
     {
       "id": "mops-history-2886-1151223-1",
@@ -125,9 +110,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151223",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -146,9 +131,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151222",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -167,9 +152,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151222",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -188,9 +173,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151211",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -209,9 +194,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151208",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -230,9 +215,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "6",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "6"
       }
     },
     {
@@ -251,9 +236,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "5",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "5"
       }
     },
     {
@@ -272,9 +257,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "4",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "4"
       }
     },
     {
@@ -293,9 +278,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "3"
       }
     },
     {
@@ -314,9 +299,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -335,9 +320,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -356,9 +341,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151203",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -377,9 +362,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151201",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -398,9 +383,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151125",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -419,9 +404,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151125",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -440,9 +425,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151124",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -461,9 +446,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151124",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -482,9 +467,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151123",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -503,9 +488,30 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151119",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2886",
-        "marketKind": "sii"
+        "serialNumber": "2"
+      }
+    },
+    {
+      "id": "mops-history-2886-1151118-3",
+      "date": "2026-11-18",
+      "announced_date": "2026-11-18",
+      "fact_date": null,
+      "announced_time": "18:46:38",
+      "title": "公告本公司之子公司兆豐證券(股)公司董事異動",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2886&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151118",
+        "marketKind": "sii",
+        "companyId": "2886",
+        "serialNumber": "3"
       }
     }
   ],
@@ -535,14 +541,14 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-24T12:37:04.614Z",
-      "row_count": 146,
+      "fetched_at": "2026-12-27T00:16:21.241Z",
+      "row_count": 4,
       "available": true
     },
     {
       "source_id": "mops_history_api",
       "cache_status": "updated",
-      "fetched_at": "2026-12-24T12:40:10.147Z",
+      "fetched_at": "2026-12-27T00:17:48.229Z",
       "row_count": 24,
       "detail_count": 4,
       "available": true

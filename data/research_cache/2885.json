@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-24T12:38:57.706Z",
+  "collected_at": "2026-12-27T00:17:00.909Z",
   "company": {
     "id": "twse-2885",
     "ticker": "2885",
@@ -26,9 +26,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151224",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -47,25 +47,10 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151224",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
-    },
-    {
-      "id": "fbc9c90c2f6993306334",
-      "date": "2026-12-23",
-      "announced_date": "2026-12-23",
-      "fact_date": "2026-12-23",
-      "announced_time": "161130",
-      "title": "元大金控代子公司元大證券(韓國)補充公告 轉投資設立百分之百持股之韓國資產管理子公司事 (補充115年07月30日之公告)",
-      "description": "1.事實發生日:115/12/23 2.公司名稱:元大證券(韓國) 3.與公司關係(請輸入本公司或子公司):子公司 4.相互持股比例:61.49% 5.發生緣由:元大證券(韓國)轉投資持股百分之百之韓國資產管理子公司即 元大資產管理株式會社已完成設立 6.因應措施:不適用 7.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第9款所定對股東權益或證券價格有重大影響之事項): (1)元大資產管理株式會社之資本額為韓圜50億元。 (2)依韓國《商法》第172條及《商業登記法》第3條第2項規定，公司設立登記完成時， 其效力溯及自登記申請受理日起算。 因此，元大資產管理株式會社之設立日為其登記申請受理日。",
-      "clause": "第51款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
     },
     {
       "id": "mops-history-2885-1151223-2",
@@ -83,25 +68,10 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151223",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
-    },
-    {
-      "id": "20d3709c31cd2dbba663",
-      "date": "2026-12-23",
-      "announced_date": "2026-12-23",
-      "fact_date": "2026-12-23",
-      "announced_time": "155731",
-      "title": "元大金控代子公司元大期貨(香港) 公告總經理異動案",
-      "description": "1.董事會決議日期或發生變動日期:115/12/23 2.人員別（請輸入董事長或總經理）:總經理 3.舊任者姓名:任俊行 4.舊任者簡歷:元大期貨(香港)總經理 5.新任者姓名:陳敬仁 6.新任者簡歷:元大期貨執行副總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「職務調整」、「資遣」、 「退休」、「逝世」或「新任」）:職務調整 8.異動原因:職務調整 9.新任生效日期:116/01/01 10.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第6款所定對股東權益或證券價格有重大影響之事項): 無",
-      "clause": "第6款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
     },
     {
       "id": "mops-history-2885-1151223-1",
@@ -119,9 +89,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151223",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -140,9 +110,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151222",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -161,9 +131,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151218",
-        "serialNumber": "4",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "4"
       }
     },
     {
@@ -182,9 +152,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151218",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "3"
       }
     },
     {
@@ -203,9 +173,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151218",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -224,9 +194,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151218",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -245,9 +215,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151217",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -266,9 +236,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151214",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -287,9 +257,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151211",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -308,9 +278,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151210",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -329,9 +299,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "3"
       }
     },
     {
@@ -350,9 +320,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -371,9 +341,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151204",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -392,9 +362,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151202",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -413,9 +383,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151130",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "3"
       }
     },
     {
@@ -434,9 +404,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151130",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -455,9 +425,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151130",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -476,9 +446,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151127",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -497,9 +467,51 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151127",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2885",
-        "marketKind": "sii"
+        "serialNumber": "1"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151126-3",
+      "date": "2026-11-26",
+      "announced_date": "2026-11-26",
+      "fact_date": null,
+      "announced_time": "16:52:46",
+      "title": "元大金控代元大證券(韓國)公告取得 SIMMTECH Co., Ltd.發行之第11次私募永續可轉換公司債",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151126",
+        "marketKind": "sii",
+        "companyId": "2885",
+        "serialNumber": "3"
+      }
+    },
+    {
+      "id": "mops-history-2885-1151126-1",
+      "date": "2026-11-26",
+      "announced_date": "2026-11-26",
+      "fact_date": null,
+      "announced_time": "16:13:22",
+      "title": "元大金控代子公司元大證券公告向元大銀行原取得使用權資產 租賃範圍調整",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "enterDate": "1151126",
+        "marketKind": "sii",
+        "companyId": "2885",
+        "serialNumber": "1"
       }
     }
   ],
@@ -529,14 +541,14 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-24T12:37:04.614Z",
-      "row_count": 146,
+      "fetched_at": "2026-12-27T00:16:21.241Z",
+      "row_count": 4,
       "available": true
     },
     {
       "source_id": "mops_history_api",
       "cache_status": "updated",
-      "fetched_at": "2026-12-24T12:39:59.961Z",
+      "fetched_at": "2026-12-27T00:17:41.359Z",
       "row_count": 24,
       "detail_count": 4,
       "available": true

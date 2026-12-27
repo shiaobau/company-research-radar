@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2330&firstin=true&step=1",
   "ticker": "2330",
-  "fetched_at": "2026-12-24T12:39:48.168Z",
+  "fetched_at": "2026-12-27T00:17:34.382Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -29,9 +29,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151224",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -50,9 +50,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151223",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -71,9 +71,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151217",
-        "serialNumber": "3",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "3"
       }
     },
     {
@@ -92,9 +92,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151217",
-        "serialNumber": "2",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "2"
       }
     },
     {
@@ -113,9 +113,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151217",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -134,9 +134,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151216",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -155,9 +155,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151210",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -176,9 +176,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151126",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -197,9 +197,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151125",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -218,9 +218,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151124",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -239,9 +239,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151120",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -260,9 +260,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151119",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -281,9 +281,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151112",
-        "serialNumber": "1",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "1"
       }
     },
     {
@@ -302,9 +302,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "16",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "16"
       }
     },
     {
@@ -323,9 +323,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "15",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "15"
       }
     },
     {
@@ -344,9 +344,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "14",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "14"
       }
     },
     {
@@ -365,9 +365,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "13",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "13"
       }
     },
     {
@@ -386,9 +386,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "12",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "12"
       }
     },
     {
@@ -407,9 +407,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "11",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "11"
       }
     },
     {
@@ -428,9 +428,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "10",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "10"
       }
     },
     {
@@ -449,9 +449,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "9",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "9"
       }
     },
     {
@@ -470,9 +470,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "8",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "8"
       }
     },
     {
@@ -491,9 +491,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "7",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "7"
       }
     },
     {
@@ -512,9 +512,9 @@
       "review_status": "unreviewed",
       "detail_parameters": {
         "enterDate": "1151110",
-        "serialNumber": "6",
+        "marketKind": "sii",
         "companyId": "2330",
-        "marketKind": "sii"
+        "serialNumber": "6"
       }
     }
   ]
