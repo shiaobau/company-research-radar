@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-28T12:31:58.218Z",
+  "generated_at": "2026-12-29T00:17:03.934Z",
   "sources": [
     {
       "id": "twse_material_events",
@@ -53,7 +53,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -76,7 +76,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -99,7 +99,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -110,19 +110,37 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 0,
+      "event_count": 5,
       "negative_event_count": 0,
-      "positive_event_count": 0,
-      "review_event_count": 0,
+      "positive_event_count": 1,
+      "review_event_count": 1,
       "negative_event_points": 0,
       "negative_event_categories": {},
       "disclosure_violation_count": 0,
-      "score": 92,
+      "score": 91,
       "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-28",
+          "announce_date": "2026-12-28",
+          "time": "170303",
+          "title": "本公司代子公司Delta International Holding Limited B.V. 公告現金股利除息基準日",
+          "clause": "第14款",
+          "description": "1.董事會、股東會決議或公司決定日期:115/12/28 2.除權、息類別（請填入「除權」、「除息」或「除權息」）:除息 3.發放股利種類及金額:現金股利共計美金2仟萬元 4.除權（息）交易日:NA 5.最後過戶日:NA 6.停止過戶起始日期:NA 7.停止過戶截止日期:NA 8.除權（息）基準日:115/12/28 9.其他應敘明事項:無",
+          "source_id": "twse_material_events",
+          "sentiment": "review",
+          "risk_class": "review",
+          "risk_category": "routine",
+          "risk_category_label": "例行或權利事件",
+          "risk_points": 0,
+          "matched_patterns": [
+            "除息"
+          ]
+        }
+      ],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -145,7 +163,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -156,7 +174,7 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 0,
+      "event_count": 2,
       "negative_event_count": 0,
       "positive_event_count": 0,
       "review_event_count": 0,
@@ -168,7 +186,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -179,19 +197,37 @@
         "twse_disclosure_violations"
       ],
       "evidence_level": "high",
-      "event_count": 0,
+      "event_count": 1,
       "negative_event_count": 0,
       "positive_event_count": 0,
-      "review_event_count": 0,
+      "review_event_count": 1,
       "negative_event_points": 0,
       "negative_event_categories": {},
       "disclosure_violation_count": 0,
-      "score": 92,
+      "score": 91,
       "rationale": "未偵測到負向重大訊息關鍵字；未偵測到資訊申報違規。",
-      "events": [],
+      "events": [
+        {
+          "date": "2026-12-28",
+          "announce_date": "2026-12-28",
+          "time": "172826",
+          "title": "代本公司之子公司兆豐國際商業銀行補充公告發行 116年度第1期無擔保無到期日非累積次順位金融債券， 發行金額新臺幣壹拾參億柒仟萬元整。",
+          "clause": "第11款",
+          "description": "1.董事會決議日期:NA 2.名稱﹝XX公司第X次（有、無）擔保公司債﹞:兆豐國際商業銀行股份有限公司 116年度第1期無擔保無到期日非累積次順位金融債券。 3.是否採總括申報發行公司債(是/否):否。 4.發行總額:新臺幣壹拾參億柒仟萬元整。 5.每張面額:新臺幣壹仟萬元整。 6.發行價格:依面額十足發行。 7.發行期間:民國116年1月14日發行，無到期日。 8.發行利率:年利率4.60%，單利固定計息。 9.擔保品之種類、名稱、金額及約定事項:無。 10.募得價款之用途及運用計畫:優化資本結構、提升資本適足率及強化業務擴充彈性。 11.承銷方式:委請輔導銷售顧問。 12.公司債受託人:無。 13.承銷或代銷機構:不適用。 14.發行保證人:無。 15.代理還本付息機構:兆豐國際商業銀行財務處。 16.簽證機構:無。 17.能轉換股份者，其轉換辦法:無。 18.賣回條件:無。 19.買回條件:本債券發行屆滿5年1個月後，依 「銀行資本適足性及資本等級管理辦法」第十條第二項第五款， 經主管機關核准，且符合下列條件之一，本行得提前贖回或由市場買回； 並於預定贖回日前30日公告，按面額加計應付利息，全數贖回。 (1)計算提前贖回後本行資本適足比率仍符合法定資本適足比率。 (2)以同等或更高品質之資本工具替換原資本工具。 20.附有轉換、交換或認股者，其換股基準日:無。 21.附有轉換、交換或認股者，對股權可能稀釋情形:無。 22.現金減資後再行募資之合理性及必要性 (募資當年度及前一年度有辦理現金減資者適用):NA 23.其他應敘明事項:補充115年10月16日所發布之重大訊息。",
+          "source_id": "twse_material_events",
+          "sentiment": "review",
+          "risk_class": "review",
+          "risk_category": "correction",
+          "risk_category_label": "更正或補充",
+          "risk_points": 0,
+          "matched_patterns": [
+            "補充"
+          ]
+        }
+      ],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -214,7 +250,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -237,7 +273,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -260,7 +296,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -283,7 +319,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -306,7 +342,7 @@
       "events": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-28T12:31:58.218Z"
+      "refreshed_at": "2026-12-29T00:17:03.934Z"
     }
   }
 }

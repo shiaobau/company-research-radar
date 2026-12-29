@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-28T12:31:58.218Z",
+  "generated_at": "2026-12-29T00:17:03.934Z",
   "note": "產業基本面公式化資料。未完成來源支持的產業子檢核時，不產生產業基本面分數。",
   "sources": [
     {
@@ -402,8 +402,8 @@
       "industry_evidence_total_count": 5,
       "revenue_score": 77,
       "financial_score": 69,
-      "catalyst_score": 67,
-      "risk_score": 92,
+      "catalyst_score": 78,
+      "risk_score": 91,
       "score": null,
       "rationale": "產業證據尚未完成所有來源支持的子檢核，因此不產生產業基本面分數。"
     },
@@ -456,7 +456,7 @@
       "industry_evidence_total_count": 5,
       "revenue_score": 59,
       "financial_score": 89,
-      "catalyst_score": 57,
+      "catalyst_score": 60,
       "risk_score": 92,
       "score": null,
       "rationale": "產業證據尚未完成所有來源支持的子檢核，因此不產生產業基本面分數。"
@@ -483,8 +483,8 @@
       "industry_evidence_total_count": 5,
       "revenue_score": 48,
       "financial_score": 79,
-      "catalyst_score": 57,
-      "risk_score": 92,
+      "catalyst_score": 60,
+      "risk_score": 91,
       "score": null,
       "rationale": "產業證據尚未完成所有來源支持的子檢核，因此不產生產業基本面分數。"
     },

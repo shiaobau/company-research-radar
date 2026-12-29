@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-28T12:32:31.530Z",
+  "collected_at": "2026-12-29T00:19:27.248Z",
   "company": {
     "id": "twse-2886",
     "ticker": "2886",
@@ -10,6 +10,42 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "fc6b2abc848c79052a20",
+      "date": "2026-12-28",
+      "announced_date": "2026-12-28",
+      "fact_date": "2026-12-28",
+      "announced_time": "172826",
+      "title": "代本公司之子公司兆豐國際商業銀行補充公告發行 116年度第1期無擔保無到期日非累積次順位金融債券， 發行金額新臺幣壹拾參億柒仟萬元整。",
+      "description": "1.董事會決議日期:NA 2.名稱﹝XX公司第X次（有、無）擔保公司債﹞:兆豐國際商業銀行股份有限公司 116年度第1期無擔保無到期日非累積次順位金融債券。 3.是否採總括申報發行公司債(是/否):否。 4.發行總額:新臺幣壹拾參億柒仟萬元整。 5.每張面額:新臺幣壹仟萬元整。 6.發行價格:依面額十足發行。 7.發行期間:民國116年1月14日發行，無到期日。 8.發行利率:年利率4.60%，單利固定計息。 9.擔保品之種類、名稱、金額及約定事項:無。 10.募得價款之用途及運用計畫:優化資本結構、提升資本適足率及強化業務擴充彈性。 11.承銷方式:委請輔導銷售顧問。 12.公司債受託人:無。 13.承銷或代銷機構:不適用。 14.發行保證人:無。 15.代理還本付息機構:兆豐國際商業銀行財務處。 16.簽證機構:無。 17.能轉換股份者，其轉換辦法:無。 18.賣回條件:無。 19.買回條件:本債券發行屆滿5年1個月後，依 「銀行資本適足性及資本等級管理辦法」第十條第二項第五款， 經主管機關核准，且符合下列條件之一，本行得提前贖回或由市場買回； 並於預定贖回日前30日公告，按面額加計應付利息，全數贖回。 (1)計算提前贖回後本行資本適足比率仍符合法定資本適足比率。 (2)以同等或更高品質之資本工具替換原資本工具。 20.附有轉換、交換或認股者，其換股基準日:無。 21.附有轉換、交換或認股者，對股權可能稀釋情形:無。 22.現金減資後再行募資之合理性及必要性 (募資當年度及前一年度有辦理現金減資者適用):NA 23.其他應敘明事項:補充115年10月16日所發布之重大訊息。",
+      "clause": "第11款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "mops-history-2886-1151228-1",
+      "date": "2026-12-28",
+      "announced_date": "2026-12-28",
+      "fact_date": "2026-12-28",
+      "announced_time": "17:28:26",
+      "title": "代本公司之子公司兆豐國際商業銀行補充公告發行 116年度第1期無擔保無到期日非累積次順位金融債券， 發行金額新臺幣壹拾參億柒仟萬元整。",
+      "description": "1.董事會決議日期:NA 2.名稱﹝XX公司第X次（有、無）擔保公司債﹞:兆豐國際商業銀行股份有限公司 116年度第1期無擔保無到期日非累積次順位金融債券。 3.是否採總括申報發行公司債(是/否):否。 4.發行總額:新臺幣壹拾參億柒仟萬元整。 5.每張面額:新臺幣壹仟萬元整。 6.發行價格:依面額十足發行。 7.發行期間:民國116年1月14日發行，無到期日。 8.發行利率:年利率4.60%，單利固定計息。 9.擔保品之種類、名稱、金額及約定事項:無。 10.募得價款之用途及運用計畫:優化資本結構、提升資本適足率及強化業務擴充彈性。 11.承銷方式:委請輔導銷售顧問。 12.公司債受託人:無。 13.承銷或代銷機構:不適用。 14.發行保證人:無。 15.代理還本付息機構:兆豐國際商業銀行財務處。 16.簽證機構:無。 17.能轉換股份者，其轉換辦法:無。 18.賣回條件:無。 19.買回條件:本債券發行屆滿5年1個月後，依 「銀行資本適足性及資本等級管理辦法」第十條第二項第五款， 經主管機關核准，且符合下列條件之一，本行得提前贖回或由市場買回； 並於預定贖回日前30日公告，按面額加計應付利息，全數贖回。 (1)計算提前贖回後本行資本適足比率仍符合法定資本適足比率。 (2)以同等或更高品質之資本工具替換原資本工具。 20.附有轉換、交換或認股者，其換股基準日:無。 21.附有轉換、交換或認股者，對股權可能稀釋情形:無。 22.現金減資後再行募資之合理性及必要性 (募資當年度及前一年度有辦理現金減資者適用):NA 23.其他應敘明事項:補充115年10月16日所發布之重大訊息。",
+      "clause": "第11款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2886&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
+        "enterDate": "1151228"
+      }
+    },
     {
       "id": "mops-history-2886-1151224-4",
       "date": "2026-12-24",
@@ -25,9 +61,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "4",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151224"
       }
     },
@@ -46,9 +82,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "3",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151224"
       }
     },
@@ -67,9 +103,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "2",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151224"
       }
     },
@@ -77,20 +113,20 @@
       "id": "mops-history-2886-1151224-1",
       "date": "2026-12-24",
       "announced_date": "2026-12-24",
-      "fact_date": "2026-12-24",
+      "fact_date": null,
       "announced_time": "17:13:55",
       "title": "(更正)代本公司之子公司兆豐國際證券投資信託股份有限 公司公告董事長異動案舊任者簡歷",
-      "description": "1.董事會決議日期或發生變動日期:115/12/24 2.人員別（請輸入董事長或總經理）:董事長 3.舊任者姓名:張傳章 4.舊任者簡歷:兆豐金控總經理 5.新任者姓名:陳文信 6.新任者簡歷:兆豐金控暨兆豐銀行副總經理 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「職務調整」、「資遣」、 「退休」、「逝世」或「新任」）: 職務調整 8.異動原因:董事會決議通過 9.新任生效日期:115/12/23 10.其他應敘明事項(若事件發生或決議之主體係屬公開發行以上公司，本則重大訊息同時 符合證券交易法施行細則第7條第6款所定對股東權益或證券價格有重大影響之事項): 無",
-      "clause": "第6款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2886&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151224"
       }
     },
@@ -109,9 +145,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151223"
       }
     },
@@ -130,9 +166,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "2",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151222"
       }
     },
@@ -151,9 +187,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151222"
       }
     },
@@ -172,9 +208,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151211"
       }
     },
@@ -193,9 +229,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151208"
       }
     },
@@ -214,9 +250,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "6",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151204"
       }
     },
@@ -235,9 +271,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "5",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151204"
       }
     },
@@ -256,9 +292,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "4",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151204"
       }
     },
@@ -277,9 +313,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "3",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151204"
       }
     },
@@ -298,9 +334,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "2",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151204"
       }
     },
@@ -319,9 +355,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151204"
       }
     },
@@ -340,9 +376,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151203"
       }
     },
@@ -361,9 +397,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151201"
       }
     },
@@ -382,9 +418,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "2",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151125"
       }
     },
@@ -403,9 +439,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151125"
       }
     },
@@ -424,9 +460,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "2",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151124"
       }
     },
@@ -445,9 +481,9 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151124"
       }
     },
@@ -466,52 +502,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
         "serialNumber": "1",
+        "companyId": "2886",
+        "marketKind": "sii",
         "enterDate": "1151123"
-      }
-    },
-    {
-      "id": "mops-history-2886-1151119-2",
-      "date": "2026-11-19",
-      "announced_date": "2026-11-19",
-      "fact_date": null,
-      "announced_time": "16:27:53",
-      "title": "代本公司之子公司兆豐證券公告取得兆豐金控115年度第1期無擔保普通公司債 (補充115年10月28日公告)",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2886&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
-        "serialNumber": "2",
-        "enterDate": "1151119"
-      }
-    },
-    {
-      "id": "mops-history-2886-1151118-3",
-      "date": "2026-11-18",
-      "announced_date": "2026-11-18",
-      "fact_date": null,
-      "announced_time": "18:46:38",
-      "title": "公告本公司之子公司兆豐證券(股)公司董事異動",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2886&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "marketKind": "sii",
-        "companyId": "2886",
-        "serialNumber": "3",
-        "enterDate": "1151118"
       }
     }
   ],
@@ -541,14 +535,14 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-28T12:31:56.776Z",
-      "row_count": 4,
+      "fetched_at": "2026-12-29T00:16:37.089Z",
+      "row_count": 169,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "fresh",
-      "fetched_at": "2026-12-28T00:19:42.118Z",
+      "cache_status": "updated",
+      "fetched_at": "2026-12-29T00:20:24.666Z",
       "row_count": 24,
       "detail_count": 4,
       "available": true
