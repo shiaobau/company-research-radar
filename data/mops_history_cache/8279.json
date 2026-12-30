@@ -3,7 +3,7 @@
   "source_id": "mops_history_api",
   "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=8279&firstin=true&step=1",
   "ticker": "8279",
-  "fetched_at": "2026-12-29T00:20:54.677Z",
+  "fetched_at": "2026-12-30T12:37:54.754Z",
   "cache_status": "updated",
   "as_of_date": null,
   "queried_roc_years": [
@@ -13,6 +13,27 @@
   "event_count": 24,
   "detail_count": 4,
   "events": [
+    {
+      "id": "mops-history-8279-1151230-1",
+      "date": "2026-12-30",
+      "announced_date": "2026-12-30",
+      "fact_date": "2026-12-31",
+      "announced_time": "17:02:06",
+      "title": "本公司受邀參加群益金鼎證券舉辦之線上法說會。",
+      "description": "符合條款第四條第XX款：12 事實發生日：115/12/31 1.召開法人說明會之日期：115/12/31 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：採用線上會議方式進行。 4.法人說明會擇要訊息：本公司受邀參加群益金鼎證券舉辦之線上法人說明會，說明本公司之營運概況。 5.其他應敘明事項：完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "clause": "第12款",
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=8279&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "companyId": "8279",
+        "marketKind": "otc",
+        "enterDate": "1151230",
+        "serialNumber": "1"
+      }
+    },
     {
       "id": "mops-history-8279-1151027-1",
       "date": "2026-10-28",
@@ -28,10 +49,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1151027"
+        "enterDate": "1151027",
+        "serialNumber": "1"
       }
     },
     {
@@ -49,10 +70,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "4",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150721"
+        "enterDate": "1150721",
+        "serialNumber": "4"
       }
     },
     {
@@ -70,31 +91,31 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150721"
+        "enterDate": "1150721",
+        "serialNumber": "2"
       }
     },
     {
       "id": "mops-history-8279-1150721-1",
       "date": "2026-07-27",
       "announced_date": "2026-07-27",
-      "fact_date": "2026-07-27",
+      "fact_date": null,
       "announced_time": "16:52:02",
       "title": "公告本公司董事會委任第五屆薪資報酬委員會委員",
-      "description": "1.發生變動日期:115/07/27 2.功能性委員會名稱:薪資報酬委員會 3.舊任者姓名: 涂阿清 王盛世 李世傑 4.舊任者簡歷: 涂阿清，本公司獨立董事 王盛世，本公司獨立董事 李世傑，本公司獨立董事 5.新任者姓名: 倪衍玄 黃昭媛 林俊宏 張嘉桓 6.新任者簡歷: 倪衍玄，本公司獨立董事 黃昭媛，本公司獨立董事 林俊宏，本公司獨立董事 張嘉桓，本公司獨立董事 7.異動情形（請輸入「辭職」、「解任」、「任期屆滿」、「逝世」或「新任」）: 新任 8.異動原因:配合董事改選，薪資報酬委員會委員任期與董事任期相同 9.原任期（例xx/xx/xx ~ xx/xx/xx）:112/08/07~115/05/27 10.新任生效日期:115/07/27 11.其他應敘明事項:薪資報酬委員會經由委員共同推舉倪衍玄獨立董事， 擔任召集人及會議主席。",
-      "clause": "第6款",
+      "description": "",
+      "clause": null,
       "source_id": "mops_history_api",
       "source_type": "official_history_api",
       "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=8279&firstin=true&step=1&year=115",
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150721"
+        "enterDate": "1150721",
+        "serialNumber": "1"
       }
     },
     {
@@ -112,10 +133,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150707"
+        "enterDate": "1150707",
+        "serialNumber": "1"
       }
     },
     {
@@ -133,10 +154,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150602"
+        "enterDate": "1150602",
+        "serialNumber": "2"
       }
     },
     {
@@ -154,10 +175,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "3",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150527"
+        "enterDate": "1150527",
+        "serialNumber": "3"
       }
     },
     {
@@ -175,10 +196,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150527"
+        "enterDate": "1150527",
+        "serialNumber": "2"
       }
     },
     {
@@ -196,10 +217,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "3",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150525"
+        "enterDate": "1150525",
+        "serialNumber": "3"
       }
     },
     {
@@ -217,10 +238,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150525"
+        "enterDate": "1150525",
+        "serialNumber": "2"
       }
     },
     {
@@ -238,10 +259,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150527"
+        "enterDate": "1150527",
+        "serialNumber": "1"
       }
     },
     {
@@ -259,10 +280,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150523"
+        "enterDate": "1150523",
+        "serialNumber": "2"
       }
     },
     {
@@ -280,10 +301,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150523"
+        "enterDate": "1150523",
+        "serialNumber": "1"
       }
     },
     {
@@ -301,10 +322,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150420"
+        "enterDate": "1150420",
+        "serialNumber": "1"
       }
     },
     {
@@ -322,10 +343,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150416"
+        "enterDate": "1150416",
+        "serialNumber": "1"
       }
     },
     {
@@ -343,10 +364,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "3",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150223"
+        "enterDate": "1150223",
+        "serialNumber": "3"
       }
     },
     {
@@ -364,10 +385,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150223"
+        "enterDate": "1150223",
+        "serialNumber": "2"
       }
     },
     {
@@ -385,10 +406,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "2",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150207"
+        "enterDate": "1150207",
+        "serialNumber": "2"
       }
     },
     {
@@ -406,10 +427,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1150206"
+        "enterDate": "1150206",
+        "serialNumber": "1"
       }
     },
     {
@@ -427,10 +448,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1141224"
+        "enterDate": "1141224",
+        "serialNumber": "1"
       }
     },
     {
@@ -448,10 +469,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1141023"
+        "enterDate": "1141023",
+        "serialNumber": "1"
       }
     },
     {
@@ -469,10 +490,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1140930"
+        "enterDate": "1140930",
+        "serialNumber": "1"
       }
     },
     {
@@ -490,31 +511,10 @@
       "claim_type": "official_disclosure",
       "review_status": "unreviewed",
       "detail_parameters": {
-        "serialNumber": "1",
         "companyId": "8279",
         "marketKind": "otc",
-        "enterDate": "1140718"
-      }
-    },
-    {
-      "id": "mops-history-8279-1140714-1",
-      "date": "2025-07-21",
-      "announced_date": "2025-07-21",
-      "fact_date": null,
-      "announced_time": "15:43:49",
-      "title": "公告114年第2季財務報告董事會召開日期",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=8279&firstin=true&step=1&year=114",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "serialNumber": "1",
-        "companyId": "8279",
-        "marketKind": "otc",
-        "enterDate": "1140714"
+        "enterDate": "1140718",
+        "serialNumber": "1"
       }
     }
   ]
