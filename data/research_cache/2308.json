@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-29T12:35:30.932Z",
+  "collected_at": "2026-12-30T00:17:56.870Z",
   "company": {
     "id": "twse-2308",
     "ticker": "2308",
@@ -10,81 +10,6 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
-    {
-      "id": "534881bac720b9d6e603",
-      "date": "2026-12-28",
-      "announced_date": "2026-12-28",
-      "fact_date": "2026-12-28",
-      "announced_time": "174404",
-      "title": "本公司代子公司Delta Electronics (Thailand) Public Company Limited公告向非關係 人取得供營業使用之設備",
-      "description": "1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）: 供營業使用之設備 2.事實發生日:115/8/29~115/12/28 3.董事會通過日期: 不適用 4.其他核決日期: 核決層級:依內部核決權限規定辦理 民國115年12月28日 5.交易單位數量（如ＸＸ平方公尺，折合ＸＸ坪）、每單位價格及交易總金額: 累計取得供營業使用之設備交易金額約為美金33.4佰萬元 6.交易相對人及其與公司之關係（交易相對人如屬自然人，且非公司之關 係人者，得免揭露其姓名）: 交易相對人：CHROMA ATE INC. 與公司關係：非本公司關係人 7.交易相對人為關係人者，並應公告選定關係人為交易對象之原因及前次移轉之 所有人、前次移轉之所有人與公司及交易相對人間相互之關係、前次移轉日期 及移轉金額: 不適用 8.交易標的最近五年內所有權人曾為公司之關係人者，尚應公告關係 人之取得及處分日期、價格及交易當時與公司之關係: 不適用 9.預計處分利益（或損失）（取得資產者不適用）（遞延者應列表說明 認列情形）: 不適用 10.交付或付款條件（含付款期間及金額）、契約限制條款及其他重要約定 事項: 電匯 11.本次交易之決定方式（如招標、比價或議價）、價格決定之參考依據及 決策單位: 交易之決定方式：議價 決策單位：依Delta Electronics (Thailand) Public Company Limited內部核決權限規 定辦理 12.專業估價者事務所或公司名稱及其估價金額: 不適用 13.專業估價師姓名: 不適用 14.專業估價師開業證書字號: 不適用 15.估價報告是否為限定價格、特定價格或特殊價格:否或不適用 16.是否尚未取得估價報告:否或不適用 17.尚未取得估價報告之原因: 不適用 18.估價結果有重大差異時，其差異原因及會計師意見: 不適用 19.會計師事務所名稱: 不適用 20.會計師姓名: 不適用 21.會計師開業證書字號: 不適用 22.經紀人及經紀費用: 不適用 23.取得或處分之具體目的或用途: 供營業使用 24.本次交易表示異議之董事之意見: 不適用 25.本次交易為關係人交易:否 26.監察人承認或審計委員會同意日期: 不適用 27.本次交易係向關係人取得不動產或其使用權資產:否 28.依「公開發行公司取得或處分資產處理準則」第十六條規定 評估之價格:不適用 29.依前項評估之價格較交易價格為低者，依同準則第十七條規 定評估之價格:不適用 30.前已就同一件事件發布重大訊息日期: 不適用 31.其他敘明事項: 無",
-      "clause": "第20款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "6f8dd055e26cdd5832c3",
-      "date": "2026-12-28",
-      "announced_date": "2026-12-28",
-      "fact_date": "2026-12-28",
-      "announced_time": "170303",
-      "title": "本公司代子公司Delta International Holding Limited B.V. 公告現金股利除息基準日",
-      "description": "1.董事會、股東會決議或公司決定日期:115/12/28 2.除權、息類別（請填入「除權」、「除息」或「除權息」）:除息 3.發放股利種類及金額:現金股利共計美金2仟萬元 4.除權（息）交易日:NA 5.最後過戶日:NA 6.停止過戶起始日期:NA 7.停止過戶截止日期:NA 8.除權（息）基準日:115/12/28 9.其他應敘明事項:無",
-      "clause": "第14款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "713be67e6b66e98e3bc8",
-      "date": "2026-12-28",
-      "announced_date": "2026-12-28",
-      "fact_date": "2026-12-28",
-      "announced_time": "170247",
-      "title": "本公司代子公司Delta International Holding Limited B.V.公告 董事會決議發放股利",
-      "description": "1.董事會決議日期:115/12/28 2.發放股利種類及金額:現金股利共計美金2仟萬元 3.其他應敘明事項:無",
-      "clause": "第14款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "59e8e1937c0efd7a841d",
-      "date": "2026-12-28",
-      "announced_date": "2026-12-28",
-      "fact_date": "2026-12-28",
-      "announced_time": "170231",
-      "title": "本公司代子公司Delta International Holding Limited B.V.公告115年股東臨時會重要決議事項",
-      "description": "1.股東臨時會日期:115/12/28 2.重要決議事項:通過發放現金股利共計美金2仟萬元 3.其他應敘明事項:無",
-      "clause": "第18款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
-    {
-      "id": "cbcda2dc94c1365ca661",
-      "date": "2026-12-28",
-      "announced_date": "2026-12-28",
-      "fact_date": "2026-12-28",
-      "announced_time": "170213",
-      "title": "本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東臨時會",
-      "description": "1.董事會決議日期:115/12/28 2.股東臨時會召開日期:115/12/28 3.股東臨時會召開地點:書面決議 4.召集事由一、報告事項:無 5.召集事由二、承認事項:無 6.召集事由三、討論事項:發放現金股利共計美金2仟萬元 7.召集事由四、選舉事項:無 8.召集事由五、其他議案:無 9.召集事由六、臨時動議:無 10.停止過戶起始日期:NA 11.停止過戶截止日期:NA 12.其他應敘明事項:無",
-      "clause": "第17款",
-      "source_id": "twse_material_events",
-      "source_type": "official_api_cache",
-      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed"
-    },
     {
       "id": "mops-history-2308-1151228-5",
       "date": "2026-12-28",
@@ -483,6 +408,111 @@
         "marketKind": "sii",
         "enterDate": "1151111"
       }
+    },
+    {
+      "id": "mops-history-2308-1151110-2",
+      "date": "2026-11-10",
+      "announced_date": "2026-11-10",
+      "fact_date": null,
+      "announced_time": "13:36:46",
+      "title": "本公司受邀參加法人說明會之相關資訊",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii",
+        "enterDate": "1151110"
+      }
+    },
+    {
+      "id": "mops-history-2308-1151110-1",
+      "date": "2026-11-10",
+      "announced_date": "2026-11-10",
+      "fact_date": null,
+      "announced_time": "11:32:54",
+      "title": "澄清經濟日報115年11月10日報導",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii",
+        "enterDate": "1151110"
+      }
+    },
+    {
+      "id": "mops-history-2308-1151109-2",
+      "date": "2026-11-09",
+      "announced_date": "2026-11-09",
+      "fact_date": null,
+      "announced_time": "17:19:53",
+      "title": "本公司受邀參加元大證券法人說明會之日期、地點更新",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "2",
+        "companyId": "2308",
+        "marketKind": "sii",
+        "enterDate": "1151109"
+      }
+    },
+    {
+      "id": "mops-history-2308-1151109-1",
+      "date": "2026-11-09",
+      "announced_date": "2026-11-09",
+      "fact_date": null,
+      "announced_time": "16:32:01",
+      "title": "發布本公司115年10月份業績資料",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii",
+        "enterDate": "1151109"
+      }
+    },
+    {
+      "id": "mops-history-2308-1151106-1",
+      "date": "2026-11-06",
+      "announced_date": "2026-11-06",
+      "fact_date": null,
+      "announced_time": "17:08:34",
+      "title": "(補充公告)本公司董事會決議興建觀音廠相關事宜公告",
+      "description": "",
+      "clause": null,
+      "source_id": "mops_history_api",
+      "source_type": "official_history_api",
+      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2308&firstin=true&step=1&year=115",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed",
+      "detail_parameters": {
+        "serialNumber": "1",
+        "companyId": "2308",
+        "marketKind": "sii",
+        "enterDate": "1151106"
+      }
     }
   ],
   "references": [
@@ -511,8 +541,8 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-29T12:34:40.665Z",
-      "row_count": 169,
+      "fetched_at": "2026-12-30T00:16:00.038Z",
+      "row_count": 140,
       "available": true
     },
     {

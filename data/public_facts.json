@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-29T12:34:48.698Z",
+  "generated_at": "2026-12-30T00:16:02.463Z",
   "note": "Display-only public facts generated from structured public datasets. Items without available source-backed data are omitted.",
   "sources": [
     {
@@ -204,7 +204,7 @@
     "twse-1231": {
       "ticker": "1231",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -242,7 +242,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 16.25；股價淨值比 3.04；殖利率 3.46%。本益比相對有利 46 百分位；股淨比相對有利 6 百分位；殖利率相對有利 31 百分位。比較母體：食品工業 34 家。",
+          "value": "本益比 16.07；股價淨值比 3.01；殖利率 3.5%。本益比相對有利 50 百分位；股淨比相對有利 9 百分位；殖利率相對有利 31 百分位。比較母體：食品工業 34 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -250,7 +250,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 3,894 股；投信淨買賣 0 股；三大法人合計 894 股；融資餘額 161 張；融券餘額 0 張。",
+          "value": "2026-12-29：外資淨買賣 3,894 股；投信淨買賣 0 股；三大法人合計 894 股；融資餘額 162 張；融券餘額 0 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -288,7 +288,7 @@
     "twse-1707": {
       "ticker": "1707",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -326,7 +326,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 10.86；股價淨值比 1.1；殖利率 7.69%。本益比相對有利 79 百分位；股淨比相對有利 82 百分位；殖利率相對有利 95 百分位。比較母體：生技醫療 158 家。",
+          "value": "本益比 10.96；股價淨值比 1.11；殖利率 7.62%。本益比相對有利 79 百分位；股淨比相對有利 82 百分位；殖利率相對有利 95 百分位。比較母體：生技醫療 158 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -334,7 +334,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 -54,260 股；投信淨買賣 0 股；三大法人合計 -54,260 股；融資餘額 356 張；融券餘額 0 張。",
+          "value": "2026-12-29：外資淨買賣 -54,260 股；投信淨買賣 0 股；三大法人合計 -54,260 股；融資餘額 349 張；融券餘額 0 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -364,7 +364,7 @@
     "twse-2303": {
       "ticker": "2303",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -402,7 +402,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 12.05；股價淨值比 2.17；殖利率 3.2%。本益比相對有利 80 百分位；股淨比相對有利 53 百分位；殖利率相對有利 70 百分位。比較母體：半導體業 205 家。",
+          "value": "本益比 12.53；股價淨值比 2.26；殖利率 3.08%。本益比相對有利 77 百分位；股淨比相對有利 49 百分位；殖利率相對有利 70 百分位。比較母體：半導體業 205 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -410,7 +410,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 19,686,627 股；投信淨買賣 -2,017,549 股；三大法人合計 20,416,767 股；融資餘額 107,392 張；融券餘額 432 張。",
+          "value": "2026-12-29：外資淨買賣 19,686,627 股；投信淨買賣 -2,017,549 股；三大法人合計 20,416,767 股；融資餘額 105,513 張；融券餘額 482 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -419,7 +419,7 @@
         {
           "id": "governance_snapshot",
           "label": "股權與治理",
-          "value": "主要股東揭露 0 位；內部人轉讓 0 筆。",
+          "value": "主要股東揭露 0 位；內部人轉讓 23 筆。",
           "source_ids": [
             "twse_major_shareholders",
             "twse_insider_transfer",
@@ -440,7 +440,7 @@
     "twse-2308": {
       "ticker": "2308",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -478,7 +478,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 31.38；股價淨值比 8.53；殖利率 1.11%。本益比相對有利 23 百分位；股淨比相對有利 3 百分位；殖利率相對有利 34 百分位。比較母體：電子零組件業 210 家。",
+          "value": "本益比 33.03；股價淨值比 8.98；殖利率 1.05%。本益比相對有利 23 百分位；股淨比相對有利 3 百分位；殖利率相對有利 33 百分位。比較母體：電子零組件業 210 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -486,18 +486,10 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 452,539 股；投信淨買賣 441,769 股；三大法人合計 1,200,526 股；融資餘額 8,706 張；融券餘額 154 張。",
+          "value": "2026-12-29：外資淨買賣 452,539 股；投信淨買賣 441,769 股；三大法人合計 1,200,526 股；融資餘額 8,784 張；融券餘額 82 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
-          ]
-        },
-        {
-          "id": "latest_disclosure",
-          "label": "近期重大訊息",
-          "value": "2026-12-28：本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東臨時會。",
-          "source_ids": [
-            "twse_material_events"
           ]
         },
         {
@@ -521,7 +513,7 @@
         {
           "id": "event_risk_snapshot",
           "label": "事件與合規",
-          "value": "官方事件 5 則；待閱讀 1 則；申報違規 0 筆。",
+          "value": "官方事件 0 則；申報違規 0 筆。",
           "source_ids": [
             "twse_material_events",
             "twse_disclosure_violations"
@@ -532,7 +524,7 @@
     "twse-2330": {
       "ticker": "2330",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -570,7 +562,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 21.58；股價淨值比 7.86；殖利率 1.04%。本益比相對有利 44 百分位；股淨比相對有利 5 百分位；殖利率相對有利 35 百分位。比較母體：半導體業 205 家。",
+          "value": "本益比 21.78；股價淨值比 7.93；殖利率 1.03%。本益比相對有利 46 百分位；股淨比相對有利 5 百分位；殖利率相對有利 35 百分位。比較母體：半導體業 205 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -578,7 +570,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 -654,543 股；投信淨買賣 689,906 股；三大法人合計 988,347 股；融資餘額 27,085 張；融券餘額 28 張。",
+          "value": "2026-12-29：外資淨買賣 -654,543 股；投信淨買賣 689,906 股；三大法人合計 988,347 股；融資餘額 27,238 張；融券餘額 16 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -608,7 +600,7 @@
     "twse-2885": {
       "ticker": "2885",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -646,7 +638,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 12.29；股價淨值比 1.95；殖利率 3.83%。本益比相對有利 30 百分位；股淨比相對有利 8 百分位；殖利率相對有利 20 百分位。比較母體：金融保險 40 家。",
+          "value": "本益比 12.59；股價淨值比 2；殖利率 3.74%。本益比相對有利 28 百分位；股淨比相對有利 8 百分位；殖利率相對有利 20 百分位。比較母體：金融保險 40 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -654,18 +646,10 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 3,041,810 股；投信淨買賣 -370,064 股；三大法人合計 3,046,346 股；融資餘額 1,031 張；融券餘額 10 張。",
+          "value": "2026-12-29：外資淨買賣 3,041,810 股；投信淨買賣 -370,064 股；三大法人合計 3,046,346 股；融資餘額 999 張；融券餘額 10 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
-          ]
-        },
-        {
-          "id": "latest_disclosure",
-          "label": "近期重大訊息",
-          "value": "2026-12-28：元大金控代子公司元大證券公告向元大銀行原取得使用權資產 租賃範圍調整。",
-          "source_ids": [
-            "twse_material_events"
           ]
         },
         {
@@ -681,7 +665,7 @@
         {
           "id": "event_risk_snapshot",
           "label": "事件與合規",
-          "value": "官方事件 2 則；申報違規 0 筆。",
+          "value": "官方事件 0 則；申報違規 0 筆。",
           "source_ids": [
             "twse_material_events",
             "twse_disclosure_violations"
@@ -692,7 +676,7 @@
     "twse-2886": {
       "ticker": "2886",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -730,7 +714,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 15.84；股價淨值比 1.54；殖利率 4.14%。本益比相對有利 5 百分位；股淨比相對有利 20 百分位；殖利率相對有利 40 百分位。比較母體：金融保險 40 家。",
+          "value": "本益比 15.96；股價淨值比 1.55；殖利率 4.11%。本益比相對有利 5 百分位；股淨比相對有利 20 百分位；殖利率相對有利 40 百分位。比較母體：金融保險 40 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -738,18 +722,10 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 5,847,896 股；投信淨買賣 -18,463,144 股；三大法人合計 -12,522,980 股；融資餘額 2,924 張；融券餘額 111 張。",
+          "value": "2026-12-29：外資淨買賣 5,847,896 股；投信淨買賣 -18,463,144 股；三大法人合計 -12,522,980 股；融資餘額 2,681 張；融券餘額 1,151 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
-          ]
-        },
-        {
-          "id": "latest_disclosure",
-          "label": "近期重大訊息",
-          "value": "2026-12-28：代本公司之子公司兆豐國際商業銀行補充公告發行 116年度第1期無擔保無到期日非累積次順位金融債券， 發行金額新臺幣壹拾參億柒仟萬元整。。",
-          "source_ids": [
-            "twse_material_events"
           ]
         },
         {
@@ -765,7 +741,7 @@
         {
           "id": "event_risk_snapshot",
           "label": "事件與合規",
-          "value": "官方事件 1 則；待閱讀 1 則；申報違規 0 筆。",
+          "value": "官方事件 0 則；申報違規 0 筆。",
           "source_ids": [
             "twse_material_events",
             "twse_disclosure_violations"
@@ -776,7 +752,7 @@
     "tpex-3115": {
       "ticker": "3115",
       "market": "TPEx",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -814,7 +790,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 0；股價淨值比 0.9；殖利率 0%。本益比相對有利 0 百分位；股淨比相對有利 84 百分位；殖利率相對有利 15 百分位。比較母體：電子零組件業 210 家。",
+          "value": "本益比 0；股價淨值比 0.9；殖利率 0%。本益比相對有利 0 百分位；股淨比相對有利 85 百分位；殖利率相對有利 15 百分位。比較母體：電子零組件業 210 家。",
           "source_ids": [
             "tpex_valuation"
           ]
@@ -860,7 +836,7 @@
     "twse-3481": {
       "ticker": "3481",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -898,7 +874,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 17.28；股價淨值比 1.02；殖利率 3.34%。本益比相對有利 60 百分位；股淨比相對有利 68 百分位；殖利率相對有利 71 百分位。比較母體：光電業 115 家。",
+          "value": "本益比 17.95；股價淨值比 1.06；殖利率 3.22%。本益比相對有利 57 百分位；股淨比相對有利 63 百分位；殖利率相對有利 71 百分位。比較母體：光電業 115 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -906,7 +882,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 11,685,251 股；投信淨買賣 4,000 股；三大法人合計 15,398,230 股；融資餘額 212,493 張；融券餘額 2,726 張。",
+          "value": "2026-12-29：外資淨買賣 11,685,251 股；投信淨買賣 4,000 股；三大法人合計 15,398,230 股；融資餘額 211,468 張；融券餘額 2,346 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
@@ -915,7 +891,7 @@
         {
           "id": "governance_snapshot",
           "label": "股權與治理",
-          "value": "主要股東揭露 0 位；內部人轉讓 0 筆。",
+          "value": "主要股東揭露 0 位；內部人轉讓 16 筆。",
           "source_ids": [
             "twse_major_shareholders",
             "twse_insider_transfer",
@@ -936,7 +912,7 @@
     "tpex-6023": {
       "ticker": "6023",
       "market": "TPEx",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -982,7 +958,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 -68,480 股；投信淨買賣 -68,480 股；三大法人合計 -68,480 股；融資餘額 1,023 張；融券餘額 0 張。",
+          "value": "2026-12-29：外資淨買賣 -68,480 股；投信淨買賣 -68,480 股；三大法人合計 -68,480 股；融資餘額 1,024 張；融券餘額 0 張。",
           "source_ids": [
             "tpex_margin_balance",
             "tpex_institutional_trading"
@@ -1020,7 +996,7 @@
     "tpex-8279": {
       "ticker": "8279",
       "market": "TPEx",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1058,7 +1034,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 10.36；股價淨值比 0.88；殖利率 6.39%。本益比相對有利 83 百分位；股淨比相對有利 89 百分位；殖利率相對有利 87 百分位。比較母體：生技醫療 158 家。",
+          "value": "本益比 10.36；股價淨值比 0.88；殖利率 6.39%。本益比相對有利 84 百分位；股淨比相對有利 89 百分位；殖利率相對有利 87 百分位。比較母體：生技醫療 158 家。",
           "source_ids": [
             "tpex_valuation"
           ]
@@ -1104,7 +1080,7 @@
     "twse-9939": {
       "ticker": "9939",
       "market": "TWSE",
-      "generated_at": "2026-12-29T12:34:48.698Z",
+      "generated_at": "2026-12-30T00:16:02.463Z",
       "facts": [
         {
           "id": "official_classification",
@@ -1142,7 +1118,7 @@
         {
           "id": "valuation_peer_snapshot",
           "label": "同業估值",
-          "value": "本益比 11.95；股價淨值比 1.89；殖利率 4.58%。本益比相對有利 53 百分位；股淨比相對有利 28 百分位；殖利率相對有利 57 百分位。比較母體：其他 93 家。",
+          "value": "本益比 11.82；股價淨值比 1.87；殖利率 4.63%。本益比相對有利 56 百分位；股淨比相對有利 29 百分位；殖利率相對有利 57 百分位。比較母體：其他 93 家。",
           "source_ids": [
             "twse_valuation"
           ]
@@ -1150,7 +1126,7 @@
         {
           "id": "market_positioning_snapshot",
           "label": "法人與融資券",
-          "value": "2026-12-29：外資淨買賣 1,392,225 股；投信淨買賣 0 股；三大法人合計 1,428,653 股；融資餘額 1,252 張；融券餘額 29 張。",
+          "value": "2026-12-29：外資淨買賣 1,392,225 股；投信淨買賣 0 股；三大法人合計 1,428,653 股；融資餘額 1,135 張；融券餘額 29 張。",
           "source_ids": [
             "twse_margin_balance",
             "twse_institutional_trading"
