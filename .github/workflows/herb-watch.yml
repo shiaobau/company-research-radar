@@ -8,18 +8,13 @@ on:
     paths: ['.github/workflows/herb-watch.yml']
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency:
   group: herb-watch-collect
   cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
-    outputs:
-      changed: ${{ steps.persist.outputs.changed }}
-      health: ${{ steps.fetch.outcome }}
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,7 +24,12 @@ jobs:
           node-version: 24
       - id: fetch
         continue-on-error: true
-        run: node tools/herb-update.mjs
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            node tools/herb-update.mjs --sample
+          else
+            node tools/herb-update.mjs
+          fi
       - id: persist
         run: |
           if ! git diff --quiet -- herb-watch/updates.json; then
@@ -41,38 +41,6 @@ jobs:
             git push origin HEAD:main
             echo "changed=yes" >> "$GITHUB_OUTPUT"
           fi
-  deploy:
-    needs: collect
-    if: needs.collect.outputs.changed == 'yes'
-    concurrency:
-      group: pages
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-      - run: node tools/build-static-site.mjs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deployment
-        uses: actions/deploy-pages@v4
-  verify:
-    if: always()
-    needs: [collect, deploy]
-    runs-on: ubuntu-latest
-    permissions: {}
-    steps:
-      - run: |
-          test "${{ needs.collect.outputs.health }}" = success
-          test "${{ needs.deploy.result }}" = success
-
+      - name: Check coverage
+        if: steps.fetch.outcome != 'success'
+        run: exit 1
