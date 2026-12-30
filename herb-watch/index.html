@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本草行情｜解鎖看板</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 25% 0,#d9ebe2,transparent 58%),#f2f6f3;display:grid;min-height:100svh;place-items:center;color:#163e35;font:16px/1.6 "Microsoft JhengHei",sans-serif}
+form{padding:36px;border-radius:22px;background:white;border:1px solid #dce8e1;box-shadow:0 18px 70px #0d3b2a0c;width:min(400px,92vw)}h1{margin:20px 0 6px;font-size:28px}p{margin:0 0 24px;color:#62736c}label{display:block;font-size:14px}input,button{display:block;padding:13px;width:100%;border:1px solid #c9d8d2;border-radius:8px;font:inherit;margin:5px 0 17px}button{color:white;background:#086b59;border:none;font-weight:600;cursor:pointer;margin-bottom:8px}button:disabled{opacity:.55}output{font-size:14px;color:#974230}small{display:block;color:#63766e;font-size:13px;margin-top:8px}
+</style>
+<form id="gate"><svg width="46" height="46" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#106456"/><path d="M19 33V19Q19 7 33 6Q33 21 19 22M18 30Q6 30 6 15Q18 16 18 30" fill="#fffef4"/><path d="M18 32Q19 17 29 11M20 33L10 20" stroke="#106456" stroke-width="1.6" fill="none"/></svg>
+<h1>本草行情</h1><p>輸入密碼以開啟中藥材行情看板。</p>
+<label>看板密碼<input type="password" id="secret" required autocomplete="current-password" placeholder="請輸入密碼" autofocus></label>
+<button id="go">解鎖看板</button><output id="msg" role="status"></output><small>在此裝置解密，重新整理後須再次輸入密碼。</small></form>
+<script>
+(()=>{
+const enc=new TextEncoder(),dec=new TextDecoder(),api=crypto.subtle,bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),b64=b=>btoa(Array.from(new Uint8Array(b),c=>String.fromCharCode(c)).join(''));
+const decrypt=async(key,iv,body)=>JSON.parse(dec.decode(await api.decrypt({name:'AES-GCM',iv:bytes(iv)},key,bytes(body))));
+async function derive(pass,salt){
+ const input=await api.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveKey']);
+ return api.deriveKey({name:'PBKDF2',hash:'SHA-256',iterations:600000,salt:bytes(salt)},input,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+const form=document.querySelector('#gate'),msg=document.querySelector('#msg'),go=document.querySelector('#go');
+form.onsubmit=async e=>{
+ e.preventDefault();go.disabled=true;msg.textContent='正在解鎖…';let phase=0;
+ try{
+  const res=await fetch('./vault.json',{cache:'no-store'});if(!res.ok)throw Error();
+  const box=await res.json(),key=await derive(document.querySelector('#secret').value,box.salt);
+  phase=1;const data=await decrypt(key,box.iv,box.body);phase=2;document.querySelector('#secret').value='';
+  const rsa=await api.importKey('pkcs8',bytes(data.pk),{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);
+  const slot='herb-watch-sealed-v2';let old=null,problem=false;
+  try{let raw=localStorage.getItem(slot);if(raw){let [iv,body]=JSON.parse(raw);old=await decrypt(key,iv,body)}}catch{problem=true}
+  let queue=Promise.resolve();
+  window.herbStore={load:()=>old,problem,save:value=>{
+   queue=queue.catch(()=>{}).then(async()=>{
+    if(problem)throw Error();
+    const iv=crypto.getRandomValues(new Uint8Array(12)),cipher=await api.encrypt({name:'AES-GCM',iv},key,enc.encode(JSON.stringify(value)));
+    localStorage.setItem(slot,JSON.stringify([b64(iv),b64(cipher)]))
+   });return queue
+  },read:async()=>{
+   let r=await fetch('./updates.json',{cache:'no-store'});if(!r.ok)throw Error();
+   let {batches}=await r.json(),rows=[];
+   for(let [wrapped,iv,body] of batches.slice(-35)){
+    let k=await api.decrypt({name:'RSA-OAEP'},rsa,bytes(wrapped));
+    let a=await api.importKey('raw',k,'AES-GCM',false,['decrypt']);
+    rows.push(await decrypt(a,iv,body))
+   }return rows
+  }};
+  document.open();document.write(data.html);document.close();
+ }catch{msg.textContent=phase===1?'無法解鎖，請檢查密碼或重新載入。':'載入失敗，請使用 HTTPS 網址重新整理。';go.disabled=false}
+}
+})();
+</script></html>
