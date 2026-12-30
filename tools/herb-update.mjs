@@ -23,24 +23,40 @@ async function main(){
  const {key,items}=JSON.parse(read('tools/herb-sources.json','utf8')),path='herb-watch/updates.json';
  const prior=JSON.parse(read(path,'utf8')),now=new Date(),day=now.toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});
  let ok=[],failed=0,blocked=false;
- const plan=process.argv.includes('--sample')?[...items.slice(0,11),items[50],items.at(-1)]:items;
+ const seen=prior.lastChecked||{},hold=prior.unavailableUntil||{};
+ const tomorrow=new Date(+now+86400000*7).toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'});
+ const sample=process.argv.includes('--sample');
+ const rank=new Map(items.map((row,i)=>[row.i,i]));
+ const plan=(sample?[items[50],items[54],items[58],items[63],items[70],items.at(-1)]:items)
+ .filter(r=>!hold[r.i]||hold[r.i]<=day)
+ .sort((a,b)=>(seen[a.i]||'').localeCompare(seen[b.i]||'')||rank.get(a.i)-rank.get(b.i));
+ let denied=0;
+ console.log('Planned checks:',plan.length,'of',items.length,'sources');
  for(const row of plan){
   if(!/^https:\/\/m\.zyctd\.com\/jiage\/xq\d+\.html\?/.test(row.url))throw Error('Unexpected source');
   let result;
   try{
    const resp=await fetch(row.url,{redirect:'error',signal:AbortSignal.timeout(12000),headers:{'User-Agent':'HerbWatch/1.0 daily price check','Accept':'text/html'}});
-   if([401,403,429].includes(resp.status)){console.warn('Stopped on HTTP',resp.status,'after',ok.length,'accepted quotes');blocked=true;break}
+   if([401,429].includes(resp.status)){console.warn('Stopped on HTTP',resp.status);blocked=true;break}
+   if(resp.status===403){
+    console.warn('Source refused item',row.i,'- no retry. Retaining earlier value.');
+    hold[row.i]=tomorrow;
+    if(!ok.length||++denied>=2){blocked=true;break}
+    await sleep(60000);continue;
+   }
+   if(resp.ok)denied=0;
    if(!resp.ok)console.warn('HTTP',resp.status,'item',row.i);
    if(resp.ok){const html=await resp.text();result=parse(html,row,day);if(!result)console.log('Rejected incomplete or outdated record',row.i)}
   }catch(e){console.log('Transport error',row.i,e.name)}
-  if(result){ok.push(result);failed=0}else if(++failed>=8)break;
+  if(result){ok.push(result);seen[row.i]=day;delete hold[row.i];failed=0}else if(++failed>=8)break;
   await sleep(7500)
  }
  console.log('Source checks accepted '+ok.length+' of '+plan.length+' records.');
+ prior.lastChecked=seen;prior.unavailableUntil=hold;
  if(ok.length){
   prior.batches=[...prior.batches,seal({at:now.toISOString(),ok},key)].slice(-35);
   write(path,JSON.stringify(prior)+'\n')
  }
- if(blocked||ok.length<plan.length*.85){console.error('Source incomplete. Retaining earlier encrypted quotes.');process.exitCode=1}
+ if(blocked||!ok.length||ok.length<plan.length*.85){console.error('Source incomplete. Retaining earlier encrypted quotes.');process.exitCode=1}
 }
 if(import.meta.url===pathToFileURL(process.argv[1]).href)await main();
