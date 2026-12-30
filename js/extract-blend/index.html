@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>食品萃取物調配試算</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#182e43;background:#f2f6fa;font:16px/1.55 "Microsoft JhengHei","PingFang TC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+:root{--blue:#1956bd;--muted:#536a80;--line:#dbe4ed;--green:#007563}
+main,header>div{max-width:1340px;margin:auto;padding:0 3.4vw}header{background:white;border-bottom:1px solid var(--line)}
+.flex,header>div,.heading,.row,.tools,.stat,.buttons{display:flex;align-items:center;gap:10px}header>div,.heading,.row,.stat{justify-content:space-between}header>div{min-height:76px}
+h1,h2,h3,p{margin:0}h1{font-size:1.34rem;letter-spacing:.025em}h2{font-size:1.12rem}h3{font-size:1rem}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:1px solid #ccd9e6;border-radius:8px;font-weight:600;background:white;padding:8px 13px;font-size:.92rem;white-space:nowrap}
+button:hover{background:#edf4ff;color:var(--blue)}button:disabled{opacity:.46;cursor:default}
+:focus-visible{outline:3px solid #8db5fa;outline-offset:1px}
+input,select{border:1px solid #c9d6e3;border-radius:7px;background:#fff;padding:7px 9px;width:100%;min-width:0;height:41px}input[inputmode]{text-align:right}
+select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg viewBox='0 0 16 16' width='16' height='16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 6l4 4 4-4' fill='none' stroke='%23304c67' stroke-width='1.6'/%3E%3C/svg%3E") right 8px center no-repeat;padding-right:27px}
+.light{color:var(--blue);background:none;border-color:transparent;padding:6px 8px}
+main{padding-bottom:42px}.heading{margin:25px 0 18px;flex-wrap:wrap}.tabs{background:#e3ebf4;padding:4px;border-radius:11px;display:flex;gap:3px}
+.tabs button{color:#455f78;background:none;font-size:1rem;border:0;padding:10px 20px}.tabs button[aria-pressed=true]{color:#fff;background:#164fae;box-shadow:0 2px 5px #17477f18;border-radius:8px}
+#flag{color:#805313;background:#fff2d8;display:inline-block;padding:3px 9px;font-size:.86rem;border-radius:6px;font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(355px,1fr);gap:21px;align-items:start}
+section,aside,details{border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 2px 4px #24486304;min-width:0}section,details{padding:20px 23px;margin-bottom:16px}
+aside{position:sticky;top:15px;overflow:hidden}small,.small,.help,label,th{color:var(--muted);font-size:.885rem}.help{margin-top:8px}label{display:block;font-weight:600}label input,label select{margin-top:5px;font-size:1rem;color:#182e43;font-weight:400}
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 4px}.fields.double{grid-template-columns:1fr 1fr}
+table{border-collapse:collapse;width:100%;font-size:.95rem;text-align:right}th,td{padding:6px 5px;vertical-align:middle;overflow-wrap:anywhere}th:first-child,td:first-child{text-align:left;padding-left:0}th:last-child,td:last-child{padding-right:0}th{font-weight:500}td{border-top:1px solid #e7edf4}
+.edit{margin-top:10px}.edit td{border:0;padding-top:4px;padding-bottom:4px}.edit td:has(.x){width:30px}.edit th{white-space:normal}.edit input,.edit select{font-size:1rem}.x{border:none;background:transparent;font-size:1.25rem;color:#698098;padding:1px 6px}
+.x:hover{color:#b63723;background:#fff2f0}.scroll{overflow-x:auto}.targets{min-width:458px}.matrix{min-width:440px}
+.mark{width:10px;height:10px;display:inline-block;flex-shrink:0;border-radius:3px;margin-right:6px}.type{display:flex;align-items:center;font-size:.88rem;font-weight:600;white-space:nowrap}.matrix th{min-width:90px}.matrix th:first-child{min-width:139px}.matrix th:last-child{min-width:24px}
+.matrix td:first-child input{margin-top:4px}.matrix td{vertical-align:bottom}.matrix td:last-child{padding-bottom:9px}
+.lock{color:#53708f;background:#f2f6fa}.foot{padding-top:12px;margin-top:14px;border-top:1px solid var(--line)}
+.hero{background:#123553;color:white;padding:21px 23px 20px}.hero .small{color:#cae0f1}
+.badge{background:#ccf5e9;color:#075844;font-size:.87rem;padding:4px 10px;font-weight:600;border-radius:20px}.big{font-weight:650;font-size:2.15rem;line-height:1.32;letter-spacing:-.03em;margin:9px 0 2px;overflow-wrap:anywhere}.big span{font-weight:500;font-size:1.05rem;letter-spacing:0}
+.bar{display:flex;gap:2px;overflow:hidden;height:13px;border-radius:4px;margin-top:16px}.bar div{min-width:1px}
+.content{padding:19px 22px}.content h3{margin-bottom:8px}.content td{padding-top:10px;padding-bottom:10px}.content .row{margin-bottom:6px}.content table{margin-bottom:16px}.content td:first-child{max-width:155px}
+.good{color:var(--green);font-weight:650}.amber{color:#955100}.callout{background:#edf5ff;padding:12px 14px;color:#254f79;font-size:.92rem;border-radius:9px;overflow-wrap:anywhere}.warning{background:#fff4df;color:#834500}.warnhead{background:#663f19}.buttons{margin-top:18px}.buttons button{flex:1}.primary{border-color:var(--blue);color:white;background:var(--blue)}.primary:hover{color:white;background:#144698}
+summary{cursor:pointer;font-weight:650}details p{margin-top:9px;font-size:.94rem;color:#425c76}.logo{width:42px;height:42px;flex:none}
+#jump{display:none}#flag:empty{display:none}#result{scroll-margin-top:10px}.hint{font-size:.86rem;color:#536a80;margin-top:13px}#result p{overflow-wrap:anywhere}#result .small{overflow-wrap:anywhere}
+@media(max-width:1020px){.grid{grid-template-columns:minmax(0,1fr) 350px;gap:12px}main,header>div{padding-left:2vw;padding-right:2vw}section,.content,.hero{padding:16px}.fields{gap:9px}}
+@media(max-width:880px){.grid{display:flex;flex-direction:column;gap:0}.grid>*,aside{width:100%}aside{position:static}#jump{display:block;width:100%;margin-bottom:16px;padding:12px}main,header>div{padding-left:4vw;padding-right:4vw}.heading{margin-top:19px}details{margin-top:16px}}
+@media(max-width:590px){header>div{flex-wrap:wrap;padding-top:14px;padding-bottom:7px;gap:5px}h1{font-size:1.15rem}.logo{width:34px;height:34px}.tools{margin-left:auto}.tools button{font-size:.85rem;padding:5px 9px}.tabs{width:100%}.tabs button{flex:1;padding:10px 3px;font-size:.94rem}.heading{margin:12px 0}.fields:not(.double){grid-template-columns:1fr 1fr}.fields:not(.double)>:first-child{grid-column:1/-1}section{margin-bottom:12px}.edit,.edit tbody,.edit tr{display:block;min-width:0}.edit thead{display:none}.edit tr{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;position:relative;padding:13px 0;border-top:1px solid var(--line)}.edit td{padding:0;text-align:left}.edit td[data-l]::before{display:block;content:attr(data-l);font-size:.85rem;color:var(--muted);margin-bottom:4px}.edit td:has(.x){position:absolute;right:0;top:8px}.targets td:nth-child(2){padding-right:30px}.matrix td:first-child{grid-column:1/-1}.matrix .x{margin-top:0}.type{height:23px}.content{padding:15px}th,td{padding:5px 3px}.content table{font-size:.91rem}.buttons button{padding:8px 7px}.fields.double{gap:7px}label{font-size:.86rem}}
+@media print{body{background:#fff;font-size:13px}main,header>div{padding:0}button,.tools,.tabs,.buttons,details,#jump,.x{display:none!important}.grid{display:block}aside{position:static}.hero,.hero .small{background:white;color:#123553}.heading{margin:8px 0}section,.hero,.content{padding:10px}section,aside,tr{break-inside:avoid}.scroll{overflow:visible}.matrix,.targets{min-width:0!important}.matrix th,.matrix th:first-child{min-width:0}.bar,.mark{print-color-adjust:exact}input,select{padding:2px;border:0;height:28px}header>div{min-height:40px}}
+</style></head>
+<body>
+<header><div><div class="flex"><svg class="logo" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1854b3"/><path d="M16 9h12m-9 0v11L11 32q-1 3 3 3h16q4 0 3-3l-8-12V9" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round"/><path d="M18 26q4-3 8 0l4 6H14z" fill="#73e0c7"/><circle cx="21" cy="21" r="1.5" fill="#fff"/></svg><h1>食品萃取物調配試算</h1></div><div class="tools"><button id="guide" class="light">使用說明</button><button id="example">載入範例</button><button id="clear">清空重填</button></div></div></header>
+<main>
+<div class="heading"><div class="tabs"><button id="mix">試算混合用量</button><button id="back">反推補料規格</button></div><div class="flex"><span id="flag"></span><span class="small">輸入後自動試算</span></div></div>
+<div class="grid"><div id="form"></div><aside id="result" aria-live="polite"></aside></div>
+<details id="manual"><summary>使用說明與計算假設</summary>
+<p><b>有檢驗值時</b>，原批全數投入，其他萃取物與載體可用量是上限，可填 0 排除。選「自動推算」時，成品量等於原批加上所有補料。選「指定總重」時，所有用量加總必須等於設定值。程式優先減少補充萃取物總重，其次減少載體用量。可行配方可能有多組。</p>
+<p><b>未取得補料時</b>，切換「反推補料規格」，填預計投入的補充萃取物與載體重量。每一項所需補料含量 ＝（成品總重 × 目標含量 − 原批重量 × 原批含量 − 載體重量 × 載體含量）÷ 補料重量。多種補料合用時，結果代表這些補料混合後應有的含量。各模式的重量分開設定，成分、原批和載體檢驗值共用。</p>
+<p><b>含量基準</b>　各項都以混合時的實際秤重基準輸入，混合含量 ＝ 各批「重量 × 含量」的總和 ÷ 成品總重。若檢驗值以乾基表示，先乘以（1 − 水分百分比 ÷ 100）換算為原樣值。請勿將待乾燥的濃縮液重量直接當成乾粉重量。若原批已含澱粉，請用含澱粉後的重量及檢驗值，僅將額外加入的部分填在載體列。</p>
+<p><b>目標與容差</b>　容差以該列單位表示。目標 3%、容差 0.1 代表 2.9% 至 3.1%。填 0 表示鎖定目標。變更單位會換算該成分所有數值。每項獨立計算，不假設成分彼此互斥。載體含量未知請留白，確認為零才填 0。</p>
+<p><b>萃取收率</b>　收率（%）＝ 可供調配的萃取物重量 ÷ 食品原料投料重量 × 100。請使用相同製程及重量基準的實測收率。收率僅用於估算投料量，無法預測成分含量。計算假設混合均勻且無額外水分變化、損耗、反應或降解。</p>
+<p><b>使用限制</b>　試算採連續重量及浮點數計算，畫面顯示值經四捨五入。實際秤量後請以實秤量重新核算，並以混合後取樣檢驗確認。程式不評估原料適用性、食品安全或法規符合性。資料僅在本頁運算，重新整理會回到範例。可匯出 CSV 留存當次輸入與結果。</p>
+</details></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const palette=['#538dff','#22b49a','#ef9d35','#a48aee','#dc6c95','#70a2b3','#af902c','#6873d2','#3d9985','#f77a58','#a0b5ca'];
+const units={'%':100,'mg/g':1000,'mg/kg':1000000,'mg/100g':100000};
+const fmt=x=>Math.abs(x)>0&&Math.abs(x)<1e-6?x.toExponential(4):Number(x.toFixed(6)).toLocaleString('en-US',{maximumFractionDigits:6});
+const compact=x=>String(Number(x.toPrecision(13)));
+const sample=()=>({kind:'auto',total:'50',base:'36',limit:'18',dose:'6',starch:'8',yield:'20',targets:[{name:'成分 A',unit:'%',v:'3',tol:'0'},{name:'成分 B',unit:'%',v:'1.8',tol:'0'}],raw:{name:'原批萃取物',c:['4','1']},carrier:{name:'回收澱粉',c:['0','0']},extras:[{name:'補充萃取物',cap:'12',y:'20',c:['1','9']}]});
+function blank(){let a=sample();for(let k of ['total','base','limit','dose','starch','yield'])a[k]='';a.targets.forEach(t=>t.v='');for(let m of [a.raw,...a.extras,a.carrier])m.c=['',''];a.extras[0].cap=a.extras[0].y='';return a}
+let d=sample(),rev=false,dirty=false,isSample=true,output=[];
+const field=(key,v,title,num=true,ph='',cl='')=>'<input class="'+cl+'" data-k="'+key+'" aria-label="'+esc(title)+'" '+(num?'inputmode="decimal"':'maxlength="32"')+' autocomplete="off" placeholder="'+esc(ph)+'" value="'+esc(v)+'">';
+const labelled=(label,key,ph='')=>'<label>'+label+field(key,d[key],label,true,ph)+'</label>';
+const sel=(key,v,title,opts)=>'<select data-k="'+key+'" aria-label="'+esc(title)+'">'+Object.entries(opts).map(([k,t])=>'<option value="'+k+'" '+(v===k?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select>';
+const del=(i,k,lab)=>'<button class="x" aria-label="移除'+esc(lab)+'" data-'+k+'="'+i+'">×</button>';
+const td=(t,h)=>'<td data-l="'+esc(t)+'">'+h+'</td>';
+const dot=c=>'<i class="mark" style="background:'+c+'"></i>';
+function render(){
+ $('mix').setAttribute('aria-pressed',!rev);$('back').setAttribute('aria-pressed',rev);
+ let f='<section><h2>批次設定</h2>';
+ if(rev)f+='<div class="fields double">'+labelled('原批全量（kg）','base')+labelled('預計補料量（kg）','dose')+labelled('預計加載體（kg）','starch')+labelled('補料收率（%）','yield','選填')+'</div><p class="help">依指定重量，反推補充萃取物的各項含量。未加入載體時請填 0。</p>';
+ else f+='<div class="fields"><label>成品總重'+sel('kind',d.kind,'成品總重',{auto:'自動推算',fixed:'指定總重'})+'</label>'+labelled('原批全量（kg）','base')+labelled('載體上限（kg）','limit')+'</div>'+(d.kind==='fixed'?labelled('指定成品總重（kg）','total'):'')+'<p class="help">原批全數保留，優先減少補充萃取物用量。無載體可用時請填 0。</p>';
+ f+='</section><section><div class="row"><h2>成品含量目標</h2><button class="light" id="addT">＋ 新增成分</button></div><div class="scroll"><table class="edit targets"><thead><tr><th style="width:30%">成分名稱</th><th style="width:24%">單位</th><th>目標值</th><th>容差 ±</th><th></th></tr></thead><tbody>';
+ d.targets.forEach((t,i)=>{let k='targets.'+i+'.';f+='<tr>'+td('成分名稱',field(k+'name',t.name,'成分名稱 '+(i+1),false))+td('單位',sel(k+'unit',t.unit,'單位 '+(i+1),Object.fromEntries(Object.keys(units).map(x=>[x,x]))))+td('目標值',field(k+'v',t.v,'目標值 '+(i+1)))+td('容差 ±',field(k+'tol',t.tol,'容差 '+(i+1)))+'<td>'+(d.targets.length>1?del(i,'dt',t.name):'')+'</td></tr>'});
+ f+='</tbody></table></div><p class="help">容差填 0 即鎖定目標。例：3% ± 0.1 表示 2.9% 至 3.1%。</p></section>';
+ f+='<section><div class="row"><h2>各批檢驗值</h2>'+(!rev?'<button class="light" id="addM">＋ 新增補料</button>':'')+'</div><p class="help">請按實際秤重基準填寫。回收澱粉若含指標成分，也要列入計算。</p><div class="scroll"><table class="edit matrix" style="min-width:'+(155+100*d.targets.length+(rev?0:207))+'px"><thead><tr><th>原料／批號</th>'+d.targets.map((t,i)=>'<th data-head="'+i+'">'+esc(t.name)+'<br>'+t.unit+'</th>').join('')+(rev?'':'<th>可用量<br>kg</th><th>收率<br>%（選填）</th>')+'<th></th></tr></thead><tbody>';
+ function material(m,key,label,color,idx){
+ let extra=idx!=null;
+ f+='<tr><td><div class="type">'+dot(color)+label+'</div>'+field(key+'.name',m.name,label+'名稱',false)+'</td>'+d.targets.map((t,j)=>'<td data-idx="'+j+'" data-l="'+esc(t.name+' ('+t.unit+')')+'">'+field(key+'.c.'+j,m.c[j],label+' '+t.name,true,'待填')+'</td>').join('')+(rev?'':extra?td('可用量 kg',field(key+'.cap',m.cap,label+'上限'))+td('收率 %',field(key+'.y',m.y,label+'收率',true,'選填')):'<td colspan="2" class="small">'+(key==='raw'?'全數投入':'依上方設定')+'</td>')+'<td>'+(extra?del(idx,'dm',label):'')+'</td></tr>';
+ }
+ material(d.raw,'raw','原批',palette[0]);if(!rev)d.extras.forEach((m,i)=>material(m,'extras.'+i,'補料 '+(i+1),palette[1+i],i));material(d.carrier,'carrier','載體',palette.at(-1));
+ f+='</tbody></table></div><p class="help foot">'+(rev?'反推結果是補料整體應達的規格，實際含量仍須檢驗。':'可用量以萃取完成後的重量計。填寫收率可估算需投入多少食品原料。')+'</p></section><button class="primary" id="jump">查看試算結果</button>';
+ $('form').innerHTML=f;calculate();
+}
+// Two-phase simplex. Maximize c·x subject to Ax <= b, x >= 0.
+function lp(A,b,c){
+ const n=c.length,m=b.length,R=n+1,E=1e-11,B=[],N=[],D=Array.from({length:m+2},()=>Array(n+2).fill(0));
+ let s=0;
+ for(let i=0;i<m;i++){B[i]=n+i;for(let j=0;j<n;j++)D[i][j]=A[i][j];D[i][n]=-1;D[i][R]=b[i];if(b[i]<b[s])s=i}
+ for(let j=0;j<n;j++){N[j]=j;D[m][j]=-c[j]}N[n]=-1;D[m+1][n]=1;
+ function pivot(i,j){
+ let r=D[i],v=r[j];for(let k=0;k<=R;k++)if(k!==j)r[k]/=v;r[j]=1/v;
+ for(let u=0;u<m+2;u++)if(u!==i){let t=D[u],p=t[j];if(!p)continue;for(let k=0;k<=R;k++)if(k!==j)t[k]-=p*r[k];t[j]=-p/v}
+ ;[B[i],N[j]]=[N[j],B[i]]
+ }
+ function phase(row){
+ for(let step=0;step<5000;step++){
+ let j=-1,i=-1;
+ for(let k=0;k<=n;k++)if(N[k]!==-1&&D[row][k]<-E&&(j<0||N[k]<N[j]))j=k;
+ if(j<0)return true;
+ for(let k=0;k<m;k++)if(D[k][j]>E){
+ let diff=i<0?-1:D[k][R]/D[k][j]-D[i][R]/D[i][j];
+ if(diff < -E||(Math.abs(diff)<=E&&B[k]<B[i]))i=k}
+ if(i<0)return false;pivot(i,j)
+ }
+ throw Error('迭代次數過多，請確認含量單位與重量範圍。')
+ }
+ if(b[s]<-E){
+ pivot(s,n);
+ if(!phase(m+1)||Math.abs(D[m+1][R])>1e-9)return null;
+ let i=B.indexOf(-1);if(i>=0){let j=D[i].findIndex((v,k)=>k<=n&&Math.abs(v)>E);if(j>=0)pivot(i,j)}
+ }
+ if(!phase(m))throw Error('無法穩定求解，請檢查重量與含量的數值範圍。');
+ let x=Array(n).fill(0);for(let i=0;i<m;i++)if(B[i]<n&&B[i]>=0)x[B[i]]=D[i][R];return x
+}
+const sum=a=>a.reduce((p,q)=>p+q,0),mul=(x,y)=>sum(x.map((v,i)=>v*y[i]));
+function solve(base,cap,total,T){
+ const A=[],b=[],n=cap.length,one=cap.map(()=>1),obj=one.map((v,i)=>i===n-1?0:-1);
+ function add(a,v){let f=Math.max(...a.map(Math.abs),Math.abs(v),1e-15); A.push(a.map(x=>x/f));b.push(v/f)}
+ function eq(a,v){add(a,v);add(a.map(x=>-x),-v)}
+ cap.forEach((v,i)=>add(one.map((_,j)=>+(i===j)),v/base));
+ if(total!==null)eq(one,(total-base)/base);
+ for(let t of T){add(t.c.map(v=>v-t.hi),t.hi-t.r);add(t.c.map(v=>t.lo-v),t.r-t.lo)}
+ let x=lp(A,b,obj);if(!x)return null;
+ eq(obj,mul(x,obj));let z=lp(A,b,one.map((_,i)=>i===n-1?-1:0))||x;
+ let w=z.map((v,i)=>Math.max(0,Math.min(v*base,cap[i]))),mass=base+sum(w);
+ if(total!==null&&Math.abs(total-mass)>1e-8*total)throw Error('總重未通過回算檢查，請確認所有重量。');
+ let vals=T.map(t=>(base*t.r+mul(w,t.c))/mass);
+ if(vals.some((v,i)=>v<T[i].lo-1e-8*Math.max(1,T[i].lo)||v>T[i].hi+1e-8*Math.max(1,T[i].hi)))throw Error('運算精度不足，含量未通過回算，請檢查數值或單位。');
+ return {w,mass,vals}
+}
+function diagnose(base,cap,total,T){
+ let items=[];
+ for(let t of T){
+ function extreme(dir){let w=base,a=base*t.r;
+ for(let [v,i] of t.c.map((v,i)=>[v,i]).sort((x,y)=>dir*(x[0]-y[0]))){
+ if(total===null&&dir*(v-a/w)>=0)break;
+ let z=total===null?cap[i]:Math.min(cap[i],Math.max(0,total-w));a+=v*z;w+=z}
+ return a/w}
+ let l=extreme(1),h=extreme(-1);
+ if(h<t.lo-1e-10)items.push(t.name+' 在現有條件下最高約 '+fmt(h)+t.unit+'，低於下限 '+fmt(t.lo)+t.unit+'。可評估增加富含此成分的補料。');
+ else if(l>t.hi+1e-10)items.push(t.name+' 在現有條件下最低約 '+fmt(l)+t.unit+'，仍高於上限 '+fmt(t.hi)+t.unit+'。可評估增加此成分含量較低的補料或載體。')
+ }
+ return items.length?items.join(' '):'各成分單獨可達標，但沒有同一組用量能同時符合。請檢查各批成分比例，或用「反推補料規格」評估需要哪種組成的補料。'
+}
+function number(v,label,max=1e9,pos=false){
+ let a=String(v).trim(),x=Number(a);
+ if(!a)throw Error('請填寫「'+label+'」。');
+ if(!/^(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i.test(a)||!Number.isFinite(x)||x>max||x<0||(pos&&x<=0))throw Error('「'+label+'」請填'+(pos?'大於 0':'非負')+'且不超過 '+fmt(max)+' 的數值。');
+ return x
+}
+function name(v,k){if(!v.trim())throw Error('請輸入'+k+'名稱。');return v.trim()}
+const opt=(v,l)=>v.trim()===''?null:number(v,l,100,true);
+function read(){
+ let base=number(d.base,'原批全量',1e9,true),st=number(rev?d.starch:d.limit,rev?'預計加載體':'載體上限');
+ let dose=rev?number(d.dose,'預計補料量',1e9,true):null,total=rev?base+dose+st:d.kind==='fixed'?number(d.total,'指定成品總重',1e9,true):null;
+ let extras=rev?[]:d.extras,cap=[...extras.map((m,i)=>number(m.cap,'補料 '+(i+1)+' 可用量')),st];
+ let ys=rev?[opt(d.yield,'補料收率')]:extras.map((m,i)=>opt(m.y,'補料 '+(i+1)+' 收率'));
+ let names=[name(d.raw.name,'原批'),...extras.map((m,i)=>name(m.name,'補料 '+(i+1))),name(d.carrier.name,'載體')];
+ if(new Set(names).size!==names.length)throw Error('原料名稱重複，請加上批號以便辨識。');
+ let T=d.targets.map((t,j)=>{
+ let n=name(t.name,'成分 '+(j+1)),max=units[t.unit],v=number(t.v,n+' 目標值',max),tol=number(t.tol,n+' 容差',max);
+ let r=number(d.raw.c[j],names[0]+' 的'+n,max);
+ let c=[...extras,d.carrier].map((m,i)=>!cap[i]&&!m.c[j].trim()?0:number(m.c[j],names[i+1]+' 的'+n,max));
+ return {name:n,r,c,unit:t.unit,v,tol,lo:Math.max(0,v-tol),hi:Math.min(max,v+tol),max}
+ });
+ if(new Set(T.map(t=>t.name)).size!==T.length)throw Error('請為每項成分使用不同名稱。');
+ return {base,st,dose,total,cap,ys,names,T}
+}
+function reverse(t,base,dose,st,total){
+ let req=v=>(total*v-base*t.r-st*t.c[0])/dose;
+ let min=req(t.lo),max=req(t.hi),v=req(t.v),eps=1e-9;
+ let ok=min<=t.max+eps&&max>=-eps,clamp=x=>Math.min(t.max,Math.max(x,0));return {v:Math.abs(v)<eps?0:v,lo:clamp(min),hi:clamp(max),ok,center:v>=-eps&&v<=t.max+eps}
+}
+const tbl=(h,rows)=>'<table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(a=>'<tr>'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const range=t=>fmt(t.lo)+(t.hi===t.lo?'':'–'+fmt(t.hi));
+function result(head,badge,value,note,body,w=[],warn=false){
+ $('result').innerHTML='<div class="hero '+(warn?'warnhead':'')+'"><div class="row"><h2>'+head+'</h2>'+(badge?'<span class="badge">'+badge+'</span>':'')+'</div>'+(value?'<div class="big">'+fmt(value)+' <span>kg</span></div>':'')+'<p class="small">'+note+'</p>'+(w.length?'<div class="bar">'+w.map((v,i)=>v?'<div style="flex:'+v+';background:'+(i===w.length-1?palette.at(-1):palette[i])+'"></div>':'').join('')+'</div>':'')+'</div><div class="content">'+body+(output.length?'<p class="hint">理論值經四捨五入，請依實際秤量回算並混合後複驗。</p><div class="buttons"><button id="print">列印</button><button id="csv" class="primary">匯出 CSV</button></div>':'')+'</div>';
+}
+function calculate(){
+ output=[];$('flag').textContent=isSample?'示範數據':'';
+ try{
+ let {base,st,dose,total,cap,ys,names,T}=read();
+ let rows=[['食品萃取物調配試算',rev?'反推補料規格':'試算混合用量',isSample?'示範數據':'自訂數據'],['原批全量 kg',base],[rev?'預計載體 kg':'載體上限 kg',st],[rev?'預計補料 kg':'成品總重設定 kg',rev?dose:total??'自動推算'],[],['原料名稱','投入或上限 kg','收率 %',...T.map(t=>t.name+' ('+t.unit+')')],...names.map((n,i)=>[n,i?cap[i-1]:base,i&&i<names.length-1?ys[i-1]??'':'',...T.map(t=>i?t.c[i-1]:t.r)]),[],['成分','單位','目標','容差','下限','上限'],...T.map(t=>[t.name,t.unit,t.v,t.tol,t.lo,t.hi]),[]];
+ if(rev){
+ let z=T.map(t=>reverse(t,base,dose,st,total)),ok=z.every(x=>x.ok);
+ let body='<h3>補充萃取物所需含量</h3>'+tbl(['成分','對應目標值','可接受範圍'],T.map((t,i)=>{let x=z[i];return [esc(t.name)+'<br><small>'+t.unit+'</small>',x.center?fmt(x.v):'超出範圍',x.ok?'<b class="good">'+range(x)+'</b>':'<b class="amber">無解</b>']}));
+ let errors=T.map((t,i)=>z[i].ok?'':esc(t.name)+(z[i].hi===0?' 的原批與載體已超過成品允許量。可增加低含量載體或調整總重。':' 所需含量超過 100%，請調整補料量。')).filter(Boolean);
+ body+='<p class="callout '+(ok?'':'warning')+'">'+(ok?'請用這組規格篩選補料，再用實測值試算混合用量。數學上可達的範圍仍須確認能否實際萃取得到。':errors.join(' '))+'</p>';
+ if(ys[0])body+='<p class="help">按收率 '+fmt(ys[0])+'%，製得 '+fmt(dose)+' kg 補料約需食品原料 <b>'+fmt(dose*100/ys[0])+' kg</b>。</p>';
+ output=[...rows,['成品總重 kg',total],['補料收率 %',ys[0]??''],['估計食品原料 kg',ys[0]?dose*100/ys[0]:''],['成分','單位','補料目標','可接受下限','可接受上限'],...T.map((t,i)=>[t.name,t.unit,z[i].center?z[i].v:'超出範圍',z[i].ok?z[i].lo:'無解',z[i].ok?z[i].hi:'無解'])];
+ result('預計成品總重',ok?'已反推':'',total,'原批 '+fmt(base)+' ＋ 補料 '+fmt(dose)+' ＋ 載體 '+fmt(st)+' kg',body,[base,dose,st],!ok);return
+ }
+ function fail(msg){result('目前無可行配方','',null,'原批全量與設定條件無法同時滿足。','<p class="callout warning">'+esc(msg)+'</p><p class="help">若要評估新的萃取來源，可切換至「反推補料規格」。</p>',[],true)}
+ if(total!==null){
+ if(total<base-1e-10)return fail('指定總重低於原批重量，請提高成品總重。');
+ if(total>base+sum(cap)+1e-9)return fail('即使用完所有補料與載體，總重仍差 '+fmt(total-base-sum(cap))+' kg。')}
+ let sol=solve(base,cap,total,T);
+ if(!sol)return fail(diagnose(base,cap,total,T));
+ let {w,mass,vals}=sol,weights=[base,...w];
+ let body='<h3>建議秤量</h3>'+tbl(['原料／批號','用量 kg','占比'],names.map((n,i)=>[dot(i===names.length-1?palette.at(-1):palette[i])+esc(n),'<b>'+fmt(weights[i])+'</b>',(weights[i]/mass*100).toFixed(2)+'%']));
+ body+='<h3>混合後含量</h3>'+tbl(['成分','目標範圍','預估值'],T.map((t,i)=>[esc(t.name)+'<br><small>'+t.unit+'</small>',range(t),'<span class="good">'+fmt(vals[i])+'</span>']));
+ let y=ys.map((v,i)=>v&&w[i]>1e-9?esc(names[i+1])+' 收率 '+fmt(v)+'%，約需食品原料 <b>'+fmt(w[i]*100/v)+' kg</b>。':'').filter(Boolean);
+ body+='<div class="callout">'+(y.length?y.join('<br>'):(sum(w.slice(0,-1))<1e-9?'在此條件下無須再補充萃取物。':'填入補料的萃取收率，即可估算食品原料投料量。'))+'<br>載體剩餘可用量 '+fmt(st-w.at(-1))+' kg。</div>';
+ output=[...rows,['成品總重 kg',mass],['原料名稱','建議用量 kg','占比 %','估計食品原料 kg','剩餘可用量 kg'],...names.map((n,i)=>[n,weights[i],weights[i]*100/mass,i&&ys[i-1]?weights[i]*100/ys[i-1]:'',i?cap[i-1]-w[i-1]:0]),[],['成分','單位','混合預估值','結果'],...T.map((t,i)=>[t.name,t.unit,vals[i],'理論達標'])];
+ result('成品總重',T.length+' 項均達標',mass,'補充萃取物 '+fmt(sum(w.slice(0,-1)))+' kg　載體 '+fmt(w.at(-1))+' kg',body,weights);
+ }catch(e){output=[];result('待確認輸入','',null,'完成設定後將自動更新。','<p class="callout">'+esc(e.message)+'</p>')}
+}
+function touch(){isSample=false;dirty=true}
+const allM=()=>[d.raw,...d.extras,d.carrier];
+$('form').addEventListener('input',e=>{
+ let el=e.target,k=el.dataset.k;if(!k||el.tagName==='SELECT')return;
+ let keys=k.split('.'),p=keys.pop(),o=keys.reduce((a,b)=>a[b],d);o[p]=el.value;touch();
+ if(keys[0]==='targets'&&p==='name'){
+ let i=keys[1];document.querySelector('[data-head="'+i+'"]').innerHTML=esc(o.name)+'<br>'+o.unit;
+ document.querySelectorAll('[data-idx="'+i+'"]').forEach(td=>{td.dataset.l=o.name+' ('+o.unit+')';td.firstElementChild.setAttribute('aria-label',td.parentNode.querySelector('.type').textContent+' '+o.name)})}
+ calculate()
+});
+$('form').addEventListener('change',e=>{
+ let el=e.target;if(el.tagName!=='SELECT')return;
+ if(el.dataset.k==='kind')d.kind=el.value;
+ else{
+ let i=+el.dataset.k.split('.')[1],t=d.targets[i],f=units[el.value]/units[t.unit];
+ let edits=[[t,'v'],[t,'tol'],...allM().map(m=>[m.c,i])];
+ if(edits.some(([o,k])=>o[k].trim()&&(!Number.isFinite(+o[k])||+o[k]<0))){el.value=t.unit;alert('請先修正此成分的數值，再切換單位。');return}
+ for(let [o,k] of edits)if(o[k].trim())o[k]=compact(+o[k]*f);t.unit=el.value
+ }
+ touch();render()
+});
+$('form').addEventListener('click',e=>{
+ let b=e.target.closest('button');if(!b)return;
+ if(b.id==='jump')return $('result').scrollIntoView({behavior:'smooth'});
+ if(b.id==='addT'){if(d.targets.length>=20)return alert('單次最多 20 個成分。');let i=d.targets.length+1;while(d.targets.some(t=>t.name==='成分 '+i))i++;
+ d.targets.push({name:'成分 '+i,unit:'%',v:'',tol:'0'});allM().forEach(m=>m.c.push(''))}
+ else if(b.id==='addM'){if(d.extras.length>=9)return alert('單次最多 9 批補料。');let i=d.extras.length+1;while(d.extras.some(m=>m.name==='補料 '+i))i++;
+ d.extras.push({name:'補料 '+i,cap:'',y:'',c:d.targets.map(()=>'')})}
+ else if(b.dataset.dt!=null){let j=+b.dataset.dt;d.targets.splice(j,1);allM().forEach(m=>m.c.splice(j,1))}
+ else if(b.dataset.dm!=null)d.extras.splice(+b.dataset.dm,1);else return;
+ touch();render();
+ if(b.id==='addM'||b.id==='addT')document.querySelector('[data-k="'+(b.id==='addM'?'extras.'+(d.extras.length-1):'targets.'+(d.targets.length-1))+'.name"]').focus()
+});
+$('mix').onclick=()=>{rev=false;render()};$('back').onclick=()=>{rev=true;render()};
+$('guide').onclick=()=>{$('manual').open=true;$('manual').scrollIntoView({behavior:'smooth'})};
+function reset(ex){if(dirty&&!confirm('目前兩種模式的輸入都會被取代，確定要繼續嗎？'))return;d=ex?sample():blank();isSample=ex;dirty=false;render()}
+$('example').onclick=()=>reset(true);$('clear').onclick=()=>reset(false);
+$('result').onclick=e=>{
+ if(e.target.id==='print')return window.print();
+ if(e.target.id!=='csv'||!output.length)return;
+ let q=v=>{let s=typeof v==='number'?compact(v):String(v);if(typeof v==='string'&&/^[\s]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+ let data=[...output,[],['理論試算，實際秤量後應回算並混合後複驗。']].map(a=>a.map(q).join(',')).join('\r\n');
+ let link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\uFEFF'+data],{type:'text/csv;charset=utf-8'}));link.download=(rev?'補料規格':'萃取物調配')+'_'+new Date().toLocaleDateString('sv-SE')+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)
+};
+render();
+</script></body></html>
