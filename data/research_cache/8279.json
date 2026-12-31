@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-31T00:23:21.680Z",
+  "collected_at": "2026-12-31T12:34:11.278Z",
   "company": {
     "id": "tpex-8279",
     "ticker": "8279",
@@ -10,6 +10,21 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "bd3e9d98b43c63d7528b",
+      "date": "2026-12-30",
+      "announced_date": "2026-12-30",
+      "fact_date": "2026-12-31",
+      "announced_time": "170206",
+      "title": "本公司受邀參加群益金鼎證券舉辦之線上法說會。",
+      "description": "符合條款第四條第XX款：12 事實發生日：115/12/31 1.召開法人說明會之日期：115/12/31 2.召開法人說明會之時間：14 時 00 分 3.召開法人說明會之地點：採用線上會議方式進行。 4.法人說明會擇要訊息：本公司受邀參加群益金鼎證券舉辦之線上法人說明會，說明本公司之營運概況。 5.其他應敘明事項：完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "clause": "第12款",
+      "source_id": "tpex_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap04_O",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
     {
       "id": "mops-history-8279-1151230-1",
       "date": "2026-12-30",
@@ -492,27 +507,6 @@
         "enterDate": "1140930",
         "serialNumber": "1"
       }
-    },
-    {
-      "id": "mops-history-8279-1140718-1",
-      "date": "2025-07-29",
-      "announced_date": "2025-07-29",
-      "fact_date": null,
-      "announced_time": "16:21:19",
-      "title": "公告本公司董事會決議通過114年第2季合併財務報告",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=8279&firstin=true&step=1&year=114",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "companyId": "8279",
-        "marketKind": "otc",
-        "enterDate": "1140718",
-        "serialNumber": "1"
-      }
     }
   ],
   "references": [
@@ -541,8 +535,8 @@
     {
       "source_id": "tpex_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-31T00:18:25.050Z",
-      "row_count": 85,
+      "fetched_at": "2026-12-31T12:32:49.804Z",
+      "row_count": 66,
       "available": true
     },
     {
