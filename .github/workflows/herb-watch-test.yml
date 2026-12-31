@@ -1,0 +1,46 @@
+name: Herb watch staging quotes
+on:
+  schedule:
+    - cron: '17 11 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/herb-watch-test.yml', 'herb-watch-test/collect.mjs']
+permissions:
+  contents: write
+concurrency:
+  group: herb-watch-test-only
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check quotes and encrypt staging batch
+        id: collect
+        continue-on-error: true
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            node herb-watch-test/collect.mjs --sample
+          else
+            node herb-watch-test/collect.mjs
+          fi
+      - name: Save only staging quotes
+        run: |
+          if ! git diff --quiet -- herb-watch-test/updates.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- herb-watch-test/updates.json
+            git commit -m "Refresh encrypted staging herb quotes"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Check daily coverage
+        if: steps.collect.outcome != 'success'
+        run: exit 1

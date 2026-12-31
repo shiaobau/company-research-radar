@@ -10,7 +10,7 @@ await mkdir(output, { recursive: true });
 for (const file of ["index.html", "universe.html", "_redirects"]) {
   await cp(path.join(root, file), path.join(output, file));
 }
-for (const directory of ["css", "js", "data", "herb-watch"]) {
+for (const directory of ["css", "js", "data", "herb-watch", "herb-watch-test"]) {
   await cp(path.join(root, directory), path.join(output, directory), { recursive: true });
 }
 for (const universeId of ["u1", "u2", "u3", "u4", "u5"]) {
