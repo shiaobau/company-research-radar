@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-30T12:37:18.647Z",
+  "collected_at": "2026-12-31T00:23:21.680Z",
   "company": {
     "id": "twse-2308",
     "ticker": "2308",
@@ -541,13 +541,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-30T12:34:18.200Z",
-      "row_count": 140,
+      "fetched_at": "2026-12-31T00:17:53.649Z",
+      "row_count": 102,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-30T12:37:31.189Z",
       "row_count": 24,
       "detail_count": 4,

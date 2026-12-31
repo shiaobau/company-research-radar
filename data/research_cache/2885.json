@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "collected_at": "2026-12-30T12:37:18.647Z",
+  "collected_at": "2026-12-31T00:23:21.680Z",
   "company": {
     "id": "twse-2885",
     "ticker": "2885",
@@ -10,6 +10,21 @@
   },
   "collection_scope": "targeted_research_company",
   "events": [
+    {
+      "id": "ffc41bb8a598fd1aa4cd",
+      "date": "2026-12-30",
+      "announced_date": "2026-12-30",
+      "fact_date": "2026-12-30",
+      "announced_time": "170353",
+      "title": "元大金控公告本公司經第十屆第二十四次董事會決議通過 申請發行無擔保普通公司債",
+      "description": "1.董事會決議日期:115/12/30 2.名稱﹝XX公司第X次（有、無）擔保公司債﹞:元大金融控股股份有限公司 無擔保普通公司債 3.是否採總括申報發行公司債(是/否):是 4.發行總額:上限為新台幣貳佰億元整，發行額度經主管機關核准後兩年內有效 5.每張面額:新台幣壹佰萬元整。 6.發行價格:暫訂以面額發行。 7.發行期間:以不超過十五年為原則。 8.發行利率:採固定利率，視發行當時市場狀況、同類公司債券利率及本公司 資金狀況等因素訂定。 9.擔保品之種類、名稱、金額及約定事項:不適用。 10.募得價款之用途及運用計畫:償還到期之公司債、借入(發行)之銀行借款(商業 本票)及充實營運資金 11.承銷方式:授權董事長或其指定之人視實際狀況決定之。 12.公司債受託人:授權董事長或其指定之人視實際狀況決定之。 13.承銷或代銷機構:授權董事長或其指定之人視實際狀況決定之。 14.發行保證人:不適用。 15.代理還本付息機構:授權董事長或其指定之人視實際狀況決定之。 16.簽證機構:不適用。 17.能轉換股份者，其轉換辦法:不適用。 18.賣回條件:不適用。 19.買回條件:不適用。 20.附有轉換、交換或認股者，其換股基準日:不適用。 21.附有轉換、交換或認股者，對股權可能稀釋情形:不適用。 22.現金減資後再行募資之合理性及必要性 (募資當年度及前一年度有辦理現金減資者適用):不適用。 23.其他應敘明事項: (1)本次發行公司債於向主管機關申報發行生效後，得向中華民國證券櫃檯買賣 中心申請為櫃檯買賣交易。 (2)本次公司債之發行條件等相關事宜，授權董事長或其指定之人依法全權處理之。",
+      "clause": "第11款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
     {
       "id": "mops-history-2885-1151230-3",
       "date": "2026-12-30",
@@ -30,6 +45,36 @@
         "enterDate": "1151230",
         "serialNumber": "3"
       }
+    },
+    {
+      "id": "6ddd97e98a3729d51aeb",
+      "date": "2026-12-30",
+      "announced_date": "2026-12-30",
+      "fact_date": "2027-01-06",
+      "announced_time": "155213",
+      "title": "公告本公司擬於民國116年1月6日至1月8日受邀參加高盛證券於新加坡及香港舉行之投資人會議—Goldman Sachs Asia Financials Corporate Day 2027",
+      "description": "符合條款第四條第XX款：12 事實發生日：116/01/06 1.召開法人說明會之日期：116/01/06 ~ 116/01/08 2.召開法人說明會之時間：09 時 00 分 3.召開法人說明會之地點：新加坡、香港 4.法人說明會擇要訊息：公告本公司擬於民國116年1月6日至1月8日受邀參加高盛證券於新加坡及香港舉行之投資人會議—Goldman Sachs Asia Financials Corporate Day 2027 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "clause": "第12款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "52bb638478ab83849969",
+      "date": "2026-12-30",
+      "announced_date": "2026-12-30",
+      "fact_date": "2027-01-05",
+      "announced_time": "154537",
+      "title": "公告本公司擬於民國116年1月5日(二)於新加坡舉辦海外投資人會議",
+      "description": "符合條款第四條第XX款：12 事實發生日：116/01/05 1.召開法人說明會之日期：116/01/05 2.召開法人說明會之時間：09 時 00 分 3.召開法人說明會之地點：新加坡 4.法人說明會擇要訊息：公告本公司擬於民國116年1月5日(二)於新加坡舉辦海外投資人會議。 5.其他應敘明事項：無 完整財務業務資訊請至公開資訊觀測站之法人說明會一覽表或法說會項目下查閱。",
+      "clause": "第12款",
+      "source_id": "twse_material_events",
+      "source_type": "official_api_cache",
+      "source_url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "claim_type": "official_disclosure",
+      "review_status": "unreviewed"
     },
     {
       "id": "mops-history-2885-1151230-2",
@@ -450,69 +495,6 @@
         "enterDate": "1151204",
         "serialNumber": "1"
       }
-    },
-    {
-      "id": "mops-history-2885-1151202-1",
-      "date": "2026-12-02",
-      "announced_date": "2026-12-02",
-      "fact_date": null,
-      "announced_time": "15:22:35",
-      "title": "元大金控代子公司元大證券公告取得 元大期貨股份有限公司115年度第四次有擔保次順位普通公司債",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151202",
-        "serialNumber": "1"
-      }
-    },
-    {
-      "id": "mops-history-2885-1151130-3",
-      "date": "2026-11-30",
-      "announced_date": "2026-11-30",
-      "fact_date": null,
-      "announced_time": "18:15:29",
-      "title": "元大金控代子公司元大證券(泰國)公告收受民事起訴狀",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151130",
-        "serialNumber": "3"
-      }
-    },
-    {
-      "id": "mops-history-2885-1151130-2",
-      "date": "2026-11-30",
-      "announced_date": "2026-11-30",
-      "fact_date": null,
-      "announced_time": "17:42:19",
-      "title": "元大金控代子公司元大亞金公告 向關係人取得使用權資產",
-      "description": "",
-      "clause": null,
-      "source_id": "mops_history_api",
-      "source_type": "official_history_api",
-      "source_url": "https://mops.twse.com.tw/mops/web/t05st01?co_id=2885&firstin=true&step=1&year=115",
-      "claim_type": "official_disclosure",
-      "review_status": "unreviewed",
-      "detail_parameters": {
-        "companyId": "2885",
-        "marketKind": "sii",
-        "enterDate": "1151130",
-        "serialNumber": "2"
-      }
     }
   ],
   "references": [
@@ -541,13 +523,13 @@
     {
       "source_id": "twse_material_events",
       "cache_status": "fresh",
-      "fetched_at": "2026-12-30T12:34:18.200Z",
-      "row_count": 140,
+      "fetched_at": "2026-12-31T00:17:53.649Z",
+      "row_count": 102,
       "available": true
     },
     {
       "source_id": "mops_history_api",
-      "cache_status": "updated",
+      "cache_status": "fresh",
       "fetched_at": "2026-12-30T12:37:37.630Z",
       "row_count": 24,
       "detail_count": 4,

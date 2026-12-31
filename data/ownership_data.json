@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "generated_at": "2026-12-30T12:34:24.738Z",
+  "generated_at": "2026-12-31T00:19:15.705Z",
   "sources": [
     {
       "id": "twse_major_shareholders",
@@ -74,7 +74,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-1707": {
       "ticker": "1707",
@@ -95,7 +95,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-2303": {
       "ticker": "2303",
@@ -108,46 +108,15 @@
       ],
       "evidence_level": "high",
       "major_shareholder_count": 0,
-      "insider_transfer_count": 23,
+      "insider_transfer_count": 0,
       "disclosure_violation_count": 0,
-      "score": 30,
-      "rationale": "未列示持股逾 10% 大股東；近期內部人轉讓申報 23 筆；未偵測到資訊申報違規。",
+      "score": 63,
+      "rationale": "未列示持股逾 10% 大股東；未偵測到近期內部人轉讓申報；未偵測到資訊申報違規。",
       "major_shareholders": [],
-      "insider_transfers": [
-        {
-          "date": null,
-          "holder": "胡(吉吉)人",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "談文毅",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "劉士維",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "徐世杰",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "許淑芬",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        }
-      ],
+      "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-2308": {
       "ticker": "2308",
@@ -173,7 +142,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-2330": {
       "ticker": "2330",
@@ -194,7 +163,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-2885": {
       "ticker": "2885",
@@ -215,7 +184,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-2886": {
       "ticker": "2886",
@@ -236,7 +205,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "tpex-3115": {
       "ticker": "3115",
@@ -270,7 +239,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-3481": {
       "ticker": "3481",
@@ -283,46 +252,15 @@
       ],
       "evidence_level": "high",
       "major_shareholder_count": 0,
-      "insider_transfer_count": 16,
+      "insider_transfer_count": 0,
       "disclosure_violation_count": 0,
-      "score": 30,
-      "rationale": "未列示持股逾 10% 大股東；近期內部人轉讓申報 16 筆；未偵測到資訊申報違規。",
+      "score": 63,
+      "rationale": "未列示持股逾 10% 大股東；未偵測到近期內部人轉讓申報；未偵測到資訊申報違規。",
       "major_shareholders": [],
-      "insider_transfers": [
-        {
-          "date": null,
-          "holder": "邱偉城",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "洪進揚",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "陳鵲如",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "王志超",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        },
-        {
-          "date": null,
-          "holder": "楊秋蓮",
-          "shares": null,
-          "source_id": "twse_insider_transfer"
-        }
-      ],
+      "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "tpex-6023": {
       "ticker": "6023",
@@ -348,7 +286,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "tpex-8279": {
       "ticker": "8279",
@@ -374,7 +312,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     },
     "twse-9939": {
       "ticker": "9939",
@@ -395,7 +333,7 @@
       "insider_transfers": [],
       "violations": [],
       "cache_status": "fresh",
-      "refreshed_at": "2026-12-30T12:34:24.738Z"
+      "refreshed_at": "2026-12-31T00:19:15.705Z"
     }
   }
 }
