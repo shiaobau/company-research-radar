@@ -54,7 +54,7 @@ async function main(){
  }
  console.log('Validated',ok.length,'of',plan.length,sample?'sample records':'records');
  if(ok.length){
-  prior.batches=[...prior.batches,seal({at:now.toISOString(),ok,total:plan.length,sample},publicKey)].slice(-14);
+  prior.batches=[...prior.batches,seal({startedAt:now.toISOString(),at:new Date().toISOString(),ok,total:plan.length,sample},publicKey)].slice(-14);
   writeFileSync(local('updates.json'),JSON.stringify(prior)+'\n');
  }
  if(ok.length<plan.length*.9)process.exitCode=1;
