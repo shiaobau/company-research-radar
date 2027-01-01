@@ -46,7 +46,7 @@ form.onsubmit=async e=>{
   const body=new Blob([bytes(data.compressed)]).stream().pipeThrough(new DecompressionStream('gzip'));
   const html=await new Response(body).text();
   // Load the UI extension only after successful unlock. The original dashboard can run independently.
-  const ui='<link rel="stylesheet" href="./dashboard-v6.css" integrity="sha384-fCWpdOr3EdM1SPAjUu4+5oPDeNL4I8mI2d8OxYVcTtpubYTBbiT9DkgDTHByagnv"><script src="./dashboard-v6.js" integrity="sha384-xjmBAucpk9H1tNgFuKK4d36/+gsnYvHeft7oNLW3XhsO/okCa8RsKnfrb64qbLCI"><\/script>';
+  const ui='<link rel="stylesheet" href="./dashboard-v7.css" integrity="sha384-CzZAPij5Mw/rWkubex+YTFE2retmnFhLoyId3p1JVWwdxoVIlSUiITmBOvogAYje"><script src="./dashboard-v7.js" integrity="sha384-Sraub11uDXungKx+7eiKQHWVD0UJmv1lkjSKqLVhfLUEzWdB3x3PgoKU9GBmghv4"><\/script>';
   const view=html.replace('</head>',ui+'</head>').replace('render();live()', 'window.installHerbUI?.();render();live()');
   document.open();document.write(view);document.close();
  }catch{msg.textContent=phase===1?'無法解鎖，請檢查密碼或重新載入。':'載入失敗，請以新版瀏覽器使用 HTTPS 網址重新整理。';go.disabled=false}
