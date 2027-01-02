@@ -1,20 +1,45 @@
-name: Herb watch daily update
+name: Herb watch quotes and exchange rate
+run-name: "${{ github.event.schedule == '37 9 * * *' && '17:37 完整查詢' || github.event.schedule == '37 13 * * *' && '21:37 補查' || github.event.schedule == '37 19 * * *' && '03:37 補查' || github.event.schedule == '17 22 * * *' && '06:17 補查' || github.event.schedule == '37 23 * * *' && '07:37 匯率' || github.event_name == 'push' && '部署驗證' || '手動完整查詢' }}"
 on:
   schedule:
+    # UTC. One Taiwan round from 17:37 to 17:36 the following day.
     - cron: '37 9 * * *'
+    - cron: '37 13 * * *'
+    - cron: '37 19 * * *'
+    - cron: '17 22 * * *'
+    - cron: '37 23 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/herb-watch.yml']
+    paths: ['.github/workflows/herb-watch.yml', 'herb-watch/collect.mjs', 'herb-watch/rate.mjs', 'tools/herb-watch.test.mjs']
 permissions:
-  contents: write
-concurrency:
-  group: herb-watch-collect
-  cancel-in-progress: false
+  contents: read
 jobs:
-  collect:
+  verify:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 70
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tools/herb-watch.test.mjs
+      - name: Probe three prices and seal in memory only
+        run: node herb-watch/collect.mjs --sample
+      - name: Check the exchange feed without publishing
+        run: node herb-watch/rate.mjs
+  collect:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'push' && github.event.schedule != '37 23 * * *'
+    permissions:
+      contents: write
+    concurrency:
+      group: herb-watch-collect
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,25 +47,56 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - id: fetch
+      - name: Compute the outstanding list and seal the batch
+        id: fetch
         continue-on-error: true
+        env:
+          HERB_SCHEDULE: ${{ github.event.schedule }}
+        run: node herb-watch/collect.mjs
+      - name: Publish the encrypted feed and checkpoint together
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
-            node tools/herb-update.mjs --sample
-          else
-            node tools/herb-update.mjs
-          fi
-      - id: persist
-        run: |
-          if ! git diff --quiet -- herb-watch/updates.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- herb-watch/updates.json
-            git commit -m "Refresh encrypted herb quotes"
+          if git diff --quiet -- herb-watch/updates-v11.json; then exit 0; fi
+          test -s herb-watch/coverage-v11.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- herb-watch/updates-v11.json herb-watch/coverage-v11.json
+          git commit -m "Update encrypted herb prices and outstanding list"
+          for i in 1 2 3; do
             git pull --rebase origin main
-            git push origin HEAD:main
-            echo "changed=yes" >> "$GITHUB_OUTPUT"
-          fi
-      - name: Check coverage
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+      - name: Report collection problems after saving partial results
         if: steps.fetch.outcome != 'success'
         run: exit 1
+  exchange:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.schedule == '37 23 * * *')
+    permissions:
+      contents: write
+    concurrency:
+      group: herb-watch-exchange
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Publish only the CNY to TWD rate
+        run: |
+          node herb-watch/rate.mjs
+          if git diff --quiet -- herb-watch/rate.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- herb-watch/rate.json
+          git commit -m "Refresh the daily herb exchange rate"
+          for i in 1 2 3; do
+            git pull --rebase origin main
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

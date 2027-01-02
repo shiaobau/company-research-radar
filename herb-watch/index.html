@@ -1,11 +1,11 @@
 <!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>本草行情｜解鎖看板</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 25% 0,#d9ebe2,transparent 58%),#f2f6f3;display:grid;min-height:100svh;place-items:center;color:#163e35;font:16px/1.6 "Microsoft JhengHei",sans-serif}
-form{padding:36px;border-radius:22px;background:white;border:1px solid #dce8e1;box-shadow:0 18px 70px #0d3b2a0c;width:min(400px,92vw)}h1{margin:20px 0 6px;font-size:28px}p{margin:0 0 24px;color:#62736c}label{display:block;font-size:14px}input,button{display:block;padding:13px;width:100%;border:1px solid #c9d8d2;border-radius:8px;font:inherit;margin:5px 0 17px}button{color:white;background:#086b59;border:none;font-weight:600;cursor:pointer;margin-bottom:8px}button:disabled{opacity:.55}output{font-size:14px;color:#974230}small{display:block;color:#63766e;font-size:13px;margin-top:8px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 25% 0,#d9ebe2,transparent 58%),#f2f6f3;display:grid;min-height:100svh;place-items:center;color:#163e35;font:17px/1.6 "Microsoft JhengHei",sans-serif}
+form{padding:36px;border-radius:22px;background:white;border:1px solid #dce8e1;box-shadow:0 18px 70px #0d3b2a0c;width:min(400px,92vw)}h1{margin:20px 0 6px;font-size:28px}p{margin:0 0 24px;color:#62736c}label{display:block;font-size:16px}input,button{display:block;padding:13px;width:100%;border:1px solid #c9d8d2;border-radius:8px;font:inherit;margin:5px 0 17px}button{color:white;background:#086b59;border:none;font-weight:600;cursor:pointer;margin-bottom:8px}button:disabled{opacity:.55}output{font-size:14px;color:#974230}small{display:block;color:#63766e;font-size:13px;margin-top:8px}
 </style>
 <form id="gate"><svg width="46" height="46" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#106456"/><path d="M19 33V19Q19 7 33 6Q33 21 19 22M18 30Q6 30 6 15Q18 16 18 30" fill="#fffef4"/><path d="M18 32Q19 17 29 11M20 33L10 20" stroke="#106456" stroke-width="1.6" fill="none"/></svg>
-<h1>本草行情</h1><p>輸入密碼以開啟中藥材行情看板。</p>
+<h1>本草行情</h1><p>四級藥材行情、品規比較與價格警示<br>請輸入看板密碼。</p>
 <label>看板密碼<input type="password" id="secret" required autocomplete="current-password" placeholder="請輸入密碼" autofocus></label>
 <button id="go">解鎖看板</button><output id="msg" role="status"></output><small>在此裝置解密，重新整理後須再次輸入密碼。</small></form>
 <script>
@@ -20,14 +20,45 @@ const form=document.querySelector('#gate'),msg=document.querySelector('#msg'),go
 form.onsubmit=async e=>{
  e.preventDefault();go.disabled=true;msg.textContent='正在解鎖…';let phase=0;
  try{
-  const res=await fetch('./vault.json',{cache:'no-store'});if(!res.ok)throw Error();
-  const box=await res.json(),key=await derive(document.querySelector('#secret').value,box.salt);
+  const res=await fetch('./vault-v11.json',{cache:'no-store'});if(!res.ok)throw Error();
+  let password=document.querySelector('#secret').value;
+  const box=await res.json(),key=await derive(password,box.salt);
   phase=1;const data=await decrypt(key,box.iv,box.body);phase=2;document.querySelector('#secret').value='';
   const rsa=await api.importKey('pkcs8',bytes(data.pk),{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);
-  const slot='herb-watch-sealed-v2';let old=null,problem=false;
-  try{let raw=localStorage.getItem(slot);if(raw){let [iv,body]=JSON.parse(raw);old=await decrypt(key,iv,body)}}catch{problem=true}
+  const slot='herb-watch-sealed-v3';let old=null,problem=false,migrated=false;
+  try{
+   const raw=localStorage.getItem(slot);
+   const legacy=!raw&&localStorage.getItem('herb-watch-sealed-v2');
+   if(raw||legacy){
+    let sourceKey=key;
+    if(legacy){
+     const legacyBox=await fetch('./vault.json',{cache:'no-store',credentials:'omit'});
+     if(!legacyBox.ok)throw Error('Legacy storage unavailable');
+     sourceKey=await derive(password,(await legacyBox.json()).salt)
+    }
+    const [iv,body]=JSON.parse(raw||legacy);
+    const profile=await decrypt(sourceKey,iv,body);
+    if(legacy){
+     // The first 50 catalog IDs retain the old order. Original rules tracked the primary spec.
+     const first=["131-0","283-0","32-0","34-0","132-0","12-0","174-0","167-0","126-0","535-0","520-0","396-0","75-0","40-0","320-0","284-0","282-0","276-0","259-0","418-0","86-0","506-0","208-0","512-0","192-0","744-0","334-0","678-0","322-0","310-0","249-0","347-0","57-0","183-0","118-0","705-0","565-0","496-0","696-0","216-0","172-0","358-0","486-0","709-0","701-0","280-0","692-0","405-0","748-0","408-0"];
+     const c=profile.dashboard;
+     if(c){
+      const mapped={};
+      for(const [id,rule] of Object.entries(c.rules||{})){
+       const sid=first[id]||id;
+       if(/^\d+-\d+$/.test(sid))mapped[sid]=rule
+      }
+      profile.dashboard={size:10,mode:'all',ids:[],rise:5,fall:10,...c,scope:'all',tier:1,primary:{},rules:mapped};
+     }
+     for(const b of profile.buys||[])if(!b.sid&&first[b.id])b.sid=first[b.id];
+     migrated=true
+    }
+    old=profile
+   }
+  }catch{problem=true}
+  password='';
   let queue=Promise.resolve();
-  window.herbStore={load:()=>old,problem,save:value=>{
+  window.herbStore={load:()=>old,problem,migrated,save:value=>{
    queue=queue.catch(()=>{}).then(async()=>{
     if(problem)throw Error();
     const iv=crypto.getRandomValues(new Uint8Array(12)),cipher=await api.encrypt({name:'AES-GCM',iv},key,enc.encode(JSON.stringify(value)));
@@ -35,7 +66,7 @@ form.onsubmit=async e=>{
    });return queue
   },read:async()=>{
    let r;
-   try{r=await fetch('https://raw.githubusercontent.com/shiaobau/company-research-radar/main/herb-watch/updates.json',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error()}catch{r=await fetch('./updates.json',{cache:'no-store'});if(!r.ok)throw Error()}
+   try{r=await fetch('https://raw.githubusercontent.com/shiaobau/company-research-radar/main/herb-watch/updates-v11.json',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error()}catch{r=await fetch('./updates-v11.json',{cache:'no-store'});if(!r.ok)throw Error()}
    let {batches}=await r.json(),rows=[];
    for(let [wrapped,iv,body] of batches.slice(-35)){
     let k=await api.decrypt({name:'RSA-OAEP'},rsa,bytes(wrapped));
@@ -43,8 +74,13 @@ form.onsubmit=async e=>{
     rows.push(await decrypt(a,iv,body))
    }return rows
   }};
-  document.open();document.write(data.html);document.close();
- }catch{msg.textContent=phase===1?'無法解鎖，請檢查密碼或重新載入。':'載入失敗，請使用 HTTPS 網址重新整理。';go.disabled=false}
+  const body=new Blob([bytes(data.compressed)]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const html=await new Response(body).text();
+  // Load the UI extension only after successful unlock. The original dashboard can run independently.
+  const ui='<link rel="stylesheet" href="./dashboard-v11.css" integrity="sha384-EAZBtpQb4X//+pNb/YSx90XLcjckuAMK7Hj8zMzF/h04fcNPqjOtH5q25g5lkTeS"><script src="./dashboard-v11.js" integrity="sha384-hZ0W9oUbIqJjVSS49YnOaxN17OZzHpX0bXjeyUeL1Ci2leeHCnmX9xmha2HLC4ot"><\/script>';
+  const view=html.replace('本草行情測試版｜','本草行情｜').replace('<span class="staging">測試版</span>','').replaceAll('bencao-sandbox-v3','bencao-production-v3').replaceAll('測試版與原站分開儲存，','').replaceAll('無法讀取測試版紀錄','無法讀取本機紀錄').replace('</head>',ui+'</head>').replace('render();live()', 'window.installHerbUI?.();render();live()');
+  document.open();document.write(view);document.close();
+ }catch{msg.textContent=phase===1?'無法解鎖，請檢查密碼或重新載入。':'載入失敗，請以新版瀏覽器使用 HTTPS 網址重新整理。';go.disabled=false}
 }
 })();
 </script></html>

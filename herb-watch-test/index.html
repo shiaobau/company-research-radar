@@ -7,7 +7,7 @@ form{padding:36px;border-radius:22px;background:white;border:1px solid #dce8e1;b
 <form id="gate"><svg width="46" height="46" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#106456"/><path d="M19 33V19Q19 7 33 6Q33 21 19 22M18 30Q6 30 6 15Q18 16 18 30" fill="#fffef4"/><path d="M18 32Q19 17 29 11M20 33L10 20" stroke="#106456" stroke-width="1.6" fill="none"/></svg>
 <h1>本草行情 <span style="display:inline-block;vertical-align:middle;font-size:14px;color:#086b59;background:#e3f2eb;padding:3px 9px;border-radius:6px">測試版</span></h1><p>四級藥材行情、品規比較與價格警示<br>請使用原看板密碼登入。</p>
 <label>看板密碼<input type="password" id="secret" required autocomplete="current-password" placeholder="請輸入密碼" autofocus></label>
-<button id="go">解鎖看板</button><output id="msg" role="status"></output><small>本機解鎖，測試資料與原看板分開儲存。</small></form>
+<button id="go">解鎖看板</button><output id="msg" role="status"></output><small>共用正式版報價，個人設定與正式版分開儲存。</small></form>
 <script>
 (()=>{
 const enc=new TextEncoder(),dec=new TextDecoder(),api=crypto.subtle,bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),b64=b=>btoa(Array.from(new Uint8Array(b),c=>String.fromCharCode(c)).join(''));
@@ -35,7 +35,7 @@ form.onsubmit=async e=>{
    });return queue
   },read:async()=>{
    let r;
-   try{r=await fetch('https://raw.githubusercontent.com/shiaobau/company-research-radar/main/herb-watch-test/updates.json',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error()}catch{r=await fetch('./updates.json',{cache:'no-store'});if(!r.ok)throw Error()}
+   try{r=await fetch('https://raw.githubusercontent.com/shiaobau/company-research-radar/main/herb-watch/updates-v11.json',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error()}catch{r=await fetch('../herb-watch/updates-v11.json',{cache:'no-store'});if(!r.ok)throw Error()}
    let {batches}=await r.json(),rows=[];
    for(let [wrapped,iv,body] of batches.slice(-35)){
     let k=await api.decrypt({name:'RSA-OAEP'},rsa,bytes(wrapped));
@@ -46,7 +46,7 @@ form.onsubmit=async e=>{
   const body=new Blob([bytes(data.compressed)]).stream().pipeThrough(new DecompressionStream('gzip'));
   const html=await new Response(body).text();
   // Load the UI extension only after successful unlock. The original dashboard can run independently.
-  const ui='<link rel="stylesheet" href="./dashboard-v10.css" integrity="sha384-Y9iWXlI0gGwWgkCF6KAthW6lN5mooO6E/iFL3h3ChbfVjaYdE1k5eY/c2kFCdnT4"><script src="./dashboard-v10.js" integrity="sha384-E4jGdnBIQmHFsDEZh2uhmj/cckW4Pn7m2Urgdrcu8Ppo3hYWS3/gOh/h3TghXsdx"><\/script>';
+  const ui='<link rel="stylesheet" href="./dashboard-v11.css" integrity="sha384-EAZBtpQb4X//+pNb/YSx90XLcjckuAMK7Hj8zMzF/h04fcNPqjOtH5q25g5lkTeS"><script src="./dashboard-v11.js" integrity="sha384-6ETX7vTugOBsJGt4FRvw6zl0d6TXoWwLPndymj7HMUIRfDRrZtPnnzNI3UR+lHW9"><\/script>';
   const view=html.replace('</head>',ui+'</head>').replace('render();live()', 'window.installHerbUI?.();render();live()');
   document.open();document.write(view);document.close();
  }catch{msg.textContent=phase===1?'無法解鎖，請檢查密碼或重新載入。':'載入失敗，請以新版瀏覽器使用 HTTPS 網址重新整理。';go.disabled=false}

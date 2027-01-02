@@ -1,107 +1,18 @@
-name: Herb watch staging quotes
-run-name: "${{ github.event.schedule == '0 1 * * *' && '09:00 條件補查' || github.event.schedule == '0 23 * * *' && '07:00 完整查詢' || github.event_name == 'push' && '報價抽查' || '手動完整查詢' }}"
+name: Verify herb staging (manual only)
 on:
-  schedule:
-    # 07:00 Taipei and a conditional second attempt at 09:00.
-    - cron: '0 23 * * *'
-    - cron: '0 1 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['herb-watch-test/collect.mjs', 'herb-watch-test/rate.mjs']
 permissions:
-  contents: write
-concurrency:
-  group: herb-watch-test-only
-  cancel-in-progress: false
+  contents: read
 jobs:
-  refresh:
+  verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 85
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Check whether a second pass is necessary
-        id: plan
-        env:
-          RETRY: ${{ github.event.schedule == '0 1 * * *' }}
-        run: |
-          node --input-type=module <<'NODE'
-          import {readFileSync,appendFileSync,existsSync} from 'node:fs';
-          const stamp=new Date(Date.now()+8*3600e3).toISOString();
-          const day=stamp.slice(0,10),hour=Number(stamp.slice(11,13));
-          const file='herb-watch-test/coverage.json';
-          const state=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};
-          const retry=process.env.RETRY==='true';
-          const covered=state.day===day&&['complete','paused','retried'].includes(state.outcome);
-          const skip=retry&&(covered||hour<9);
-          const mark=process.env.GITHUB_EVENT_NAME!=='push'&&hour>=7;
-          appendFileSync(process.env.GITHUB_OUTPUT,'skip='+skip+'\nmark='+mark+'\nday='+day+'\n');
-          console.log({day,retry,covered,skip});
-          NODE
-      - name: Check and publish the daily CNY to TWD rate
-        if: steps.plan.outputs.skip != 'true'
-        id: currency
-        continue-on-error: true
-        run: |
-          node herb-watch-test/rate.mjs
-          if ! git diff --quiet -- herb-watch-test/rate.json; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- herb-watch-test/rate.json
-            git commit -m "Refresh daily CNY to TWD rate for herb staging"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
-      - name: Check quotes and encrypt staging batch
-        if: steps.plan.outputs.skip != 'true'
-        id: collect
-        continue-on-error: true
-        shell: bash
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            node herb-watch-test/collect.mjs --sample
-          else
-            node herb-watch-test/collect.mjs 2>&1 | tee "$RUNNER_TEMP/staging-quote-result"
-          fi
-      - name: Record coverage without publishing price data
-        if: steps.plan.outputs.skip != 'true' && steps.plan.outputs.mark == 'true'
-        env:
-          RETRY: ${{ github.event.schedule == '0 1 * * *' }}
-          DAY: ${{ steps.plan.outputs.day }}
-        run: |
-          node --input-type=module <<'NODE'
-          import {readFileSync,writeFileSync,existsSync} from 'node:fs';
-          const log=process.env.RUNNER_TEMP+'/staging-quote-result';
-          const text=existsSync(log)?readFileSync(log,'utf8'):'';
-          const file='herb-watch-test/coverage.json';
-          const prior=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):{};
-          const result=text.match(/^Validated (\d+) of (\d+) records$/m);
-          const paused=/Collection paused on HTTP (401|403|429)\b/.test(text);
-          const complete=result&&Number(result[2])>0&&result[1]===result[2];
-          const outcome=complete?'complete':paused?'paused':process.env.RETRY==='true'?'retried':null;
-          if(outcome||prior.day!==process.env.DAY)writeFileSync(file,JSON.stringify({day:process.env.DAY,outcome:outcome||'incomplete'})+'\n');
-          NODE
-      - name: Save only staging quotes and coverage
-        if: steps.plan.outputs.skip != 'true'
-        run: |
-          git add -- herb-watch-test/updates.json
-          if [ -f herb-watch-test/coverage.json ]; then git add -- herb-watch-test/coverage.json; fi
-          if ! git diff --cached --quiet; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Refresh encrypted staging herb quotes"
-            for i in 1 2 3; do
-              git pull --rebase origin main
-              git push origin HEAD:main && exit 0
-              sleep 5
-            done
-            exit 1
-          fi
-      - name: Check daily coverage
-        if: steps.plan.outputs.skip != 'true' && (steps.collect.outcome != 'success' || steps.currency.outcome != 'success')
-        run: exit 1
+      - run: node --test tools/herb-watch.test.mjs
+      - run: node --check herb-watch-test/dashboard-v11.js

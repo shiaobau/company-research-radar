@@ -1,0 +1,51 @@
+name: Herb watch news
+on:
+  schedule:
+    # 07:37 Asia/Taipei (UTC+8)
+    - cron: '37 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/herb-watch-news.yml', 'herb-watch/news.py']
+permissions:
+  contents: write
+concurrency:
+  group: herb-watch-news-only
+  cancel-in-progress: false
+jobs:
+  news:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Chinese language converter
+        run: |
+          printf '%s\n' 'opencc-python-reimplemented==0.1.7 --hash=sha256:41b3b92943c7bed291f448e9c7fad4b577c8c2eae30fcfe5a74edf8818493aa6' > "$RUNNER_TEMP/news-requirements.txt"
+          python -m pip install --disable-pip-version-check --require-hashes --only-binary=:all: -r "$RUNNER_TEMP/news-requirements.txt"
+      - name: Check news feed or refresh the daily index
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            python herb-watch/news.py --check
+          else
+            python herb-watch/news.py
+          fi
+      - name: Publish only the herb news index
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- herb-watch/news.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- herb-watch/news.json
+          git commit -m "Refresh herb news index"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
