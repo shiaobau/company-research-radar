@@ -1,0 +1,88 @@
+/* Guide for the unlocked dashboard. Keep all controls local to the viewer. */
+.herb6 .top .tools #vGuide {
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  background:#edf7f2;color:#075f50;border:1px solid #cde2d9;border-radius:8px;
+  font-size:16px;font-weight:650;line-height:1.35;padding:7px 10px;white-space:nowrap;
+}
+.herb6 .top .tools #vGuide:hover{background:#daefe5}
+.herb6 .top .tools #vGuide span{display:inline}
+.herb6 .top .tools #vGuide svg{display:block;flex:none}
+@media (min-width:991px) and (max-width:1290px) {
+  .herb6 .top .tools{gap:5px}
+  .herb6 .top .tools #info span{display:none}
+  .herb6 .top .tools #vGuide{padding-inline:6px;font-size:15px}
+}
+@media (min-width:991px) and (max-width:1110px),(max-width:640px){
+  .herb6 .top .tools #vGuide svg{display:none}
+  .herb6 .top .tools #vGuide{padding:5px 6px;font-size:14px}
+}
+@media (min-width:991px) and (max-width:1090px){
+  .herb6 .top nav.vNav>button{flex-basis:122px}
+  .herb6 .top .tools #export svg,.herb6 .top .tools #vHistoryButton svg{display:none}
+}
+@media (max-width:520px){
+  .herb6 .top .tools #export svg{display:none}
+  .herb6 .top .tools #export{white-space:nowrap;padding-inline:6px}
+}
+@media (max-width:390px){
+  .herb6 .top .tools #vGuide span span{display:none}
+  .herb6 .top .tools #vGuide{padding-inline:5px;font-size:13px}
+}
+@media (max-width:458px){
+  .herb6 .top .siteName .staging{display:none}
+  .herb6 .top .tools #info{padding-inline:3px}
+}
+@media (max-width:330px){
+  .herb6 .top .tools #vGuide>span{display:none}
+  .herb6 .top .tools #vGuide svg{display:block;width:17px}
+  .herb6 .top .tools #vHistoryButton{padding-inline:1px}
+}
+html:has(#vGuideDialog[open]){overflow:hidden}
+#vGuideDialog {
+  width:min(820px,calc(100vw - 20px),max(360px,calc(80vh - 112px)));
+  width:min(820px,calc(100vw - 20px),max(360px,calc(80dvh - 112px)));
+  max-width:none;max-height:calc(100vh - 14px);max-height:calc(100dvh - 14px);
+  padding:0;border:none;border-radius:15px;margin:auto;color:#19483d;background:#fff;
+  box-shadow:0 20px 80px #04282040;overflow:hidden;box-sizing:border-box;
+}
+#vGuideDialog::backdrop{background:rgb(4 31 27 / 64%)}
+#vGuideDialog[open]{display:flex;flex-direction:column}
+#vGuideDialog [hidden]{display:none!important}
+#vGuideDialog .vgHead,#vGuideDialog .vgBar{display:flex;align-items:center;justify-content:space-between;flex:none;gap:4px;padding:6px 12px}
+#vGuideDialog .vgBar{padding:8px 12px;border-top:1px solid #e2ebe6}
+#vGuideTitle{font-size:18px;line-height:1.4;font-weight:700;color:#114f42;margin:0}
+#vGuideDialog button,#vGuideDialog a{
+  display:inline-flex;align-items:center;justify-content:center;
+  font-family:inherit;font-weight:600;font-size:16px;
+  white-space:nowrap;line-height:1.2;border:1px solid #d2e5dd;background:white;color:#116451;
+  min-width:42px;min-height:42px;border-radius:9px;padding:5px 12px;text-decoration:none;cursor:pointer;
+}
+#vGuideDialog :is(button:not(:disabled),a):hover{background:#e7f5f0}
+#vGuideDialog :focus-visible,#vGuide:focus-visible{outline:3px solid #d18a20;outline-offset:-3px}
+#vGuideDialog :is(#vgClose,#vgPrev,#vgNext){font:500 30px/1 Arial;padding:0;width:42px}
+#vGuideDialog #vgClose{border:none}
+#vGuideDialog :is(#vgPrev,#vgNext):not(:disabled){background:#086a57;color:white;border:0}
+#vGuideDialog button:disabled{cursor:default;color:#9cafa9;background:#f3f6f5}
+#vgView{
+  width:100%;aspect-ratio:4/5;min-height:0;max-height:calc(100vh - 132px);max-height:calc(100dvh - 132px);
+  overflow:auto;overscroll-behavior:contain;touch-action:pan-y pinch-zoom;
+  background:#f6f9f7;scrollbar-width:thin;
+}
+#vgImage{display:block;width:100%;height:auto;max-width:none;cursor:zoom-in;user-select:none}
+#vgView.enlarged{touch-action:auto}
+#vgView.enlarged #vgImage{width:clamp(840px,190%,1800px);cursor:zoom-out}
+#vgText{padding:16px 22px;font-size:17px;line-height:1.65;color:#213e37}
+#vgText ol{margin:0;padding-left:1.6em}
+#vgText li+li{margin-top:14px}
+#vgText strong,#vgText li::marker{font-weight:700;color:#07604c}
+#vgText p{margin:3px 0 0;font:inherit}
+@media (max-width:460px){
+  #vGuideDialog .vgHead,#vGuideDialog .vgBar{padding:6px 8px}
+  #vGuideTitle{font-size:16px}
+  #vGuideDialog button,#vGuideDialog a{font-size:14px;padding-inline:7px}
+  #vgText{padding:14px}
+}
+@media (max-height:550px) and (min-width:550px){
+  #vGuideDialog{width:min(720px,90vw)}
+  #vgView{aspect-ratio:auto;height:calc(100dvh - 132px)}
+}

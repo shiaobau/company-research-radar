@@ -77,7 +77,7 @@ form.onsubmit=async e=>{
   const body=new Blob([bytes(data.compressed)]).stream().pipeThrough(new DecompressionStream('gzip'));
   const html=await new Response(body).text();
   // Load the UI extension only after successful unlock. The original dashboard can run independently.
-  const ui='<link rel="stylesheet" href="./dashboard-v11.css" integrity="sha384-EAZBtpQb4X//+pNb/YSx90XLcjckuAMK7Hj8zMzF/h04fcNPqjOtH5q25g5lkTeS"><script src="./dashboard-v11.js" integrity="sha384-hZ0W9oUbIqJjVSS49YnOaxN17OZzHpX0bXjeyUeL1Ci2leeHCnmX9xmha2HLC4ot"><\/script>';
+  const ui='<link rel="stylesheet" href="./dashboard-v11.css" integrity="sha384-EAZBtpQb4X//+pNb/YSx90XLcjckuAMK7Hj8zMzF/h04fcNPqjOtH5q25g5lkTeS"><script src="./dashboard-v11.js" integrity="sha384-hZ0W9oUbIqJjVSS49YnOaxN17OZzHpX0bXjeyUeL1Ci2leeHCnmX9xmha2HLC4ot"><\/script><link rel="stylesheet" href="./guide-v1.css" integrity="sha384-irkAqU9NPTh+xjfQ9mqoP2LjmM/o8TQBKYINGEUZdEoKZ916JG/CM2HVDKWPTbFb"><script src="./guide-v1.js" integrity="sha384-7S8teq0ulznKwOfNg7qOjR+Lcu6agucQHjXuwcgQ2u3igSPqys1ALiFh1vpQvw9V"><\/script>';
   const view=html.replace('本草行情測試版｜','本草行情｜').replace('<span class="staging">測試版</span>','').replaceAll('bencao-sandbox-v3','bencao-production-v3').replaceAll('測試版與原站分開儲存，','').replaceAll('無法讀取測試版紀錄','無法讀取本機紀錄').replace('</head>',ui+'</head>').replace('render();live()', 'window.installHerbUI?.();render();live()');
   document.open();document.write(view);document.close();
  }catch{msg.textContent=phase===1?'無法解鎖，請檢查密碼或重新載入。':'載入失敗，請以新版瀏覽器使用 HTTPS 網址重新整理。';go.disabled=false}
